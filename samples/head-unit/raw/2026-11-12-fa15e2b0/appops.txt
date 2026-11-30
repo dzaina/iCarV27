@@ -1,0 +1,5 @@
+COARSE_LOCATION: allow
+FINE_LOCATION: allow; time=+4m40s197ms ago
+GPS: allow; time=+2d18h19m34s65ms ago; duration=+30s5ms
+MONITOR_LOCATION: allow; time=+2d14h38m32s928ms ago (running)
+MONITOR_HIGH_POWER_LOCATION: allow; time=+2d14h38m32s907ms ago; duration=0

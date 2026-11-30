@@ -1,0 +1,8 @@
+serial=fa15e2b0
+started=2026-11-12 00:08:37
+device
+msmnile_gvmq for arm64
+Qualcomm
+qti/msmnile_gvmq/msmnile_gvmq:14/UQ1A.240205.002/eng.lijie0.20260424.110006:user/test-keys
+qcom
+msmnile

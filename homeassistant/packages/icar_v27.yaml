@@ -1,0 +1,158 @@
+# Пакет сущностей iCAR V27 ↔ Home Assistant
+# Подключение в configuration.yaml:
+#   homeassistant:
+#     packages: !include_dir_named packages
+
+input_boolean:
+  icar_ha_publish:
+    name: iCAR отдача телеметрии
+    icon: mdi:car-connected
+  icar_at_home:
+    name: iCAR в домашней сети
+    icon: mdi:home-map-marker
+  icar_cabin_heat:
+    name: iCAR прогрев салона
+    icon: mdi:car-seat-heater
+
+input_number:
+  icar_battery_soc:
+    name: iCAR заряд батареи
+    min: 0
+    max: 100
+    step: 1
+    unit_of_measurement: "%"
+    icon: mdi:battery
+    initial: 65
+  icar_fuel_liters:
+    name: iCAR бензин
+    min: 0
+    max: 60
+    step: 0.5
+    unit_of_measurement: "L"
+    icon: mdi:gas-station
+    initial: 28
+  icar_fuel_percent:
+    name: iCAR бензин %
+    min: 0
+    max: 100
+    step: 1
+    unit_of_measurement: "%"
+    icon: mdi:gas-station
+    initial: 50
+  icar_charge_kw:
+    name: iCAR зарядка кВт
+    min: 0
+    max: 120
+    step: 0.1
+    unit_of_measurement: "kW"
+    icon: mdi:ev-station
+    initial: 0
+  icar_charge_a:
+    name: iCAR зарядка А
+    min: 0
+    max: 400
+    step: 0.1
+    unit_of_measurement: "A"
+    icon: mdi:current-ac
+    initial: 0
+  icar_charge_v:
+    name: iCAR зарядка В
+    min: 0
+    max: 500
+    step: 0.5
+    unit_of_measurement: "V"
+    icon: mdi:flash
+    initial: 0
+  icar_battery_temp:
+    name: iCAR температура пакета
+    min: -20
+    max: 60
+    step: 0.5
+    unit_of_measurement: "°C"
+    icon: mdi:thermometer
+    initial: 32
+  icar_range_total:
+    name: iCAR запас хода
+    min: 0
+    max: 900
+    step: 1
+    unit_of_measurement: "km"
+    icon: mdi:map-marker-distance
+    initial: 520
+  icar_range_ev:
+    name: iCAR запас EV
+    min: 0
+    max: 200
+    step: 1
+    unit_of_measurement: "km"
+    icon: mdi:ev-station
+    initial: 40
+  icar_range_fuel:
+    name: iCAR запас бензин
+    min: 0
+    max: 800
+    step: 1
+    unit_of_measurement: "km"
+    icon: mdi:gas-station
+    initial: 380
+  icar_cabin_temp:
+    name: iCAR температура салона
+    min: -30
+    max: 60
+    step: 0.5
+    unit_of_measurement: "°C"
+    icon: mdi:thermometer
+    initial: 22
+
+input_text:
+  icar_home_ssid:
+    name: iCAR домашняя Wi‑Fi
+    initial: "Квартира"
+    max: 64
+    icon: mdi:wifi
+  icar_gear:
+    name: iCAR коробка
+    initial: "P"
+    max: 8
+    icon: mdi:car-shift-pattern
+  icar_charge_status:
+    name: iCAR статус зарядки
+    initial: "—"
+    max: 64
+    icon: mdi:battery-charging
+
+template:
+  - sensor:
+      - name: "iCAR батарея кВт·ч"
+        unique_id: icar_battery_kwh
+        default_entity_id: sensor.icar_battery_kwh
+        unit_of_measurement: "kWh"
+        device_class: energy
+        state: "{{ (states('input_number.icar_battery_soc') | float(0) * 34.5 / 100) | round(1) }}"
+        icon: mdi:lightning-bolt
+      - name: "iCAR статус канала"
+        unique_id: icar_channel_status
+        default_entity_id: sensor.icar_channel_status
+        state: >-
+          {% if is_state('input_boolean.icar_at_home', 'on')
+               and is_state('input_boolean.icar_ha_publish', 'on') %}
+            online
+          {% else %}
+            offline
+          {% endif %}
+        icon: >-
+          {% if is_state('input_boolean.icar_at_home', 'on')
+               and is_state('input_boolean.icar_ha_publish', 'on') %}
+            mdi:lan-connect
+          {% else %}
+            mdi:lan-disconnect
+          {% endif %}
+  - binary_sensor:
+      - name: "iCAR канал открыт"
+        unique_id: icar_channel_open
+        default_entity_id: binary_sensor.icar_channel_open
+        device_class: connectivity
+        state: >-
+          {{ is_state('input_boolean.icar_at_home', 'on')
+             and is_state('input_boolean.icar_ha_publish', 'on') }}
+        icon: mdi:car-wireless

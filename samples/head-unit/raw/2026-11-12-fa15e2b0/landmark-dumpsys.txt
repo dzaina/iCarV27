@@ -1,0 +1,808 @@
+Receiver Resolver Table:
+  Non-Data Actions:
+      android.intent.action.BOOT_COMPLETED:
+        b49fc32 com.landmark.adapter.service/.BootReceiver filter a03cd83
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Category: "android.intent.category.DEFAULT"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.landmark.adapter.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (a322bd5):
+    sourcePackage=com.landmark.adapter.service
+    uid=1000 gids=[] type=0 prot=signature
+    perm=PermissionInfo{5f5f65d com.landmark.adapter.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.landmark.adapter.service/androidx.startup.InitializationProvider:
+    Provider{3b86bd2 com.landmark.adapter.service/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.landmark.adapter.service.androidx-startup]:
+    Provider{3b86bd2 com.landmark.adapter.service/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{c75bfea com.landmark.adapter.service}
+
+Key Set Manager:
+  [com.landmark.adapter.service]
+      Signing KeySets: 1
+
+Packages:
+  Package [com.landmark.adapter.service] (bb3e95e):
+    appId=1000
+    sharedUser=SharedUserSetting{a40a3a0 android.uid.system/1000}
+    pkg=Package{d209b59 com.landmark.adapter.service}
+    codePath=/system_ext/priv-app/ICARAdapterService
+    resourcePath=/system_ext/priv-app/ICARAdapterService
+    legacyNativeLibraryDir=/system_ext/priv-app/ICARAdapterService/lib
+    extractNativeLibs=false
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=1 minSdk=30 targetSdk=34
+    minExtensionVersions=[]
+    versionName=1.0.0.0001
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=3
+    flags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVILEGED SYSTEM_EXT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[com.mach.DMS]
+    dataDir=/data/user/0/com.landmark.adapter.service
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesLibraries:
+      com.chinatsp.iscmanager
+    timeStamp=2009-01-01 04:00:00
+    lastUpdateTime=2009-01-01 04:00:00
+    installerPackageName=null
+    installerPackageUid=-1
+    initiatingPackageName=null
+    originatingPackageName=null
+    packageSource=0
+    appMetadataFilePath=null
+    signatures=PackageSignatures{60d731e version:3, signatures:[b4addb29], past signatures:[]}
+    installPermissionsFixed=false
+    pkgFlags=[ SYSTEM HAS_CODE PERSISTENT ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PRIVILEGED SYSTEM_EXT PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      com.landmark.adapter.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      android.car.permission.CAR_VENDOR_EXTENSION
+      android.car.permission.CONTROL_SHUTDOWN_PROCESS
+      android.permission.BLUETOOTH_CONNECT
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.FOREGROUND_SERVICE
+      android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+      android.permission.LOCATION_HARDWARE
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.WRITE_SETTINGS
+      android.permission.WRITE_SECURE_SETTINGS
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.CHANGE_WIFI_STATE
+      com.landmark.adapter.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      com.fce.carplay.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.fce.devicecontrolservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.FOREGROUND_SERVICE_CAMERA: granted=true
+      android.permission.ACCESS_GPU_SERVICE: granted=true
+      android.permission.BIND_INCALL_SERVICE: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      com.liontech.anghami.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.CONFIGURE_DISPLAY_COLOR_MODE: granted=true
+      android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS: granted=true
+      com.android.keychain.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.LIST_ENABLED_CREDENTIAL_PROVIDERS: granted=true
+      com.mychery.screencasting.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.BIND_ATTENTION_SERVICE: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.MANAGE_EXTERNAL_STORAGE: granted=true
+      android.permission.ACCESS_CHECKIN_PROPERTIES: granted=true
+      com.mychery.scene.pilgrimage.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.REMAP_MODIFIER_KEYS: granted=true
+      com.liontech.autonavi.permission.NAVI: granted=true
+      android.permission.MODIFY_AUDIO_ROUTING: granted=true
+      android.permission.READ_SAFETY_CENTER_STATUS: granted=true
+      com.autoai.vrservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.car.permission.READ_ADAS_STATES: granted=true
+      android.permission.READ_WIFI_CREDENTIAL: granted=true
+      android.permission.QUERY_AUDIO_STATE: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.USE_RESERVED_DISK: granted=true
+      com.fce.inertialnavigationservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.BROADCAST_PHONE_ACCOUNT_REGISTRATION: granted=true
+      android.car.permission.CONTROL_CAR_CLIMATE: granted=true
+      android.car.permission.CAR_VENDOR_EXTENSION: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.PROVIDE_TRUST_AGENT: granted=true
+      android.permission.MONITOR_INPUT: granted=true
+      android.permission.BROADCAST_CALLLOG_INFO: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      android.permission.SHUTDOWN: granted=true
+      com.sinovoice.hcicloudinputvehicle.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.mychery.btphone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.NFC: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS_PRIVILEGED: granted=true
+      android.permission.BIND_ROTATION_RESOLVER_SERVICE: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      com.android.car.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.CALL_PRIVILEGED: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.MASTER_CLEAR: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.READ_INSTALLED_SESSION_PATHS: granted=true
+      android.permission.ALLOW_PLACE_IN_MULTI_PANE_SETTINGS: granted=true
+      android.permission.MANAGE_DYNAMIC_SYSTEM: granted=true
+      com.mychery.carsettings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.mychery.btphone.aidl.AllowConnect: granted=true
+      android.permission.LAUNCH_MULTI_PANE_SETTINGS_DEEP_LINK: granted=true
+      android.permission.MANAGE_ACTIVITY_TASKS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.car.permission.CONTROL_CAR_WINDOWS: granted=true
+      com.huawei.ohos.carmediaui.CARMEDIAUI_PERMISSION: granted=true
+      android.permission.FOREGROUND_SERVICE_SPECIAL_USE: granted=true
+      android.permission.MANAGE_ROLE_HOLDERS: granted=true
+      android.permission.PEERS_MAC_ADDRESS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.ENFORCE_UPDATE_OWNERSHIP: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.REMOVE_TASKS: granted=true
+      android.permission.READ_PRINT_SERVICES: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      com.mychery.mediacenter.permission.MEDIA_PROVIDER_ACCESS: granted=true
+      android.permission.USE_ICC_AUTH_WITH_DEVICE_IDENTIFIER: granted=true
+      android.car.permission.CAR_CONTROL_AUDIO_VOLUME: granted=true
+      android.permission.RESTART_WIFI_SUBSYSTEM: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.car.permission.PERMISSION_READ_WRITE_VENDOR_CUSTOM: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.mychery.provision.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.KILL_ALL_BACKGROUND_PROCESSES: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      com.qirui.adas.v23Object.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.WRITE_BLOCKED_NUMBERS: granted=true
+      android.car.permission.CONTROL_SHUTDOWN_PROCESS: granted=true
+      android.permission.WATCH_APPOPS: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.BIND_REMOTE_LOCKSCREEN_VALIDATION_SERVICE: granted=true
+      android.permission.INTERNET: granted=true
+      com.landmark.otaservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.android.car.developeroptions.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      android.permission.ACCESS_BROADCAST_RADIO: granted=true
+      android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.BLUETOOTH_STACK: granted=true
+      android.permission.MANAGE_FINGERPRINT: granted=true
+      android.permission.READ_PROJECTION_STATE: granted=true
+      android.permission.ROTATE_SURFACE_FLINGER: granted=true
+      android.permission.SEND_SAFETY_CENTER_UPDATE: granted=true
+      android.car.permission.CAR_POWER: granted=true
+      android.permission.BIND_CONNECTION_SERVICE: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      com.autoai.project.mqtt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.USE_EXACT_ALARM: granted=true
+      android.permission.ACCESS_CONTEXT_HUB: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BIND_APPWIDGET: granted=true
+      android.permission.STOP_APP_SWITCHES: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.GET_ACCOUNTS_PRIVILEGED: granted=true
+      android.permission.TETHER_PRIVILEGED: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      com.autoai.notificationservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED: granted=true
+      android.permission.BIND_NOTIFICATION_LISTENER_SERVICE: granted=true
+      com.mach.avmservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_DEBUGGING: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.SET_ACTIVITY_WATCHER: granted=true
+      android.permission.READ_BLOCKED_NUMBERS: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.READ_SEARCH_INDEXABLES: granted=true
+      android.permission.USE_FULL_SCREEN_INTENT: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.car.permission.CAR_IDENTIFICATION: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.landmark.weatherservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.NETWORK_STACK: granted=true
+      com.landmark.adapter.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.fce.eol.cloud.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.HARDWARE_TEST: granted=true
+      android.permission.USE_BIOMETRIC_INTERNAL: granted=true
+      android.permission.OBSERVE_SENSOR_PRIVACY: granted=false
+      android.permission.INSTALL_DYNAMIC_SYSTEM: granted=true
+      com.chery.hvac.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      com.mychery.scene.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.WRITE_APN_SETTINGS: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      com.mychery.trafficstatistics.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MODIFY_DAY_NIGHT_MODE: granted=true
+      com.mychery.drivemode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.SET_PREFERRED_APPLICATIONS: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      com.mychery.mediacenter.permission.MEDIA_CENTER_SERVICE_PERMISSION: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.BACKUP: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.USER_ACTIVITY: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.COPY_PROTECTED_DATA: granted=true
+      com.landmark.timeupdateservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INTERACT_ACROSS_USERS: granted=true
+      com.fce.radioplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.SET_KEYBOARD_LAYOUT: granted=true
+      android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS: granted=true
+      android.permission.READ_DREAM_STATE: granted=true
+      android.permission.START_VIEW_APP_FEATURES: granted=true
+      android.permission.HANDLE_QUERY_PACKAGE_RESTART: granted=true
+      com.mychery.radio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_APP_OPS_RESTRICTIONS: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.MANAGE_USER_OEM_UNLOCK_STATE: granted=true
+      com.android.phone.permission.ACCESS_LAST_KNOWN_CELL_ID: granted=true
+      android.permission.REQUEST_NETWORK_SCORES: granted=true
+      android.permission.MAINLINE_NETWORK_STACK: granted=true
+      com.landmark.instrumentcluster.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_SENSOR_PRIVACY: granted=false
+      android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_DREAM_SUPPRESSION: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.MANAGE_OWN_CALLS: granted=true
+      android.permission.REBOOT: granted=true
+      com.mychery.multimedia.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SCHEDULE_EXACT_ALARM: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.OEM_UNLOCK_STATE: granted=true
+      android.permission.MANAGE_DEVICE_ADMINS: granted=true
+      android.permission.CHANGE_APP_IDLE_STATE: granted=true
+      android.permission.BIND_SETTINGS_SUGGESTIONS_SERVICE: granted=true
+      android.permission.TEST_BLACKLISTED_PASSWORD: granted=true
+      android.permission.MANAGE_NOTIFICATION_LISTENERS: granted=true
+      android.permission.SET_POINTER_SPEED: granted=true
+      android.permission.MANAGE_NOTIFICATIONS: granted=true
+      android.permission.USE_COLORIZED_NOTIFICATIONS: granted=true
+      com.mychery.dab.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      android.permission.START_ACTIVITIES_FROM_BACKGROUND: granted=true
+      android.permission.SUGGEST_EXTERNAL_TIME: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.BIND_CELL_BROADCAST_SERVICE: granted=true
+      android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK: granted=true
+      android.permission.LOADER_USAGE_STATS: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.SUGGEST_MANUAL_TIME_AND_ZONE: granted=true
+      android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS: granted=true
+      android.permission.ACCESS_NOTIFICATIONS: granted=true
+      android.permission.HANDLE_CALL_INTENT: granted=true
+      android.permission.MEDIA_RESOURCE_OVERRIDE_PID: granted=true
+      android.permission.CUSTOMIZE_SYSTEM_UI: granted=true
+      android.permission.VIBRATE: granted=true
+      com.landmark.systemui.plugin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.android.certinstaller.INSTALL_AS_USER: granted=true
+      android.permission.MANAGE_APP_HIBERNATION: granted=true
+      android.permission.HANDLE_CAR_MODE_CHANGES: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.MANAGE_DEVICE_POLICY_BLUETOOTH: granted=false
+      com.android.server.telecom.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.landmark.icarlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_SCOPED_ACCESS_DIRECTORY_PERMISSIONS: granted=true
+      android.permission.CONTROL_AUTOMOTIVE_GNSS: granted=true
+      com.fce.engineeringmode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.DISPATCH_PROVISIONING_MESSAGE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.READ_APP_SPECIFIC_LOCALES: granted=true
+      android.permission.TURN_SCREEN_ON: granted=true
+      android.permission.USE_BIOMETRIC: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      com.android.systemui.permission.PLUGIN: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.READ_FRAME_BUFFER: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      android.car.permission.CAR_CONTROL_AUDIO_SETTINGS: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.READ_DEVICE_CONFIG: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.UNLIMITED_TOASTS: granted=true
+      android.car.permission.CAR_MONITOR_INPUT: granted=true
+      android.permission.QUERY_ADMIN_POLICY: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      com.mychery.scene.permission.SCENE_SERVICE_PERMISSION: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS: granted=true
+      android.permission.READ_OEM_UNLOCK_STATE: granted=true
+      android.car.permission.CAR_INFO: granted=true
+      com.landmark.hardkeyservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.FOREGROUND_SERVICE_PHONE_CALL: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+      com.mychery.travel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+    User 0: ceDataInode=2391 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=2009-01-01 04:00:00
+      uninstallReason=0
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  forceQueryable:
+    [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+  queries via package name:
+  queries via component:
+    [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]:
+      com.android.bluetooth
+      com.uma.musicvk
+      com.vk.vkvideo
+      com.android.contacts
+      org.chromium.webview_shell
+      com.android.healthconnect.controller
+      com.android.cts.priv.ctsshim
+      com.android.cts.ctsshim
+  queryable via interaction:
+    User 0:
+      [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]:
+        [com.qualcomm.qti.dynamicddsservice,com.android.phone,com.android.mms.service,com.android.providers.telephony]
+        com.android.bluetooth
+        [com.android.networkstack,com.android.networkstack.tethering]
+        com.android.statementservice
+        [com.android.providers.contacts,com.android.providers.blockednumber,com.android.providers.userdictionary]
+        [com.android.providers.downloads,com.android.providers.downloads.ui,com.android.providers.media,com.android.mtp]
+        com.liontech.autonavipt
+        com.android.providers.calendar
+        com.android.externalstorage
+        android.car.cluster
+        com.huawei.hmsforcar.carappinit
+        com.fce.smartaccessapl
+        com.vk.vkvideo
+        com.huawei.hmsforcar.carvideoui
+        com.huawei.hmsforcar.carmediaui
+        com.liontech.autonavi
+        com.anghami
+        com.qti.carpowerservice
+        com.android.webview
+        com.android.systemui
+        com.android.rkpdapp
+        android.ext.services
+        com.android.devicelockcontroller
+        com.android.providers.media.module
+        com.android.permissioncontroller
+      com.android.bluetooth:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      [com.android.networkstack,com.android.networkstack.tethering]:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      com.android.statementservice:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      [com.android.providers.contacts,com.android.providers.blockednumber,com.android.providers.userdictionary]:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      [com.android.providers.downloads,com.android.providers.downloads.ui,com.android.providers.media,com.android.mtp]:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      com.android.providers.calendar:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      android.car.cluster:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      com.liontech.autonavi:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      com.anghami:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      com.android.systemui:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      com.android.rkpdapp:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      android.ext.services:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      com.android.devicelockcontroller:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      com.android.providers.media.module:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+      com.android.permissioncontroller:
+        [com.mychery.multimedia,com.android.car.settings,com.android.keychain,com.landmark.weatherservice,com.liontech.anghami,com.fce.radioplayer,com.landmark.otaservice,com.chery.auto.tsp.service,com.mychery.dab,com.android.dynsystem,com.mychery.scene,com.mychery.dvr,com.liontech.voiceassistant,com.landmark.hardkeyservice,com.sinovoice.hcicloudinputvehicle,com.autoai.notificationservice,com.landmark.instrumentcluster,com.mychery.btphone,android,com.qti.diagservices,com.android.server.telecom,com.mychery.carsettings,com.chery.hvac,com.liontech.membercenter,com.mach.avmservice,com.landmark.systemui.plugin,com.android.car.developeroptions,com.android.wallpaperbackup,com.autoai.vrservice,com.cherylion.ota.hmi,com.landmark.icarlauncher,com.android.localtransport,com.iflytek.cutefly.speechclient.hmi,com.chery.auto.activate,com.fce.inertialnavigationservice,com.iflytek.autofly.sceneengine,com.fce.engineeringmode,com.landmark.adapter.service,com.fce.devicecontrolservice,com.mychery.trafficstatistics,com.cherylion.ota.master,com.mychery.mediascanner,com.liontech.appstore,com.autoai.project.mqtt,com.android.car,com.mychery.screencasting,com.mychery.travel,com.fce.androidautoservice,com.fce.carplay,com.android.providers.settings,com.fce.eol.cloud,com.android.location.fused,com.mychery.provision,com.qirui.adas.v23Object,com.android.inputdevices,com.landmark.timeupdateservice,com.mychery.radio,com.mychery.scene.pilgrimage,com.qti.snapdragon.qdcm_ff,com.mychery.drivemode]
+  queryable via uses-library:
+
+Shared users:
+  SharedUser [android.uid.system] (a40a3a0):
+    appId=1000
+    Packages
+      PackageSetting{cb862 com.mychery.multimedia/1000}
+      PackageSetting{30164f com.android.car.settings/1000}
+      PackageSetting{53d57c com.android.keychain/1000}
+      PackageSetting{9d288b com.landmark.weatherservice/1000}
+      PackageSetting{bec450 com.liontech.anghami/1000}
+      PackageSetting{ccd9e3 com.fce.radioplayer/1000}
+      PackageSetting{fec2e5 com.landmark.otaservice/1000}
+      PackageSetting{11fb46f com.chery.auto.tsp.service/1000}
+      PackageSetting{15da861 com.mychery.dab/1000}
+      PackageSetting{192ade4 com.android.dynsystem/1000}
+      PackageSetting{1fc6098 com.mychery.scene/1000}
+      PackageSetting{2ba8d77 com.mychery.dvr/1000}
+      PackageSetting{3648df3 com.liontech.voiceassistant/1000}
+      PackageSetting{3ab3eb2 com.landmark.hardkeyservice/1000}
+      PackageSetting{3c08a13 com.sinovoice.hcicloudinputvehicle/1000}
+      PackageSetting{46b699d com.autoai.notificationservice/1000}
+      PackageSetting{4855a0c com.landmark.instrumentcluster/1000}
+      PackageSetting{501f8ae com.mychery.btphone/1000}
+      PackageSetting{5233e5a android/1000}
+      PackageSetting{533c267 com.qti.diagservices/1000}
+      PackageSetting{6ab24d6 com.android.server.telecom/1000}
+      PackageSetting{6ea2649 com.mychery.carsettings/1000}
+      PackageSetting{7335275 com.chery.hvac/1000}
+      PackageSetting{7e89102 com.liontech.membercenter/1000}
+      PackageSetting{857fe12 com.mach.avmservice/1000}
+      PackageSetting{8a5de05 com.landmark.systemui.plugin/1000}
+      PackageSetting{967723e com.android.car.developeroptions/1000}
+      PackageSetting{969313f com.android.wallpaperbackup/1000}
+      PackageSetting{973e180 com.autoai.vrservice/1000}
+      PackageSetting{9905b2d com.cherylion.ota.hmi/1000}
+      PackageSetting{9f28047 com.landmark.icarlauncher/1000}
+      PackageSetting{a2e1fe0 com.android.localtransport/1000}
+      PackageSetting{a346f86 com.iflytek.cutefly.speechclient.hmi/1000}
+      PackageSetting{a9a0299 com.chery.auto.activate/1000}
+      PackageSetting{b0c975f com.fce.inertialnavigationservice/1000}
+      PackageSetting{b5fc1dc com.iflytek.autofly.sceneengine/1000}
+      PackageSetting{b73a0f1 com.fce.engineeringmode/1000}
+      PackageSetting{bb3e95e com.landmark.adapter.service/1000}
+      PackageSetting{bc6cd68 com.fce.devicecontrolservice/1000}
+      PackageSetting{bc6e626 com.mychery.trafficstatistics/1000}
+      PackageSetting{c151fc8 com.cherylion.ota.master/1000}
+      PackageSetting{c36c8bd com.mychery.mediascanner/1000}
+      PackageSetting{c81c86b com.liontech.appstore/1000}
+      PackageSetting{cab5581 com.autoai.project.mqtt/1000}
+      PackageSetting{cb01e03 com.android.car/1000}
+      PackageSetting{cecb376 com.mychery.screencasting/1000}
+      PackageSetting{cf595ac com.mychery.travel/1000}
+      PackageSetting{d0a93fe com.fce.androidautoservice/1000}
+      PackageSetting{d407074 com.fce.carplay/1000}
+      PackageSetting{df8f1ba com.android.providers.settings/1000}
+      PackageSetting{e0c33b9 com.fce.eol.cloud/1000}
+      PackageSetting{ec7b24d com.android.location.fused/1000}
+      PackageSetting{ed2bb4e com.mychery.provision/1000}
+      PackageSetting{eef5814 com.qirui.adas.v23Object/1000}
+      PackageSetting{f447d29 com.android.inputdevices/1000}
+      PackageSetting{f77f20a com.landmark.timeupdateservice/1000}
+      PackageSetting{f7f2f55 com.mychery.radio/1000}
+      PackageSetting{f8d4a7b com.mychery.scene.pilgrimage/1000}
+      PackageSetting{f9c1357 com.qti.snapdragon.qdcm_ff/1000}
+      PackageSetting{fa2ee44 com.mychery.drivemode/1000}
+    install permissions:
+      android.permission.REAL_GET_TASKS: granted=true
+      com.fce.carplay.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.fce.devicecontrolservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.FOREGROUND_SERVICE_CAMERA: granted=true
+      android.permission.ACCESS_GPU_SERVICE: granted=true
+      android.permission.BIND_INCALL_SERVICE: granted=true
+      android.permission.WRITE_SETTINGS: granted=true
+      com.liontech.anghami.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.CONFIGURE_WIFI_DISPLAY: granted=true
+      android.permission.CONFIGURE_DISPLAY_COLOR_MODE: granted=true
+      android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS: granted=true
+      com.android.keychain.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.LIST_ENABLED_CREDENTIAL_PROVIDERS: granted=true
+      com.mychery.screencasting.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.BIND_ATTENTION_SERVICE: granted=true
+      android.permission.USE_CREDENTIALS: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.MANAGE_EXTERNAL_STORAGE: granted=true
+      android.permission.ACCESS_CHECKIN_PROPERTIES: granted=true
+      com.mychery.scene.pilgrimage.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.REMAP_MODIFIER_KEYS: granted=true
+      com.liontech.autonavi.permission.NAVI: granted=true
+      android.permission.MODIFY_AUDIO_ROUTING: granted=true
+      android.permission.READ_SAFETY_CENTER_STATUS: granted=true
+      com.autoai.vrservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.car.permission.READ_ADAS_STATES: granted=true
+      android.permission.READ_WIFI_CREDENTIAL: granted=true
+      android.permission.QUERY_AUDIO_STATE: granted=true
+      android.permission.INSTALL_LOCATION_PROVIDER: granted=true
+      android.permission.USE_RESERVED_DISK: granted=true
+      com.fce.inertialnavigationservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_ACCOUNTS: granted=true
+      android.permission.SYSTEM_ALERT_WINDOW: granted=true
+      android.permission.BROADCAST_PHONE_ACCOUNT_REGISTRATION: granted=true
+      android.car.permission.CONTROL_CAR_CLIMATE: granted=true
+      android.car.permission.CAR_VENDOR_EXTENSION: granted=true
+      android.permission.CLEAR_APP_USER_DATA: granted=true
+      android.permission.PROVIDE_TRUST_AGENT: granted=true
+      android.permission.MONITOR_INPUT: granted=true
+      android.permission.BROADCAST_CALLLOG_INFO: granted=true
+      android.permission.INSTALL_PACKAGES: granted=true
+      android.permission.SHUTDOWN: granted=true
+      com.sinovoice.hcicloudinputvehicle.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.mychery.btphone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.NFC: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS_PRIVILEGED: granted=true
+      android.permission.BIND_ROTATION_RESOLVER_SERVICE: granted=true
+      android.permission.NETWORK_SETTINGS: granted=true
+      com.android.car.settings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.CALL_PRIVILEGED: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.MASTER_CLEAR: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.WRITE_SYNC_SETTINGS: granted=true
+      android.permission.READ_INSTALLED_SESSION_PATHS: granted=true
+      android.permission.ALLOW_PLACE_IN_MULTI_PANE_SETTINGS: granted=true
+      android.permission.MANAGE_DYNAMIC_SYSTEM: granted=true
+      com.mychery.carsettings.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.mychery.btphone.aidl.AllowConnect: granted=true
+      android.permission.LAUNCH_MULTI_PANE_SETTINGS_DEEP_LINK: granted=true
+      android.permission.MANAGE_ACTIVITY_TASKS: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.car.permission.CONTROL_CAR_WINDOWS: granted=true
+      com.huawei.ohos.carmediaui.CARMEDIAUI_PERMISSION: granted=true
+      android.permission.FOREGROUND_SERVICE_SPECIAL_USE: granted=true
+      android.permission.MANAGE_ROLE_HOLDERS: granted=true
+      android.permission.PEERS_MAC_ADDRESS: granted=true
+      android.permission.DEVICE_POWER: granted=true
+      android.permission.ENFORCE_UPDATE_OWNERSHIP: granted=true
+      android.permission.SET_TIME_ZONE: granted=true
+      android.permission.REMOVE_TASKS: granted=true
+      android.permission.READ_PRINT_SERVICES: granted=true
+      android.permission.EXPAND_STATUS_BAR: granted=true
+      android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS: granted=true
+      com.mychery.mediacenter.permission.MEDIA_PROVIDER_ACCESS: granted=true
+      android.permission.USE_ICC_AUTH_WITH_DEVICE_IDENTIFIER: granted=true
+      android.car.permission.CAR_CONTROL_AUDIO_VOLUME: granted=true
+      android.permission.RESTART_WIFI_SUBSYSTEM: granted=true
+      android.permission.READ_PROFILE: granted=true
+      android.car.permission.PERMISSION_READ_WRITE_VENDOR_CUSTOM: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      com.mychery.provision.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.KILL_ALL_BACKGROUND_PROCESSES: granted=true
+      com.android.alarm.permission.SET_ALARM: granted=true
+      com.qirui.adas.v23Object.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WRITE_MEDIA_STORAGE: granted=true
+      android.permission.WRITE_BLOCKED_NUMBERS: granted=true
+      android.car.permission.CONTROL_SHUTDOWN_PROCESS: granted=true
+      android.permission.WATCH_APPOPS: granted=true
+      android.permission.GET_TASKS: granted=true
+      android.permission.BIND_REMOTE_LOCKSCREEN_VALIDATION_SERVICE: granted=true
+      android.permission.INTERNET: granted=true
+      com.landmark.otaservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.android.car.developeroptions.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.REORDER_TASKS: granted=true
+      android.permission.ACCESS_BROADCAST_RADIO: granted=true
+      android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.CONTROL_VPN: granted=true
+      android.permission.UPDATE_DEVICE_STATS: granted=true
+      android.permission.BLUETOOTH_STACK: granted=true
+      android.permission.MANAGE_FINGERPRINT: granted=true
+      android.permission.READ_PROJECTION_STATE: granted=true
+      android.permission.ROTATE_SURFACE_FLINGER: granted=true
+      android.permission.SEND_SAFETY_CENTER_UPDATE: granted=true
+      android.car.permission.CAR_POWER: granted=true
+      android.permission.BIND_CONNECTION_SERVICE: granted=true
+      android.permission.ACCESS_INSTANT_APPS: granted=true
+      android.permission.GET_PACKAGE_SIZE: granted=true
+      com.autoai.project.mqtt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.USE_EXACT_ALARM: granted=true
+      android.permission.ACCESS_CONTEXT_HUB: granted=true
+      android.permission.MANAGE_USB: granted=true
+      android.permission.INTERACT_ACROSS_USERS_FULL: granted=true
+      android.permission.BIND_APPWIDGET: granted=true
+      android.permission.STOP_APP_SWITCHES: granted=true
+      android.permission.BATTERY_STATS: granted=true
+      android.permission.PACKAGE_USAGE_STATS: granted=true
+      android.permission.MOUNT_UNMOUNT_FILESYSTEMS: granted=true
+      android.permission.GET_ACCOUNTS_PRIVILEGED: granted=true
+      android.permission.TETHER_PRIVILEGED: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=true
+      com.autoai.notificationservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED: granted=true
+      android.permission.BIND_NOTIFICATION_LISTENER_SERVICE: granted=true
+      com.mach.avmservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_DEBUGGING: granted=true
+      android.permission.MOVE_PACKAGE: granted=true
+      android.permission.SET_ACTIVITY_WATCHER: granted=true
+      android.permission.READ_BLOCKED_NUMBERS: granted=true
+      android.permission.STATUS_BAR_SERVICE: granted=true
+      android.permission.READ_SEARCH_INDEXABLES: granted=true
+      android.permission.USE_FULL_SCREEN_INTENT: granted=true
+      android.permission.READ_PRIVILEGED_PHONE_STATE: granted=true
+      android.permission.ACCESS_DOWNLOAD_MANAGER: granted=true
+      android.permission.BROADCAST_STICKY: granted=true
+      android.car.permission.CAR_IDENTIFICATION: granted=true
+      android.permission.BLUETOOTH_PRIVILEGED: granted=true
+      com.landmark.weatherservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.NETWORK_STACK: granted=true
+      com.landmark.adapter.service.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.fce.eol.cloud.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.HARDWARE_TEST: granted=true
+      android.permission.USE_BIOMETRIC_INTERNAL: granted=true
+      android.permission.OBSERVE_SENSOR_PRIVACY: granted=false
+      android.permission.INSTALL_DYNAMIC_SYSTEM: granted=true
+      com.chery.hvac.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME: granted=true
+      android.intent.category.MASTER_CLEAR.permission.C2D_MESSAGE: granted=true
+      android.permission.BIND_JOB_SERVICE: granted=true
+      com.mychery.scene.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.CONFIRM_FULL_BACKUP: granted=true
+      android.permission.SET_TIME: granted=true
+      android.permission.WRITE_APN_SETTINGS: granted=true
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      com.mychery.trafficstatistics.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MODIFY_DAY_NIGHT_MODE: granted=true
+      com.mychery.drivemode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_USERS: granted=true
+      android.permission.SET_PREFERRED_APPLICATIONS: granted=true
+      android.permission.DELETE_CACHE_FILES: granted=true
+      com.mychery.mediacenter.permission.MEDIA_CENTER_SERVICE_PERMISSION: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.BACKUP: granted=true
+      android.permission.CHANGE_CONFIGURATION: granted=true
+      android.permission.USER_ACTIVITY: granted=true
+      android.permission.LOCAL_MAC_ADDRESS: granted=true
+      android.permission.READ_LOGS: granted=true
+      android.permission.COPY_PROTECTED_DATA: granted=true
+      com.landmark.timeupdateservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.INTERACT_ACROSS_USERS: granted=true
+      com.fce.radioplayer.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SET_WALLPAPER: granted=true
+      android.permission.SET_KEYBOARD_LAYOUT: granted=true
+      android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS: granted=true
+      android.permission.READ_DREAM_STATE: granted=true
+      android.permission.START_VIEW_APP_FEATURES: granted=true
+      android.permission.HANDLE_QUERY_PACKAGE_RESTART: granted=true
+      com.mychery.radio.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_APP_OPS_RESTRICTIONS: granted=true
+      android.permission.KILL_BACKGROUND_PROCESSES: granted=true
+      android.permission.MANAGE_USER_OEM_UNLOCK_STATE: granted=true
+      com.android.phone.permission.ACCESS_LAST_KNOWN_CELL_ID: granted=true
+      android.permission.REQUEST_NETWORK_SCORES: granted=true
+      android.permission.MAINLINE_NETWORK_STACK: granted=true
+      com.landmark.instrumentcluster.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_SENSOR_PRIVACY: granted=false
+      android.permission.CONNECTIVITY_USE_RESTRICTED_NETWORKS: granted=true
+      android.permission.WRITE_USER_DICTIONARY: granted=true
+      android.permission.READ_DREAM_SUPPRESSION: granted=true
+      android.permission.READ_SYNC_STATS: granted=true
+      android.permission.MANAGE_OWN_CALLS: granted=true
+      android.permission.REBOOT: granted=true
+      com.mychery.multimedia.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SCHEDULE_EXACT_ALARM: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.OEM_UNLOCK_STATE: granted=true
+      android.permission.MANAGE_DEVICE_ADMINS: granted=true
+      android.permission.CHANGE_APP_IDLE_STATE: granted=true
+      android.permission.BIND_SETTINGS_SUGGESTIONS_SERVICE: granted=true
+      android.permission.TEST_BLACKLISTED_PASSWORD: granted=true
+      android.permission.MANAGE_NOTIFICATION_LISTENERS: granted=true
+      android.permission.SET_POINTER_SPEED: granted=true
+      android.permission.MANAGE_NOTIFICATIONS: granted=true
+      android.permission.USE_COLORIZED_NOTIFICATIONS: granted=true
+      com.mychery.dab.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.SEND_SHOW_SUSPENDED_APP_DETAILS: granted=true
+      android.permission.SET_WALLPAPER_HINTS: granted=true
+      android.permission.READ_SYNC_SETTINGS: granted=true
+      android.permission.START_ACTIVITIES_FROM_BACKGROUND: granted=true
+      android.permission.SUGGEST_EXTERNAL_TIME: granted=true
+      android.permission.BROADCAST_PACKAGE_REMOVED: granted=true
+      android.permission.BIND_CELL_BROADCAST_SERVICE: granted=true
+      android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK: granted=true
+      android.permission.LOADER_USAGE_STATS: granted=true
+      android.permission.OVERRIDE_WIFI_CONFIG: granted=true
+      android.permission.FORCE_STOP_PACKAGES: granted=true
+      android.permission.SUGGEST_MANUAL_TIME_AND_ZONE: granted=true
+      android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS: granted=true
+      android.permission.ACCESS_NOTIFICATIONS: granted=true
+      android.permission.HANDLE_CALL_INTENT: granted=true
+      android.permission.MEDIA_RESOURCE_OVERRIDE_PID: granted=true
+      android.permission.CUSTOMIZE_SYSTEM_UI: granted=true
+      android.permission.VIBRATE: granted=true
+      com.landmark.systemui.plugin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.android.certinstaller.INSTALL_AS_USER: granted=true
+      android.permission.MANAGE_APP_HIBERNATION: granted=true
+      android.permission.HANDLE_CAR_MODE_CHANGES: granted=true
+      android.permission.READ_USER_DICTIONARY: granted=true
+      android.permission.MANAGE_DEVICE_POLICY_BLUETOOTH: granted=false
+      com.android.server.telecom.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      com.landmark.icarlauncher.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.MANAGE_SCOPED_ACCESS_DIRECTORY_PERMISSIONS: granted=true
+      android.permission.CONTROL_AUTOMOTIVE_GNSS: granted=true
+      com.fce.engineeringmode.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.DISPATCH_PROVISIONING_MESSAGE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.READ_APP_SPECIFIC_LOCALES: granted=true
+      android.permission.TURN_SCREEN_ON: granted=true
+      android.permission.USE_BIOMETRIC: granted=true
+      android.permission.MANAGE_APP_OPS_MODES: granted=true
+      com.android.systemui.permission.PLUGIN: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=true
+      android.permission.MODIFY_PHONE_STATE: granted=true
+      android.permission.STATUS_BAR: granted=true
+      android.permission.READ_FRAME_BUFFER: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      android.car.permission.CAR_CONTROL_AUDIO_SETTINGS: granted=true
+      android.permission.DUMP: granted=true
+      android.permission.READ_DEVICE_CONFIG: granted=true
+      android.permission.LOCATION_HARDWARE: granted=true
+      android.permission.UNLIMITED_TOASTS: granted=true
+      android.car.permission.CAR_MONITOR_INPUT: granted=true
+      android.permission.QUERY_ADMIN_POLICY: granted=true
+      android.permission.WAKE_LOCK: granted=true
+      android.permission.INJECT_EVENTS: granted=true
+      android.permission.BIND_NETWORK_RECOMMENDATION_SERVICE: granted=true
+      com.mychery.scene.permission.SCENE_SERVICE_PERMISSION: granted=true
+      android.permission.UPDATE_APP_OPS_STATS: granted=true
+      android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS: granted=true
+      android.permission.READ_OEM_UNLOCK_STATE: granted=true
+      android.car.permission.CAR_INFO: granted=true
+      com.landmark.hardkeyservice.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.FOREGROUND_SERVICE_PHONE_CALL: granted=true
+      android.permission.MEDIA_CONTENT_CONTROL: granted=true
+      android.permission.DELETE_PACKAGES: granted=true
+      com.mychery.travel.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+    User 0: 
+      gids=[1065, 3002, 3003, 1013, 3001, 3007, 1002, 3010, 3011, 1007, 3005, 3004]
+      runtime permissions:
+        android.permission.READ_CALENDAR: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.POST_NOTIFICATIONS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_PHONE_NUMBERS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_MEDIA_VISUAL_USER_SELECTED: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.BLUETOOTH_CONNECT: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_PHONE_STATE: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.SEND_SMS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.CALL_PHONE: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_MEDIA_IMAGES: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.WRITE_CONTACTS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.CAMERA: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.WRITE_CALENDAR: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.WRITE_CALL_LOG: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.READ_MEDIA_AUDIO: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_MEDIA_VIDEO: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.BLUETOOTH_ADVERTISE: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|REVOKE_WHEN_REQUESTED|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.GET_ACCOUNTS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.RECORD_AUDIO: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.READ_CONTACTS: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.ACCESS_BACKGROUND_LOCATION: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT|RESTRICTION_UPGRADE_EXEMPT]
+        android.permission.BLUETOOTH_SCAN: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|RESTRICTION_SYSTEM_EXEMPT]
+        android.permission.ACCESS_MEDIA_LOCATION: granted=true, flags=[ SYSTEM_FIXED|GRANTED_BY_DEFAULT|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_SYSTEM_EXEMPT]
+
+Dexopt state:
+  [com.landmark.adapter.service]
+    path: /system_ext/priv-app/ICARAdapterService/ICARAdapterService.apk
+      arm64: [status=speed-profile] [reason=bg-dexopt] [primary-abi]
+        [location is /data/dalvik-cache/arm64/system_ext@priv-app@ICARAdapterService@ICARAdapterService.apk@classes.dex]
+
+Compiler stats:
+  [com.landmark.adapter.service]
+    (No recorded stats)

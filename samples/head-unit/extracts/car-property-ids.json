@@ -1,0 +1,3039 @@
+{
+  "source": "car-service.txt",
+  "registered": [
+    {
+      "propId": "0x11100100",
+      "clients": 2
+    },
+    {
+      "propId": "0x11200402",
+      "clients": 1
+    },
+    {
+      "propId": "0x11200407",
+      "clients": 1
+    },
+    {
+      "propId": "0x11400400",
+      "clients": 1
+    },
+    {
+      "propId": "0x11400401",
+      "clients": 1
+    },
+    {
+      "propId": "0x11600207",
+      "clients": 10
+    },
+    {
+      "propId": "0x15400bb0",
+      "clients": 1
+    },
+    {
+      "propId": "0x21400026",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400027",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400028",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400029",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140002a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140002b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140002c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140002d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140002e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140002f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400030",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400031",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400032",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400033",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400034",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400036",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400037",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400038",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400039",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140003a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140003b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140003c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140003d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140003e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140003f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400040",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400041",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400042",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400043",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400044",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140005e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140005f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400060",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400061",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400062",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400063",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400065",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400066",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400067",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400068",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400069",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140006a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140006d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140006e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140006f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400070",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400071",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400072",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400073",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400074",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400075",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400076",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400077",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400085",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400086",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400087",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400088",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400089",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140008a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140008b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140008c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140008d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140008e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140008f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400090",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400091",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400092",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400093",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400099",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140009a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140009b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140009c",
+      "clients": 2
+    },
+    {
+      "propId": "0x214000ac",
+      "clients": 2
+    },
+    {
+      "propId": "0x214000b9",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400122",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140015a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140015b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140015c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140015d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140015e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140015f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400160",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400161",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400162",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400163",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400164",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400165",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400166",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400167",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400168",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400169",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140016a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140016b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140016c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140016d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140016e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140016f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400171",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400172",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400173",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400174",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400175",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400176",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400177",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400178",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400179",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140017a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140019e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140019f",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001a0",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001a3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001a4",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001a5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001a6",
+      "clients": 3
+    },
+    {
+      "propId": "0x214001a7",
+      "clients": 3
+    },
+    {
+      "propId": "0x214001a8",
+      "clients": 3
+    },
+    {
+      "propId": "0x214001a9",
+      "clients": 3
+    },
+    {
+      "propId": "0x214001aa",
+      "clients": 3
+    },
+    {
+      "propId": "0x214001ab",
+      "clients": 3
+    },
+    {
+      "propId": "0x214001ac",
+      "clients": 3
+    },
+    {
+      "propId": "0x214001ad",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001ae",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001af",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001b0",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001b1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001d8",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001df",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001e1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001e2",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001e3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001e5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001e6",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001e9",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001ea",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001eb",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001ec",
+      "clients": 6
+    },
+    {
+      "propId": "0x214001ee",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001f0",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001f1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001f2",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001f3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001f5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001f6",
+      "clients": 6
+    },
+    {
+      "propId": "0x214001f7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001f8",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001f9",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001fa",
+      "clients": 8
+    },
+    {
+      "propId": "0x214001fb",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001fc",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001fd",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001fe",
+      "clients": 2
+    },
+    {
+      "propId": "0x214001ff",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400201",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400202",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400203",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400204",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400205",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400206",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400207",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400208",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140020b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140020c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140020d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140020e",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400211",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400212",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400213",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400214",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400215",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400216",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400218",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400219",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140021a",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400220",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400222",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400226",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400227",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400228",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400229",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140022c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140022e",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400230",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400231",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400232",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400233",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400234",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400236",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400237",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400239",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140023a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140023b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140023c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140023d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140023e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140023f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400247",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140024a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140024b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140024c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140024d",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400255",
+      "clients": 4
+    },
+    {
+      "propId": "0x21400256",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400257",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400258",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400259",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140025a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140025d",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400261",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400262",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400263",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400264",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400265",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400268",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400269",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140026a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140026c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140026f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400270",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400271",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400272",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400274",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400277",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400278",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400279",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140027a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140027b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140027c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140027d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140027e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140027f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400280",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400283",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400286",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400287",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400288",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400289",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140028c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140028d",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400293",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400294",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400295",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400299",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140029c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140029d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140029e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140029f",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002a0",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002a1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002a2",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002a3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002a4",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002a5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002a6",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002a7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002a8",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002bb",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002bc",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002bd",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002c1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002c2",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002c3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002c7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002c8",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002c9",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002cd",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002ce",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002d1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002d2",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002d3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002d4",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002d7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002d9",
+      "clients": 3
+    },
+    {
+      "propId": "0x214002da",
+      "clients": 3
+    },
+    {
+      "propId": "0x214002dd",
+      "clients": 3
+    },
+    {
+      "propId": "0x214002de",
+      "clients": 3
+    },
+    {
+      "propId": "0x214002e7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002e9",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002ea",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002eb",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002ef",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002f0",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002f1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002f2",
+      "clients": 3
+    },
+    {
+      "propId": "0x214002f3",
+      "clients": 3
+    },
+    {
+      "propId": "0x214002f4",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002f6",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002f7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002f8",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002f9",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002fa",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002fb",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002fc",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002fd",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002fe",
+      "clients": 2
+    },
+    {
+      "propId": "0x214002ff",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400300",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400301",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400302",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400303",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400304",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400305",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400307",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400308",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400309",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140030a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140030b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140030c",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140030d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140030e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140030f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400310",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400311",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400312",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400313",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400314",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400315",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400316",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400317",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140031a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140031b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140031c",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400323",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400324",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140032a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140032b",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400331",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400335",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400336",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400337",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400338",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400339",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140033a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140033f",
+      "clients": 1
+    },
+    {
+      "propId": "0x21400341",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400342",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400343",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400344",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400345",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400346",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400347",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400348",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400349",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140034a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140034c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140034d",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400351",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400358",
+      "clients": 1
+    },
+    {
+      "propId": "0x21400359",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140035a",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140035b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140035e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140035f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400361",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400362",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400363",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400365",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400366",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400367",
+      "clients": 1
+    },
+    {
+      "propId": "0x21400368",
+      "clients": 1
+    },
+    {
+      "propId": "0x21400369",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140036a",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400372",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400374",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400376",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400377",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400378",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400379",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140037a",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140037b",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140037c",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140037d",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140037e",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140037f",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400380",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400381",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140038a",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400391",
+      "clients": 1
+    },
+    {
+      "propId": "0x21400396",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400398",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140039a",
+      "clients": 1
+    },
+    {
+      "propId": "0x2140039c",
+      "clients": 1
+    },
+    {
+      "propId": "0x2140039d",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003a0",
+      "clients": 1
+    },
+    {
+      "propId": "0x214003a1",
+      "clients": 1
+    },
+    {
+      "propId": "0x214003a2",
+      "clients": 1
+    },
+    {
+      "propId": "0x214003a4",
+      "clients": 3
+    },
+    {
+      "propId": "0x214003a8",
+      "clients": 1
+    },
+    {
+      "propId": "0x214003a9",
+      "clients": 1
+    },
+    {
+      "propId": "0x214003aa",
+      "clients": 1
+    },
+    {
+      "propId": "0x214003ad",
+      "clients": 3
+    },
+    {
+      "propId": "0x214003af",
+      "clients": 3
+    },
+    {
+      "propId": "0x214003b0",
+      "clients": 3
+    },
+    {
+      "propId": "0x214003b3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003c6",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003cb",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003cc",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003cd",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003ce",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003cf",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003d1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003d3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003d4",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003d5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003d9",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003da",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003db",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003df",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003e0",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003e1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003e5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003e6",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003e7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003ea",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003eb",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003ec",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003ed",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003ee",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003ef",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003f0",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003f1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003f2",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003f3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003f4",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003f5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003f6",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003f8",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003f9",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003fa",
+      "clients": 2
+    },
+    {
+      "propId": "0x214003fb",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140041c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140041d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140041e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140041f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400420",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400421",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400422",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400423",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400424",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400425",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400427",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400428",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140042a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140042b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140042c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140043a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140043b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140043c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140045b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140045c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140045d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140045e",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400469",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140046a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140046c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140046f",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140049c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140049d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140049e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140049f",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004a0",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004a1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004a2",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004a3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004a4",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004a5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004a7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004a8",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004ab",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004ac",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004ae",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004af",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004b1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004b2",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004b5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004b7",
+      "clients": 3
+    },
+    {
+      "propId": "0x214004bc",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004bd",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004be",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004bf",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004c4",
+      "clients": 1
+    },
+    {
+      "propId": "0x214004c5",
+      "clients": 1
+    },
+    {
+      "propId": "0x214004cf",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004dc",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004e1",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004e4",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004e6",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004e8",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004eb",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004ec",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004ed",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004f2",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004f3",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004f4",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004f5",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004f6",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004f7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004f8",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004f9",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004fa",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004fb",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004fc",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004fe",
+      "clients": 2
+    },
+    {
+      "propId": "0x214004ff",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400500",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400501",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400503",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400504",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400505",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400506",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140050a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140050b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140050c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140050e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140050f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400510",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400511",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400512",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400513",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400514",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400518",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400519",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140051a",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140051b",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140051c",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140051d",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140051f",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400520",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400521",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400522",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400523",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400524",
+      "clients": 3
+    },
+    {
+      "propId": "0x21400551",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400559",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140055b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140055d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140055e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140055f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400561",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400562",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400563",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400564",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400565",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400566",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400577",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400579",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140057b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140057c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140057e",
+      "clients": 1
+    },
+    {
+      "propId": "0x21400590",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400592",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400597",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140059b",
+      "clients": 2
+    },
+    {
+      "propId": "0x214005a6",
+      "clients": 2
+    },
+    {
+      "propId": "0x214005a7",
+      "clients": 2
+    },
+    {
+      "propId": "0x214005ea",
+      "clients": 2
+    },
+    {
+      "propId": "0x214005eb",
+      "clients": 2
+    },
+    {
+      "propId": "0x21400608",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140060a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140061a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140800a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140800b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140800e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140800f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408010",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408011",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408013",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408014",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408015",
+      "clients": 3
+    },
+    {
+      "propId": "0x21408016",
+      "clients": 3
+    },
+    {
+      "propId": "0x21408017",
+      "clients": 3
+    },
+    {
+      "propId": "0x21408018",
+      "clients": 3
+    },
+    {
+      "propId": "0x21408019",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140801a",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140801b",
+      "clients": 3
+    },
+    {
+      "propId": "0x2140801c",
+      "clients": 3
+    },
+    {
+      "propId": "0x21408022",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408024",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408025",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408026",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408027",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408028",
+      "clients": 2
+    },
+    {
+      "propId": "0x21408029",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140802a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2140803f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21418020",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160006b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160006c",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600094",
+      "clients": 6
+    },
+    {
+      "propId": "0x21600095",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600096",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600097",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600098",
+      "clients": 2
+    },
+    {
+      "propId": "0x216000a4",
+      "clients": 2
+    },
+    {
+      "propId": "0x216000a6",
+      "clients": 2
+    },
+    {
+      "propId": "0x216000a7",
+      "clients": 2
+    },
+    {
+      "propId": "0x216000a8",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160019d",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600200",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160020f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600210",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600245",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600246",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600248",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600249",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160025c",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600273",
+      "clients": 3
+    },
+    {
+      "propId": "0x21600297",
+      "clients": 6
+    },
+    {
+      "propId": "0x216003c7",
+      "clients": 2
+    },
+    {
+      "propId": "0x216003c8",
+      "clients": 2
+    },
+    {
+      "propId": "0x216003c9",
+      "clients": 2
+    },
+    {
+      "propId": "0x216003ca",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600404",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600405",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600406",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600407",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600408",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600409",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600471",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600478",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600479",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160047a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160047b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160047c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160047d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160047e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160047f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600480",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600481",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600482",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600483",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600484",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600485",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600486",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600487",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600488",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600489",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160048a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160048b",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160048c",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160048d",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160048e",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160048f",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600490",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600491",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600492",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600493",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600494",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600495",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600496",
+      "clients": 2
+    },
+    {
+      "propId": "0x21600497",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160049a",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160049b",
+      "clients": 2
+    },
+    {
+      "propId": "0x216004a6",
+      "clients": 2
+    },
+    {
+      "propId": "0x21608012",
+      "clients": 2
+    },
+    {
+      "propId": "0x2160801f",
+      "clients": 2
+    },
+    {
+      "propId": "0x217001de",
+      "clients": 2
+    },
+    {
+      "propId": "0x217003b5",
+      "clients": 2
+    },
+    {
+      "propId": "0x217003b7",
+      "clients": 3
+    },
+    {
+      "propId": "0x2170422a",
+      "clients": 1
+    },
+    {
+      "propId": "0x2170422b",
+      "clients": 1
+    },
+    {
+      "propId": "0x2170422c",
+      "clients": 1
+    },
+    {
+      "propId": "0x2170422d",
+      "clients": 1
+    },
+    {
+      "propId": "0x2170422e",
+      "clients": 1
+    },
+    {
+      "propId": "0x2170422f",
+      "clients": 1
+    },
+    {
+      "propId": "0x21704230",
+      "clients": 1
+    },
+    {
+      "propId": "0x21704231",
+      "clients": 1
+    },
+    {
+      "propId": "0x21704232",
+      "clients": 1
+    },
+    {
+      "propId": "0x21704233",
+      "clients": 1
+    },
+    {
+      "propId": "0x21704234",
+      "clients": 1
+    },
+    {
+      "propId": "0x21704235",
+      "clients": 1
+    },
+    {
+      "propId": "0x21704236",
+      "clients": 1
+    },
+    {
+      "propId": "0x21704237",
+      "clients": 1
+    },
+    {
+      "propId": "0x21708032",
+      "clients": 2
+    },
+    {
+      "propId": "0x21708035",
+      "clients": 2
+    },
+    {
+      "propId": "0x2170803a",
+      "clients": 2
+    }
+  ],
+  "unique_hex_ids_in_file_count": 1926,
+  "unique_hex_ids_sample": [
+    "0x11100100",
+    "0x11100101",
+    "0x11100102",
+    "0x11100f21",
+    "0x11100f22",
+    "0x11100f23",
+    "0x11200308",
+    "0x1120030a",
+    "0x1120030b",
+    "0x11200320",
+    "0x11200402",
+    "0x11200403",
+    "0x11200405",
+    "0x11200407",
+    "0x1120040a",
+    "0x1120040b",
+    "0x11200604",
+    "0x11200b44",
+    "0x11200b45",
+    "0x11200be4",
+    "0x11200be5",
+    "0x11200be6",
+    "0x11200f42",
+    "0x11201000",
+    "0x11201002",
+    "0x11201004",
+    "0x11201006",
+    "0x11201008",
+    "0x1120100a",
+    "0x1120100d",
+    "0x1120100f",
+    "0x11201016",
+    "0x11400103",
+    "0x11400108",
+    "0x11400109",
+    "0x11400303",
+    "0x11400400",
+    "0x11400401",
+    "0x11400408",
+    "0x11400409",
+    "0x1140040c",
+    "0x1140040d",
+    "0x1140050d",
+    "0x1140050e",
+    "0x11400600",
+    "0x11400601",
+    "0x11400602",
+    "0x11400603",
+    "0x11400605",
+    "0x11400a03",
+    "0x11400be0",
+    "0x11400be1",
+    "0x11400be2",
+    "0x11400be3",
+    "0x11400c10",
+    "0x11400e00",
+    "0x11400e01",
+    "0x11400e03",
+    "0x11400e10",
+    "0x11400e11",
+    "0x11400e13",
+    "0x11400f01",
+    "0x11400f02",
+    "0x11400f0c",
+    "0x11400f0d",
+    "0x11400f34",
+    "0x11400f37",
+    "0x11400f39",
+    "0x11400f3a",
+    "0x11400f3b",
+    "0x11400f3c",
+    "0x11400f3d",
+    "0x11400f3e",
+    "0x11400f41",
+    "0x11400f43",
+    "0x11400f44",
+    "0x11400f45",
+    "0x11400f46",
+    "0x11400f47",
+    "0x11401001",
+    "0x11401003",
+    "0x11401007",
+    "0x11401009",
+    "0x1140100b",
+    "0x1140100c",
+    "0x1140100e",
+    "0x11401010",
+    "0x11401011",
+    "0x11401012",
+    "0x11401014",
+    "0x11401015",
+    "0x11401017",
+    "0x11401018",
+    "0x11410105",
+    "0x11410107",
+    "0x1141010b",
+    "0x1141010c",
+    "0x11410a00",
+    "0x11410a01",
+    "0x11410a10"
+  ],
+  "car_property_section_ids": [
+    "0x0",
+    "0x11100100",
+    "0x11200402",
+    "0x11200407",
+    "0x11400400",
+    "0x11400401",
+    "0x11600207",
+    "0x15400bb0",
+    "0x2140000a",
+    "0x2140000f",
+    "0x21400017",
+    "0x21400020",
+    "0x21400026",
+    "0x21400027",
+    "0x21400028",
+    "0x21400029",
+    "0x2140002a",
+    "0x2140002b",
+    "0x2140002c",
+    "0x2140002d",
+    "0x2140002e",
+    "0x2140002f",
+    "0x21400030",
+    "0x21400031",
+    "0x21400032",
+    "0x21400033",
+    "0x21400034",
+    "0x21400036",
+    "0x21400037",
+    "0x21400038",
+    "0x21400039",
+    "0x2140003a",
+    "0x2140003b",
+    "0x2140003c",
+    "0x2140003d",
+    "0x2140003e",
+    "0x2140003f",
+    "0x21400040",
+    "0x21400041",
+    "0x21400042",
+    "0x21400043",
+    "0x21400044",
+    "0x21400045",
+    "0x2140005e",
+    "0x2140005f",
+    "0x21400060",
+    "0x21400061",
+    "0x21400062",
+    "0x21400063",
+    "0x21400065",
+    "0x21400066",
+    "0x21400067",
+    "0x21400068",
+    "0x21400069",
+    "0x2140006a",
+    "0x2140006d",
+    "0x2140006e",
+    "0x2140006f",
+    "0x21400070",
+    "0x21400071",
+    "0x21400072",
+    "0x21400073",
+    "0x21400074",
+    "0x21400075",
+    "0x21400076",
+    "0x21400077",
+    "0x2140007e",
+    "0x2140007f",
+    "0x21400084",
+    "0x21400085",
+    "0x21400086",
+    "0x21400087",
+    "0x21400088",
+    "0x21400089",
+    "0x2140008a",
+    "0x2140008b",
+    "0x2140008c",
+    "0x2140008d",
+    "0x2140008e",
+    "0x2140008f",
+    "0x21400090",
+    "0x21400091",
+    "0x21400092",
+    "0x21400093",
+    "0x21400099",
+    "0x2140009a",
+    "0x2140009b",
+    "0x2140009c",
+    "0x214000ac",
+    "0x214000b9",
+    "0x2140010a",
+    "0x21400112",
+    "0x21400115",
+    "0x2140011e",
+    "0x21400122",
+    "0x21400129",
+    "0x21400130",
+    "0x21400131",
+    "0x21400132",
+    "0x21400133",
+    "0x21400138",
+    "0x21400139",
+    "0x2140014c",
+    "0x2140014d",
+    "0x2140015a",
+    "0x2140015b",
+    "0x2140015c",
+    "0x2140015d",
+    "0x2140015e",
+    "0x2140015f",
+    "0x21400160",
+    "0x21400161",
+    "0x21400162",
+    "0x21400163",
+    "0x21400164",
+    "0x21400165",
+    "0x21400166",
+    "0x21400167",
+    "0x21400168",
+    "0x21400169",
+    "0x2140016a",
+    "0x2140016b",
+    "0x2140016c",
+    "0x2140016d",
+    "0x2140016e",
+    "0x2140016f",
+    "0x21400171",
+    "0x21400172",
+    "0x21400173",
+    "0x21400174",
+    "0x21400175",
+    "0x21400176",
+    "0x21400177",
+    "0x21400178",
+    "0x21400179",
+    "0x2140017a",
+    "0x2140017f",
+    "0x2140019e",
+    "0x2140019f",
+    "0x214001a0",
+    "0x214001a3",
+    "0x214001a4",
+    "0x214001a5",
+    "0x214001a6",
+    "0x214001a7",
+    "0x214001a8",
+    "0x214001a9",
+    "0x214001aa",
+    "0x214001ab",
+    "0x214001ac",
+    "0x214001ad",
+    "0x214001ae",
+    "0x214001af",
+    "0x214001b0",
+    "0x214001b1",
+    "0x214001d8",
+    "0x214001df",
+    "0x214001e1",
+    "0x214001e2",
+    "0x214001e3",
+    "0x214001e5",
+    "0x214001e6",
+    "0x214001e9",
+    "0x214001ea",
+    "0x214001eb",
+    "0x214001ec",
+    "0x214001ee",
+    "0x214001f0",
+    "0x214001f1",
+    "0x214001f2",
+    "0x214001f3",
+    "0x214001f5",
+    "0x214001f6",
+    "0x214001f7",
+    "0x214001f8",
+    "0x214001f9",
+    "0x214001fa",
+    "0x214001fb",
+    "0x214001fc",
+    "0x214001fd",
+    "0x214001fe",
+    "0x214001ff",
+    "0x21400201",
+    "0x21400202",
+    "0x21400203",
+    "0x21400204",
+    "0x21400205",
+    "0x21400206",
+    "0x21400207",
+    "0x21400208",
+    "0x2140020b",
+    "0x2140020c",
+    "0x2140020d",
+    "0x2140020e",
+    "0x21400211",
+    "0x21400212",
+    "0x21400213",
+    "0x21400214",
+    "0x21400215",
+    "0x21400216"
+  ],
+  "car_property_section_chars": 80000
+}

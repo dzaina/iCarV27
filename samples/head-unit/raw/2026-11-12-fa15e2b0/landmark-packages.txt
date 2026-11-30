@@ -1,0 +1,9 @@
+package:/system/app/ICAROTAService/ICAROTAService.apk=com.landmark.otaservice
+package:/system_ext/overlay/CarFrameworkResLandmarkRRO.apk=android.car.landmark.rro
+package:/system/app/ICARLauncher/ICARLauncher.apk=com.landmark.icarlauncher
+package:/system_ext/priv-app/ICARAdapterService/ICARAdapterService.apk=com.landmark.adapter.service
+package:/system/app/ICARTimeUpdateService/ICARTimeUpdateService.apk=com.landmark.timeupdateservice
+package:/system/app/ICARHardKeyService/ICARHardKeyService.apk=com.landmark.hardkeyservice
+package:/system/app/ICARWeatherService/ICARWeatherService.apk=com.landmark.weatherservice
+package:/system/app/ICARSystemUIPlugin/ICARSystemUIPlugin.apk=com.landmark.systemui.plugin
+package:/system/app/ICARInstrumentCluster/ICARInstrumentCluster.apk=com.landmark.instrumentcluster

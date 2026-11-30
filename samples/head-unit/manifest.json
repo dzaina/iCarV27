@@ -1,0 +1,22 @@
+{
+  "captured_at": "2026-11-12T00:08:37+04:00",
+  "serial": "fa15e2b0",
+  "model": "msmnile_gvmq for arm64",
+  "manufacturer": "Qualcomm",
+  "platform": "msmnile",
+  "android": "14",
+  "build_type": "user",
+  "fingerprint": "qti/msmnile_gvmq/msmnile_gvmq:14/UQ1A.240205.002/eng.lijie0.20260424.110006:user/test-keys",
+  "display": {
+    "w": 2560,
+    "h": 1600,
+    "density": 160
+  },
+  "property_configs": 1925,
+  "interesting_properties": 444,
+  "dash_properties": 24,
+  "registered_live": 682,
+  "source_session": "recon/2026-11-12/session-000837-fa15e2b0",
+  "sample_root": "samples/head-unit",
+  "notes": "Offline sample from live iCAR V27 export head. VIN redacted in curated getprop. Large launcher/cluster APKs only under recon/.../apk/."
+}

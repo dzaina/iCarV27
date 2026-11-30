@@ -1,0 +1,46 @@
+# Локальные секреты и настройки машины разработчика
+local.properties
+homeassistant/.env
+homeassistant/.ha_token
+homeassistant/backups/
+*.jks
+*.keystore
+*.pem
+
+# Сборка Android / Gradle
+.gradle/
+**/build/
+.cxx/
+captures/
+*.apk
+*.ap_
+*.aab
+!route/libs/*.jar
+!app/libs/*.jar
+
+# IDE / ОС
+.idea/
+*.iml
+.DS_Store
+*.swp
+*~
+
+# Runtime данных серверов обновлений и телеметрии
+tools/update-server/data/
+tools/update-server/node_modules/
+tools/update-server/.cache/
+
+# Бинарники Magisk / priv-app (не исходники скриптов)
+tools/privapp/magisk/
+tools/privapp/out/
+
+# Тяжёлая разведка головы (сотни МБ) — не для публичного репозитория
+recon/
+
+# Локальные планы и черновики
+plans/
+updates/
+
+# Временные выгрузки
+*.log
+logcat*.txt

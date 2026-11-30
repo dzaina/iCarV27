@@ -1,0 +1,223 @@
+[
+  {
+    "id": "0x11600207",
+    "name": "PERF_VEHICLE_SPEED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 10
+  },
+  {
+    "id": "0x11400400",
+    "name": "GEAR_SELECTION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "4, 1, 2, 8, 16, 32, 64, 128, 256",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x11400401",
+    "name": "CURRENT_GEAR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "4, 1, 2, 8, 16, 32, 64, 128, 256",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x11200402",
+    "name": "PARKING_BRAKE_ON",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x11400409",
+    "name": "IGNITION_STATE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11600307",
+    "name": "FUEL_LEVEL",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "100,000000"
+  },
+  {
+    "id": "0x11200405",
+    "name": "FUEL_LEVEL_LOW",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11600308",
+    "name": "RANGE_REMAINING",
+    "access": "0x3",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "2,000000"
+  },
+  {
+    "id": "0x11600309",
+    "name": "EV_BATTERY_LEVEL",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "100,000000"
+  },
+  {
+    "id": "0x1160030c",
+    "name": "EV_BATTERY_INSTANTANEOUS_CHARGE_RATE",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x1120030b",
+    "name": "EV_CHARGE_PORT_CONNECTED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400f41",
+    "name": "EV_CHARGE_STATE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11600305",
+    "name": "ENGINE_RPM",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11600301",
+    "name": "ENGINE_COOLANT_TEMP",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11600304",
+    "name": "ENGINE_OIL_TEMP",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "0,100000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x17600309",
+    "name": "TIRE_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "2,000000"
+  },
+  {
+    "id": "0x15600502",
+    "name": "HVAC_TEMPERATURE_CURRENT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200407",
+    "name": "NIGHT_MODE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x11100101",
+    "name": "INFO_MAKE",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11100102",
+    "name": "INFO_MODEL",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400103",
+    "name": "INFO_MODEL_YEAR",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1140040c",
+    "name": "EV_BRAKE_REGENERATION_LEVEL",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400f44",
+    "name": "EV_REGENERATIVE_BRAKING_STATE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200308",
+    "name": "FUEL_DOOR_OPEN",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  }
+]

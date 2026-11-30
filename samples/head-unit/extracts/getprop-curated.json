@@ -1,0 +1,1126 @@
+[
+  {
+    "key": "boot.car_service_created",
+    "value": "1"
+  },
+  {
+    "key": "bootreceiver.enable",
+    "value": "1"
+  },
+  {
+    "key": "build.version.extensions.ad_services",
+    "value": "7"
+  },
+  {
+    "key": "build.version.extensions.r",
+    "value": "7"
+  },
+  {
+    "key": "build.version.extensions.s",
+    "value": "7"
+  },
+  {
+    "key": "build.version.extensions.t",
+    "value": "7"
+  },
+  {
+    "key": "build.version.extensions.u",
+    "value": "7"
+  },
+  {
+    "key": "debug.sf.nobootanimation",
+    "value": "1"
+  },
+  {
+    "key": "debug.tracing.battery_status",
+    "value": "1"
+  },
+  {
+    "key": "dev.bootcomplete",
+    "value": "1"
+  },
+  {
+    "key": "init.svc.android.hardware.automotive.evs-ais-qcc6",
+    "value": "running"
+  },
+  {
+    "key": "init.svc.apexd-bootstrap",
+    "value": "stopped"
+  },
+  {
+    "key": "init.svc.art_boot",
+    "value": "stopped"
+  },
+  {
+    "key": "init.svc.bootanim",
+    "value": "stopped"
+  },
+  {
+    "key": "init.svc.kernel-boot",
+    "value": "stopped"
+  },
+  {
+    "key": "init.svc.kernel-post-boot",
+    "value": "stopped"
+  },
+  {
+    "key": "init.svc.memory-boot",
+    "value": "stopped"
+  },
+  {
+    "key": "init.svc.wificond",
+    "value": "running"
+  },
+  {
+    "key": "init.userspace_reboot.is_supported",
+    "value": "true"
+  },
+  {
+    "key": "net.wifi.connected",
+    "value": "1"
+  },
+  {
+    "key": "partition.product.verified",
+    "value": "2"
+  },
+  {
+    "key": "partition.product.verified.check_at_most_once",
+    "value": "0"
+  },
+  {
+    "key": "partition.product.verified.hash_alg",
+    "value": "sha256"
+  },
+  {
+    "key": "partition.product.verified.root_digest",
+    "value": "e47090045bee3e4da3991270c2ac1cd513bf833b6a56cc46856dba77d3998bf5"
+  },
+  {
+    "key": "persist.device_config.runtime_native_boot.iorap_perfetto_enable",
+    "value": "true"
+  },
+  {
+    "key": "persist.sys.aa.channel",
+    "value": "0"
+  },
+  {
+    "key": "persist.sys.aa.version",
+    "value": "normal"
+  },
+  {
+    "key": "persist.sys.adb.enadbled",
+    "value": "1"
+  },
+  {
+    "key": "persist.sys.autoconnectdevice",
+    "value": "04:41:A5:BC:56:9B"
+  },
+  {
+    "key": "persist.sys.autoconnectmac",
+    "value": "04:41:A5:BC:56:9B"
+  },
+  {
+    "key": "persist.sys.boot.reason",
+    "value": ""
+  },
+  {
+    "key": "persist.sys.can.hardware.ver",
+    "value": "SA8155P"
+  },
+  {
+    "key": "persist.sys.can.software.ver",
+    "value": "eng.lijie0.20260424.110006"
+  },
+  {
+    "key": "persist.sys.chery.sim.active",
+    "value": "1"
+  },
+  {
+    "key": "persist.sys.com.liontech.weather",
+    "value": "1"
+  },
+  {
+    "key": "persist.sys.com.liontech.weather.activeStatus",
+    "value": "1"
+  },
+  {
+    "key": "persist.sys.com.liontech.weather.privacyStatus",
+    "value": "1"
+  },
+  {
+    "key": "persist.sys.com.liontech.weather.simStatus",
+    "value": "1"
+  },
+  {
+    "key": "persist.sys.dalvik.vm.lib.2",
+    "value": "libart.so"
+  },
+  {
+    "key": "persist.sys.disable_rescue",
+    "value": "true"
+  },
+  {
+    "key": "persist.sys.displayinset.top",
+    "value": "0"
+  },
+  {
+    "key": "persist.sys.enable_rescue",
+    "value": "false"
+  },
+  {
+    "key": "persist.sys.fflag.override.settings_enable_monitor_phantom_procs",
+    "value": "true"
+  },
+  {
+    "key": "persist.sys.fflag.override.settings_support_large_screen",
+    "value": "false"
+  },
+  {
+    "key": "persist.sys.force_sw_gles",
+    "value": "1"
+  },
+  {
+    "key": "persist.sys.fuse",
+    "value": "true"
+  },
+  {
+    "key": "persist.sys.lmk.reportkills",
+    "value": "true"
+  },
+  {
+    "key": "persist.sys.locale",
+    "value": "ru"
+  },
+  {
+    "key": "persist.sys.sf.color_saturation",
+    "value": "1.0"
+  },
+  {
+    "key": "persist.sys.strictmode.visual",
+    "value": ""
+  },
+  {
+    "key": "persist.sys.tbox.iccid",
+    "value": "89701010050673480687"
+  },
+  {
+    "key": "persist.sys.tbox.serial.number",
+    "value": "1C0439LPTF8B02A00000000000000000"
+  },
+  {
+    "key": "persist.sys.timezone",
+    "value": "Asia/Yerevan"
+  },
+  {
+    "key": "persist.sys.usb.config",
+    "value": "adb"
+  },
+  {
+    "key": "persist.sys.uuid",
+    "value": "4072AA2606050862"
+  },
+  {
+    "key": "persist.sys.vehicle.vin",
+    "value": "[REDACTED]"
+  },
+  {
+    "key": "persist.sys.wfd.virtual",
+    "value": "0"
+  },
+  {
+    "key": "pm.dexopt.boot-after-mainline-update",
+    "value": "verify"
+  },
+  {
+    "key": "pm.dexopt.boot-after-ota",
+    "value": "verify"
+  },
+  {
+    "key": "pm.dexopt.first-boot",
+    "value": "verify"
+  },
+  {
+    "key": "pm.dexopt.post-boot",
+    "value": "extract"
+  },
+  {
+    "key": "ro.android.car.version.platform_minor",
+    "value": "0"
+  },
+  {
+    "key": "ro.board.platform",
+    "value": "msmnile"
+  },
+  {
+    "key": "ro.boot.avb_version",
+    "value": "1.2"
+  },
+  {
+    "key": "ro.boot.boot_devices",
+    "value": "vdevs/1c140000.virtio_blk.vdevs/1c0b0000.virtio_blk.vdevs/1c0f0000.virtio_blk.vdevs/1c410000.virtio_blk.vdevs/1c130000.virtio_blk.vdevs/1c0e0000.virtio_blk.vdevs/1c100000.virtio_blk.vdevs/1c170000.virtio_blk.vdevs/1c180000.virtio_blk.vdevs/1c110000.virtio_blk.vdevs/1c120000.virtio_blk.vdevs/1c210000.virtio_blk.vdevs/1c220000.virtio_blk.vdevs/1c230000.virtio_blk.vdevs/1c240000.virtio_blk.vdevs/1c250000.virtio_blk.vdevs/1c260000.virtio_blk.vdevs/1c280000.virtio_blk.vdevs/1c290000.virtio_blk.vdevs/1c310000.virtio_blk.vdevs/1c320000.virtio_blk"
+  },
+  {
+    "key": "ro.boot.bootreason",
+    "value": "reboot,"
+  },
+  {
+    "key": "ro.boot.console",
+    "value": "hvc0"
+  },
+  {
+    "key": "ro.boot.dtbo_idx",
+    "value": "11"
+  },
+  {
+    "key": "ro.boot.dynamic_partitions",
+    "value": "true"
+  },
+  {
+    "key": "ro.boot.flash.locked",
+    "value": "0"
+  },
+  {
+    "key": "ro.boot.force_normal_boot",
+    "value": "1"
+  },
+  {
+    "key": "ro.boot.fstab_suffix",
+    "value": "gen3.qcom"
+  },
+  {
+    "key": "ro.boot.hardware",
+    "value": "qcom"
+  },
+  {
+    "key": "ro.boot.load_modules_parallel",
+    "value": "true"
+  },
+  {
+    "key": "ro.boot.memcg",
+    "value": "1"
+  },
+  {
+    "key": "ro.boot.recover_usb",
+    "value": "1"
+  },
+  {
+    "key": "ro.boot.selinux",
+    "value": "enforcing"
+  },
+  {
+    "key": "ro.boot.serialno",
+    "value": "fa15e2b0"
+  },
+  {
+    "key": "ro.boot.slot_suffix",
+    "value": "_a"
+  },
+  {
+    "key": "ro.boot.usbcontroller",
+    "value": "a600000.dwc3"
+  },
+  {
+    "key": "ro.boot.vbmeta.avb_version",
+    "value": "1.1"
+  },
+  {
+    "key": "ro.boot.vbmeta.device",
+    "value": "/dev/vbmeta"
+  },
+  {
+    "key": "ro.boot.vbmeta.device_state",
+    "value": "unlocked"
+  },
+  {
+    "key": "ro.boot.vbmeta.digest",
+    "value": "201e2cc674b1f06bd64316acb4033ebe065b9d8f78a99cc865f47b2ea24d4dc0"
+  },
+  {
+    "key": "ro.boot.vbmeta.hash_alg",
+    "value": "sha256"
+  },
+  {
+    "key": "ro.boot.vbmeta.invalidate_on_error",
+    "value": "yes"
+  },
+  {
+    "key": "ro.boot.vbmeta.size",
+    "value": "6912"
+  },
+  {
+    "key": "ro.boot.verifiedbootstate",
+    "value": "orange"
+  },
+  {
+    "key": "ro.boot.veritymode",
+    "value": "enforcing"
+  },
+  {
+    "key": "ro.bootimage.build.date",
+    "value": "Fri Apr 24 19:05:14 CST 2026"
+  },
+  {
+    "key": "ro.bootimage.build.date.utc",
+    "value": "1777028714"
+  },
+  {
+    "key": "ro.bootimage.build.fingerprint",
+    "value": "qti/msmnile_gvmq/msmnile_gvmq:14/UQ1A.240205.002/lijie00504241105:user/test-keys"
+  },
+  {
+    "key": "ro.bootimage.build.id",
+    "value": "UQ1A.240205.002"
+  },
+  {
+    "key": "ro.bootimage.build.tags",
+    "value": "test-keys"
+  },
+  {
+    "key": "ro.bootimage.build.type",
+    "value": "user"
+  },
+  {
+    "key": "ro.bootimage.build.version.incremental",
+    "value": "eng.lijie0.20260424.111052"
+  },
+  {
+    "key": "ro.bootimage.build.version.release",
+    "value": "14"
+  },
+  {
+    "key": "ro.bootimage.build.version.release_or_codename",
+    "value": "14"
+  },
+  {
+    "key": "ro.bootimage.build.version.sdk",
+    "value": "34"
+  },
+  {
+    "key": "ro.bootloader",
+    "value": "unknown"
+  },
+  {
+    "key": "ro.bootmode",
+    "value": "unknown"
+  },
+  {
+    "key": "ro.build.ab_update",
+    "value": "true"
+  },
+  {
+    "key": "ro.build.characteristics",
+    "value": "nosdcard"
+  },
+  {
+    "key": "ro.build.date",
+    "value": "Fri Apr 24 18:55:30 CST 2026"
+  },
+  {
+    "key": "ro.build.date.utc",
+    "value": "1777028130"
+  },
+  {
+    "key": "ro.build.description",
+    "value": "qssi_au-user 14 UQ1A.240205.002 eng.lijie0.20260424.110006 test-keys"
+  },
+  {
+    "key": "ro.build.display.id",
+    "value": "UQ1A.240205.002 test-keys"
+  },
+  {
+    "key": "ro.build.fingerprint",
+    "value": "qti/msmnile_gvmq/msmnile_gvmq:14/UQ1A.240205.002/eng.lijie0.20260424.110006:user/test-keys"
+  },
+  {
+    "key": "ro.build.flavor",
+    "value": "qssi_au-user"
+  },
+  {
+    "key": "ro.build.host",
+    "value": "c088b58c106e"
+  },
+  {
+    "key": "ro.build.id",
+    "value": "UQ1A.240205.002"
+  },
+  {
+    "key": "ro.build.product",
+    "value": "qssi_au"
+  },
+  {
+    "key": "ro.build.tags",
+    "value": "test-keys"
+  },
+  {
+    "key": "ro.build.type",
+    "value": "user"
+  },
+  {
+    "key": "ro.build.user",
+    "value": "lijie005"
+  },
+  {
+    "key": "ro.build.vehicletype",
+    "value": "V27"
+  },
+  {
+    "key": "ro.build.version.all_codenames",
+    "value": "REL"
+  },
+  {
+    "key": "ro.build.version.base_os",
+    "value": ""
+  },
+  {
+    "key": "ro.build.version.codename",
+    "value": "REL"
+  },
+  {
+    "key": "ro.build.version.incremental",
+    "value": "eng.lijie0.20260424.110006"
+  },
+  {
+    "key": "ro.build.version.known_codenames",
+    "value": "Base,Base11,Cupcake,Donut,Eclair,Eclair01,EclairMr1,Froyo,Gingerbread,GingerbreadMr1,Honeycomb,HoneycombMr1,HoneycombMr2,IceCreamSandwich,IceCreamSandwichMr1,JellyBean,JellyBeanMr1,JellyBeanMr2,Kitkat,KitkatWatch,Lollipop,LollipopMr1,M,N,NMr1,O,OMr1,P,Q,R,S,Sv2,Tiramisu,UpsideDownCake"
+  },
+  {
+    "key": "ro.build.version.min_supported_target_sdk",
+    "value": "28"
+  },
+  {
+    "key": "ro.build.version.preview_sdk",
+    "value": "0"
+  },
+  {
+    "key": "ro.build.version.preview_sdk_fingerprint",
+    "value": "REL"
+  },
+  {
+    "key": "ro.build.version.release",
+    "value": "14"
+  },
+  {
+    "key": "ro.build.version.release_or_codename",
+    "value": "14"
+  },
+  {
+    "key": "ro.build.version.release_or_preview_display",
+    "value": "14"
+  },
+  {
+    "key": "ro.build.version.sdk",
+    "value": "34"
+  },
+  {
+    "key": "ro.build.version.security_patch",
+    "value": "2024-11-01"
+  },
+  {
+    "key": "ro.hardware",
+    "value": "qcom"
+  },
+  {
+    "key": "ro.hardware.camera",
+    "value": "v4l2"
+  },
+  {
+    "key": "ro.hardware.egl",
+    "value": "adreno"
+  },
+  {
+    "key": "ro.hardware.keystore_desede",
+    "value": "true"
+  },
+  {
+    "key": "ro.hardware.nfc_nci",
+    "value": "nqx.default"
+  },
+  {
+    "key": "ro.hardware.sensors",
+    "value": "invensense"
+  },
+  {
+    "key": "ro.hardware.type",
+    "value": "automotive"
+  },
+  {
+    "key": "ro.hardware.vulkan",
+    "value": "adreno"
+  },
+  {
+    "key": "ro.kernel.version",
+    "value": "6.1"
+  },
+  {
+    "key": "ro.odm.build.date",
+    "value": "Fri Apr 24 19:05:14 CST 2026"
+  },
+  {
+    "key": "ro.odm.build.date.utc",
+    "value": "1777028714"
+  },
+  {
+    "key": "ro.odm.build.fingerprint",
+    "value": "qti/msmnile_gvmq/msmnile_gvmq:14/UQ1A.240205.002/lijie00504241105:user/test-keys"
+  },
+  {
+    "key": "ro.odm.build.version.incremental",
+    "value": "eng.lijie0.20260424.111052"
+  },
+  {
+    "key": "ro.opengles.version",
+    "value": "196610"
+  },
+  {
+    "key": "ro.product.ab_ota_partitions",
+    "value": "product,system,system_ext"
+  },
+  {
+    "key": "ro.product.board",
+    "value": "msmnile"
+  },
+  {
+    "key": "ro.product.bootimage.brand",
+    "value": "qti"
+  },
+  {
+    "key": "ro.product.bootimage.device",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.bootimage.manufacturer",
+    "value": "Qualcomm"
+  },
+  {
+    "key": "ro.product.bootimage.model",
+    "value": "msmnile_gvmq for arm64"
+  },
+  {
+    "key": "ro.product.bootimage.name",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.brand",
+    "value": "qti"
+  },
+  {
+    "key": "ro.product.build.date",
+    "value": "Fri Apr 24 18:55:30 CST 2026"
+  },
+  {
+    "key": "ro.product.build.date.utc",
+    "value": "1777028130"
+  },
+  {
+    "key": "ro.product.build.fingerprint",
+    "value": "qti/qssi_au/qssi_au:14/UQ1A.240205.002/lijie00504241055:user/test-keys"
+  },
+  {
+    "key": "ro.product.build.id",
+    "value": "UQ1A.240205.002"
+  },
+  {
+    "key": "ro.product.build.tags",
+    "value": "test-keys"
+  },
+  {
+    "key": "ro.product.build.type",
+    "value": "user"
+  },
+  {
+    "key": "ro.product.build.version.incremental",
+    "value": "eng.lijie0.20260424.110006"
+  },
+  {
+    "key": "ro.product.build.version.release",
+    "value": "14"
+  },
+  {
+    "key": "ro.product.build.version.release_or_codename",
+    "value": "14"
+  },
+  {
+    "key": "ro.product.build.version.sdk",
+    "value": "34"
+  },
+  {
+    "key": "ro.product.cpu.abi",
+    "value": "arm64-v8a"
+  },
+  {
+    "key": "ro.product.cpu.abilist",
+    "value": "arm64-v8a"
+  },
+  {
+    "key": "ro.product.cpu.abilist32",
+    "value": ""
+  },
+  {
+    "key": "ro.product.cpu.abilist64",
+    "value": "arm64-v8a"
+  },
+  {
+    "key": "ro.product.cpu.pagesize.max",
+    "value": "65536"
+  },
+  {
+    "key": "ro.product.device",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.first_api_level",
+    "value": "34"
+  },
+  {
+    "key": "ro.product.locale",
+    "value": "en-US"
+  },
+  {
+    "key": "ro.product.manufacturer",
+    "value": "Qualcomm"
+  },
+  {
+    "key": "ro.product.model",
+    "value": "msmnile_gvmq for arm64"
+  },
+  {
+    "key": "ro.product.name",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.odm.brand",
+    "value": "qti"
+  },
+  {
+    "key": "ro.product.odm.device",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.odm.manufacturer",
+    "value": "Qualcomm"
+  },
+  {
+    "key": "ro.product.odm.model",
+    "value": "msmnile_gvmq for arm64"
+  },
+  {
+    "key": "ro.product.odm.name",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.product.brand",
+    "value": "qti"
+  },
+  {
+    "key": "ro.product.product.device",
+    "value": "qssi_au"
+  },
+  {
+    "key": "ro.product.product.manufacturer",
+    "value": "QTI"
+  },
+  {
+    "key": "ro.product.product.model",
+    "value": "qssi system image for arm64"
+  },
+  {
+    "key": "ro.product.product.name",
+    "value": "qssi_au"
+  },
+  {
+    "key": "ro.product.system.brand",
+    "value": "qti"
+  },
+  {
+    "key": "ro.product.system.device",
+    "value": "qssi_au"
+  },
+  {
+    "key": "ro.product.system.manufacturer",
+    "value": "QTI"
+  },
+  {
+    "key": "ro.product.system.model",
+    "value": "qssi system image for arm64"
+  },
+  {
+    "key": "ro.product.system.name",
+    "value": "qssi_au"
+  },
+  {
+    "key": "ro.product.system_dlkm.brand",
+    "value": "qti"
+  },
+  {
+    "key": "ro.product.system_dlkm.device",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.system_dlkm.manufacturer",
+    "value": "Qualcomm"
+  },
+  {
+    "key": "ro.product.system_dlkm.model",
+    "value": "msmnile_gvmq for arm64"
+  },
+  {
+    "key": "ro.product.system_dlkm.name",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.system_ext.brand",
+    "value": "qti"
+  },
+  {
+    "key": "ro.product.system_ext.device",
+    "value": "qssi_au"
+  },
+  {
+    "key": "ro.product.system_ext.manufacturer",
+    "value": "QTI"
+  },
+  {
+    "key": "ro.product.system_ext.model",
+    "value": "qssi system image for arm64"
+  },
+  {
+    "key": "ro.product.system_ext.name",
+    "value": "qssi_au"
+  },
+  {
+    "key": "ro.product.vendor.brand",
+    "value": "qti"
+  },
+  {
+    "key": "ro.product.vendor.device",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.vendor.manufacturer",
+    "value": "Qualcomm"
+  },
+  {
+    "key": "ro.product.vendor.model",
+    "value": "msmnile_gvmq for arm64"
+  },
+  {
+    "key": "ro.product.vendor.name",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.vendor_dlkm.brand",
+    "value": "qti"
+  },
+  {
+    "key": "ro.product.vendor_dlkm.device",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.vendor_dlkm.manufacturer",
+    "value": "Qualcomm"
+  },
+  {
+    "key": "ro.product.vendor_dlkm.model",
+    "value": "msmnile_gvmq for arm64"
+  },
+  {
+    "key": "ro.product.vendor_dlkm.name",
+    "value": "msmnile_gvmq"
+  },
+  {
+    "key": "ro.product.vndk.version",
+    "value": "34"
+  },
+  {
+    "key": "ro.property_service.version",
+    "value": "2"
+  },
+  {
+    "key": "ro.serialno",
+    "value": "fa15e2b0"
+  },
+  {
+    "key": "ro.soc.manufacturer",
+    "value": "Qualcomm"
+  },
+  {
+    "key": "ro.soc.model",
+    "value": "SA8155P"
+  },
+  {
+    "key": "ro.system.build.date",
+    "value": "Fri Apr 24 18:55:30 CST 2026"
+  },
+  {
+    "key": "ro.system.build.date.utc",
+    "value": "1777028130"
+  },
+  {
+    "key": "ro.system.build.fingerprint",
+    "value": "qti/qssi_au/qssi_au:14/UQ1A.240205.002/lijie00504241055:user/test-keys"
+  },
+  {
+    "key": "ro.system.build.id",
+    "value": "UQ1A.240205.002"
+  },
+  {
+    "key": "ro.system.build.tags",
+    "value": "test-keys"
+  },
+  {
+    "key": "ro.system.build.type",
+    "value": "user"
+  },
+  {
+    "key": "ro.system.build.version.incremental",
+    "value": "eng.lijie0.20260424.110006"
+  },
+  {
+    "key": "ro.system.build.version.release",
+    "value": "14"
+  },
+  {
+    "key": "ro.system.build.version.release_or_codename",
+    "value": "14"
+  },
+  {
+    "key": "ro.system.build.version.sdk",
+    "value": "34"
+  },
+  {
+    "key": "ro.system.product.cpu.abilist",
+    "value": "arm64-v8a"
+  },
+  {
+    "key": "ro.system.product.cpu.abilist32",
+    "value": ""
+  },
+  {
+    "key": "ro.system.product.cpu.abilist64",
+    "value": "arm64-v8a"
+  },
+  {
+    "key": "ro.system_dlkm.build.date",
+    "value": "Fri Apr 24 19:05:14 CST 2026"
+  },
+  {
+    "key": "ro.system_dlkm.build.date.utc",
+    "value": "1777028714"
+  },
+  {
+    "key": "ro.system_dlkm.build.fingerprint",
+    "value": "qti/msmnile_gvmq/msmnile_gvmq:14/UQ1A.240205.002/lijie00504241105:user/test-keys"
+  },
+  {
+    "key": "ro.system_dlkm.build.id",
+    "value": "UQ1A.240205.002"
+  },
+  {
+    "key": "ro.system_dlkm.build.tags",
+    "value": "test-keys"
+  },
+  {
+    "key": "ro.system_dlkm.build.type",
+    "value": "user"
+  },
+  {
+    "key": "ro.system_dlkm.build.version.incremental",
+    "value": "eng.lijie0.20260424.111052"
+  },
+  {
+    "key": "ro.system_dlkm.build.version.release",
+    "value": "14"
+  },
+  {
+    "key": "ro.system_dlkm.build.version.release_or_codename",
+    "value": "14"
+  },
+  {
+    "key": "ro.system_dlkm.build.version.sdk",
+    "value": "34"
+  },
+  {
+    "key": "ro.system_ext.build.date",
+    "value": "Fri Apr 24 18:55:30 CST 2026"
+  },
+  {
+    "key": "ro.system_ext.build.date.utc",
+    "value": "1777028130"
+  },
+  {
+    "key": "ro.system_ext.build.fingerprint",
+    "value": "qti/qssi_au/qssi_au:14/UQ1A.240205.002/lijie00504241055:user/test-keys"
+  },
+  {
+    "key": "ro.system_ext.build.id",
+    "value": "UQ1A.240205.002"
+  },
+  {
+    "key": "ro.system_ext.build.tags",
+    "value": "test-keys"
+  },
+  {
+    "key": "ro.system_ext.build.type",
+    "value": "user"
+  },
+  {
+    "key": "ro.system_ext.build.version.incremental",
+    "value": "eng.lijie0.20260424.110006"
+  },
+  {
+    "key": "ro.system_ext.build.version.release",
+    "value": "14"
+  },
+  {
+    "key": "ro.system_ext.build.version.release_or_codename",
+    "value": "14"
+  },
+  {
+    "key": "ro.system_ext.build.version.sdk",
+    "value": "34"
+  },
+  {
+    "key": "ro.vendor.build.date",
+    "value": "Fri Apr 24 19:05:14 CST 2026"
+  },
+  {
+    "key": "ro.vendor.build.date.utc",
+    "value": "1777028714"
+  },
+  {
+    "key": "ro.vendor.build.fingerprint",
+    "value": "qti/msmnile_gvmq/msmnile_gvmq:14/UQ1A.240205.002/lijie00504241105:user/test-keys"
+  },
+  {
+    "key": "ro.vendor.build.id",
+    "value": "UQ1A.240205.002"
+  },
+  {
+    "key": "ro.vendor.build.security_patch",
+    "value": "2024-11-01"
+  },
+  {
+    "key": "ro.vendor.build.tags",
+    "value": "test-keys"
+  },
+  {
+    "key": "ro.vendor.build.type",
+    "value": "user"
+  },
+  {
+    "key": "ro.vendor.build.version.incremental",
+    "value": "eng.lijie0.20260424.111052"
+  },
+  {
+    "key": "ro.vendor.build.version.release",
+    "value": "14"
+  },
+  {
+    "key": "ro.vendor.build.version.release_or_codename",
+    "value": "14"
+  },
+  {
+    "key": "ro.vendor.build.version.sdk",
+    "value": "34"
+  },
+  {
+    "key": "ro.vendor.product.cpu.abilist",
+    "value": "arm64-v8a"
+  },
+  {
+    "key": "ro.vendor.product.cpu.abilist32",
+    "value": ""
+  },
+  {
+    "key": "ro.vendor.product.cpu.abilist64",
+    "value": "arm64-v8a"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.date",
+    "value": "Fri Apr 24 19:05:14 CST 2026"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.date.utc",
+    "value": "1777028714"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.fingerprint",
+    "value": "qti/msmnile_gvmq/msmnile_gvmq:14/UQ1A.240205.002/lijie00504241105:user/test-keys"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.id",
+    "value": "UQ1A.240205.002"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.tags",
+    "value": "test-keys"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.type",
+    "value": "user"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.version.incremental",
+    "value": "eng.lijie0.20260424.111052"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.version.release",
+    "value": "14"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.version.release_or_codename",
+    "value": "14"
+  },
+  {
+    "key": "ro.vendor_dlkm.build.version.sdk",
+    "value": "34"
+  },
+  {
+    "key": "ro.vndk.version",
+    "value": "34"
+  },
+  {
+    "key": "ro.wifi.channels",
+    "value": ""
+  },
+  {
+    "key": "sys.boot.reason",
+    "value": "reboot,"
+  },
+  {
+    "key": "sys.boot.reason.last",
+    "value": "reboot,"
+  },
+  {
+    "key": "sys.boot_completed",
+    "value": "1"
+  },
+  {
+    "key": "sys.bootstat.first_boot_completed",
+    "value": "1"
+  },
+  {
+    "key": "sys.rescue_boot_count",
+    "value": "1"
+  },
+  {
+    "key": "sys.vehicle.hardware.pki.sn",
+    "value": "10_703004072AA_11_0FS_12_26060500862"
+  },
+  {
+    "key": "sys.vehicle.hardware.vin.code",
+    "value": "[REDACTED]"
+  },
+  {
+    "key": "sys.wifitracing.started",
+    "value": "1"
+  },
+  {
+    "key": "vehicle.persist.hardware.pki.sn",
+    "value": "10_703004072AA_11_0FS_12_26060500862"
+  },
+  {
+    "key": "vehicle.persist.hardware.pki.uuid",
+    "value": "4072AA2606050862"
+  }
+]

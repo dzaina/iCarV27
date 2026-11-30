@@ -1,0 +1,203 @@
+# Дашборд «Дом» — стиль iCAR V27
+title: Дом
+views:
+  - title: Мост
+    path: bridge
+    type: sections
+    max_columns: 3
+    sections:
+      - type: grid
+        cards:
+          - type: markdown
+            content: |
+              ## Дом ↔ iCAR
+              {% if is_state('binary_sensor.icar_channel_open', 'on') %}
+              🟢 **Канал открыт** · машина в домашней сети, обмен разрешён
+              {% else %}
+              🔴 **Канал закрыт** · включите «домашняя сеть» и «отдачу» на вкладке iCAR
+              {% endif %}
+          - type: tile
+            entity: binary_sensor.icar_channel_open
+            name: Связь с машиной
+            icon: mdi:car-wireless
+            color: green
+          - type: tile
+            entity: input_boolean.icar_at_home
+            name: Домашняя сеть
+            icon: mdi:home-map-marker
+            color: green
+            features:
+              - type: toggle
+          - type: tile
+            entity: input_boolean.icar_ha_publish
+            name: Отдача телеметрии
+            icon: mdi:upload-network
+            color: blue
+            features:
+              - type: toggle
+
+      - type: grid
+        title: Снимок с машины
+        cards:
+          - type: tile
+            entity: input_number.icar_battery_soc
+            name: Батарея
+            icon: mdi:battery
+            color: green
+            vertical: true
+          - type: tile
+            entity: input_number.icar_fuel_liters
+            name: Бензин
+            icon: mdi:gas-station
+            color: amber
+            vertical: true
+          - type: tile
+            entity: input_number.icar_range_total
+            name: Запас хода
+            icon: mdi:map-marker-distance
+            color: blue
+            vertical: true
+          - type: tile
+            entity: input_number.icar_battery_temp
+            name: Пакет °C
+            icon: mdi:thermometer
+            color: amber
+            vertical: true
+          - type: tile
+            entity: sensor.icar_battery_kwh
+            name: Энергия пакета
+            icon: mdi:lightning-bolt
+            color: green
+            vertical: true
+          - type: tile
+            entity: sensor.icar_channel_status
+            name: Статус
+            icon: mdi:lan
+            color: green
+            vertical: true
+
+      - type: grid
+        title: Сеть
+        cards:
+          - type: markdown
+            content: |
+              **SSID домашней сети**
+              `{{ states('input_text.icar_home_ssid') }}`
+          - type: entities
+            show_header_toggle: false
+            entities:
+              - entity: input_text.icar_home_ssid
+              - entity: input_boolean.icar_at_home
+              - entity: input_boolean.icar_ha_publish
+
+  - title: Комнаты
+    path: rooms
+    type: sections
+    max_columns: 3
+    sections:
+      - type: grid
+        cards:
+          - type: markdown
+            content: |
+              ## Устройства дома
+              Подставьте свои `entity_id` в этот файл (см. `/config/ENTITY_MAP.md`).
+              Пока карточки могут быть «недоступны» — это нормально до замены.
+      - type: grid
+        title: Климат и свет
+        cards:
+          - type: tile
+            entity: sensor.living_room_temperature
+            name: Гостиная
+            icon: mdi:thermometer
+            color: blue
+            vertical: true
+          - type: tile
+            entity: light.living_room
+            name: Свет гостиная
+            icon: mdi:ceiling-light
+            color: amber
+            vertical: true
+            features:
+              - type: toggle
+          - type: tile
+            entity: light.kitchen
+            name: Кухня
+            icon: mdi:lightbulb-group
+            color: amber
+            vertical: true
+            features:
+              - type: toggle
+          - type: tile
+            entity: climate.living_room
+            name: Климат
+            icon: mdi:thermostat
+            color: blue
+            vertical: true
+            features:
+              - type: target-temperature
+      - type: grid
+        title: Люди и безопасность
+        cards:
+          - type: tile
+            entity: person.ilia
+            name: Кто дома
+            icon: mdi:account-home
+            color: green
+            vertical: true
+          - type: tile
+            entity: cover.gate
+            name: Ворота
+            icon: mdi:gate
+            color: grey
+            vertical: true
+            features:
+              - type: cover-open-close
+          - type: tile
+            entity: alarm_control_panel.home
+            name: Охрана
+            icon: mdi:shield-home
+            color: amber
+            vertical: true
+          - type: tile
+            entity: switch.ev_charger
+            name: Розетка EV
+            icon: mdi:ev-station
+            color: green
+            vertical: true
+            features:
+              - type: toggle
+      - type: grid
+        title: Сцены
+        cards:
+          - type: button
+            name: Я дома
+            icon: mdi:home-import-outline
+            tap_action:
+              action: call-service
+              service: scene.turn_on
+              target:
+                entity_id: scene.im_home
+          - type: button
+            name: Ухожу
+            icon: mdi:home-export-outline
+            tap_action:
+              action: call-service
+              service: scene.turn_on
+              target:
+                entity_id: scene.leaving
+          - type: button
+            name: Ночь
+            icon: mdi:weather-night
+            tap_action:
+              action: call-service
+              service: scene.turn_on
+              target:
+                entity_id: scene.night
+          - type: button
+            name: Кино
+            icon: mdi:movie-open
+            tap_action:
+              action: call-service
+              service: scene.turn_on
+              target:
+                entity_id: scene.movie

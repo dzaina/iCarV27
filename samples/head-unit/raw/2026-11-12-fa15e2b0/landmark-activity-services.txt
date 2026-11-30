@@ -1,0 +1,179 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{fc6d62b u0 com.landmark.adapter.service/.AdapterApiService}
+    intent={pkg=com.landmark.adapter.service cmp=com.landmark.adapter.service/.AdapterApiService}
+    packageName=com.landmark.adapter.service
+    processName=com.landmark.adapter.service
+    baseDir=/system_ext/priv-app/ICARAdapterService/ICARAdapterService.apk
+    dataDir=/data/user/0/com.landmark.adapter.service
+    app=ProcessRecord{f5fb7ab 3159:com.landmark.adapter.service/1000}
+    mAllowWhileInUsePermissionInFgsReason=PROC_STATE_PERSISTENT
+    mAllowWIUInBindService=PROC_STATE_PERSISTENT
+    mAllowWIUByBindings=DENIED
+    allowUiJobScheduling=false
+    recentCallingPackage=com.mychery.travel
+    recentCallingUid=1000
+    allowStartForeground=PROC_STATE_PERSISTENT
+    mAllowStartInBindService=PROC_STATE_PERSISTENT
+    mAllowStartByBindings=DENIED
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.landmark.adapter.service; callingUid: 1000; uidState: PER ; uidBFSL: [BFSL]; intent: Intent { cmp=com.landmark.adapter.service/.AdapterApiService }; code:PROC_STATE_PERSISTENT; tempAllowListReason:<fg-service-launch,reasonCode:SERVICE_LAUNCH,duration:30000,callingUid:1000>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+    createTime=-2d14h39m42s513ms startingBgTimeout=--
+    lastActivity=-15h38m38s290ms restartTime=-15h38m50s299ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=false callStart=true lastStartId=2
+ startCommandResult=1
+    Bindings:
+    * IntentBindRecord{9572ef2 CREATE}:
+      intent={pkg=com.landmark.adapter.service cmp=com.landmark.adapter.service/.AdapterApiService}
+      binder=android.os.BinderProxy@b98e943
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{3ffebc0 ProcessRecord{13b4cd 5304:com.landmark.systemui.plugin/1000}}
+        Per-process Connections:
+          ConnectionRecord{3c84460 u0 CR com.landmark.adapter.service/.AdapterApiService:@a9ec063 flags=0x1}
+      * Client AppBindRecord{44c10f9 ProcessRecord{9ba7a4 3672:com.mychery.multimedia:mediaCenter/1000}}
+        Per-process Connections:
+          ConnectionRecord{549c700 u0 CR com.landmark.adapter.service/.AdapterApiService:@b402983 flags=0x1}
+      * Client AppBindRecord{b25483e ProcessRecord{1b3ea4d 4790:com.chery.hvac/1000}}
+        Per-process Connections:
+          ConnectionRecord{10003da u0 CR com.landmark.adapter.service/.AdapterApiService:@98c4985 flags=0x1}
+      * Client AppBindRecord{8d6d69f ProcessRecord{28e985f 1846:com.android.car/1000}}
+        Per-process Connections:
+          ConnectionRecord{fafc639 u0 CR com.landmark.adapter.service/.AdapterApiService:@4f82e00 flags=0x1}
+      * Client AppBindRecord{6d803ec ProcessRecord{38556c1 3076:com.landmark.instrumentcluster/1000}}
+        Per-process Connections:
+          ConnectionRecord{ea30fc9 u0 CR com.landmark.adapter.service/.AdapterApiService:@88b63d0 flags=0x1}
+      * Client AppBindRecord{fb3c3b5 ProcessRecord{3b389ca 3688:com.fce.devicecontrolservice/1000}}
+        Per-process Connections:
+          ConnectionRecord{279554d u0 CR com.landmark.adapter.service/.AdapterApiService:@248fce4 flags=0x1}
+      * Client AppBindRecord{829aa4a ProcessRecord{40f9dad 5329:com.mychery.travel/1000}}
+        Per-process Connections:
+          ConnectionRecord{22e175e u0 CR com.landmark.adapter.service/.AdapterApiService:@f082899 flags=0x1}
+      * Client AppBindRecord{adc3dbb ProcessRecord{52cc29f 3126:com.mychery.carsettings/1000}}
+        Per-process Connections:
+          ConnectionRecord{166aa5a u0 CR com.landmark.adapter.service/.AdapterApiService:@f637a05 flags=0x1}
+      * Client AppBindRecord{43772d8 ProcessRecord{586d9c0 4476:com.chery.hvac:remote/1000}}
+        Per-process Connections:
+          ConnectionRecord{e40fa6a u0 CR com.landmark.adapter.service/.AdapterApiService:@493c055 flags=0x1}
+      * Client AppBindRecord{ba9e631 ProcessRecord{62f0ba8 3067:com.landmark.timeupdateservice/1000}}
+        Per-process Connections:
+          ConnectionRecord{46bdf1c u0 CR com.landmark.adapter.service/.AdapterApiService:@411608f flags=0x1}
+      * Client AppBindRecord{6602116 ProcessRecord{66deb20 4773:com.landmark.otaservice/1000}}
+        Per-process Connections:
+          ConnectionRecord{f0f243d u0 CR com.landmark.adapter.service/.AdapterApiService:@9c9f194 flags=0x1}
+      * Client AppBindRecord{e06fa97 ProcessRecord{6bb429a 3051:com.mychery.dvr/1000}}
+        Per-process Connections:
+          ConnectionRecord{79735ab u0 CR com.landmark.adapter.service/.AdapterApiService:@bf6cbfa flags=0x1}
+      * Client AppBindRecord{11ce484 ProcessRecord{714f5d1 4327:com.autoai.vrservice/1000}}
+        Per-process Connections:
+          ConnectionRecord{ca88dd u0 CR com.landmark.adapter.service/.AdapterApiService:@5b784b4 flags=0x1}
+      * Client AppBindRecord{905b46d ProcessRecord{7c64b45 3049:com.fce.eol.cloud/1000}}
+        Per-process Connections:
+          ConnectionRecord{233e2ec u0 CR com.landmark.adapter.service/.AdapterApiService:@cad19f flags=0x1}
+      * Client AppBindRecord{db538a2 ProcessRecord{968d533 3152:com.qirui.adas.v23Object/1000}}
+        Per-process Connections:
+          ConnectionRecord{ab29c18 u0 CR com.landmark.adapter.service/.AdapterApiService:@79143fb flags=0x1}
+      * Client AppBindRecord{cb6a933 ProcessRecord{bc71d49 3192:com.mach.avmservice/1000}}
+        Per-process Connections:
+          ConnectionRecord{ed2d029 u0 CR com.landmark.adapter.service/.AdapterApiService:@65a69b0 flags=0x1}
+      * Client AppBindRecord{1c5c4f0 ProcessRecord{c1bd9a1 2147:com.android.systemui/u0a81}}
+        Per-process Connections:
+          ConnectionRecord{715c2d9 u0 CR com.landmark.adapter.service/.AdapterApiService:@ebbb920 flags=0x1}
+      * Client AppBindRecord{4d62a69 ProcessRecord{e707231 3143:com.landmark.hardkeyservice/1000}}
+        Per-process Connections:
+          ConnectionRecord{c42767e u0 CR com.landmark.adapter.service/.AdapterApiService:@a841039 flags=0x1}
+      * Client AppBindRecord{6523cee ProcessRecord{ecf9dfd 3113:com.mychery.scene/1000}}
+        Per-process Connections:
+          ConnectionRecord{9c12469 u0 CR com.landmark.adapter.service/.AdapterApiService:@ff866f0 flags=0x1}
+      * Client AppBindRecord{da8a58f ProcessRecord{efa1df8 3357:com.landmark.icarlauncher/1000}}
+        Per-process Connections:
+          ConnectionRecord{2ec680e u0 CR com.landmark.adapter.service/.AdapterApiService:@d5f8e09 flags=0x1}
+      * Client AppBindRecord{eda401c ProcessRecord{f5fb7ab 3159:com.landmark.adapter.service/1000}}
+        Per-process Connections:
+          ConnectionRecord{c2ff9f6 u0 CR com.landmark.adapter.service/.AdapterApiService:@ca01691 flags=0x1}
+    All Connections:
+      ConnectionRecord{233e2ec u0 CR com.landmark.adapter.service/.AdapterApiService:@cad19f flags=0x1}
+      ConnectionRecord{279554d u0 CR com.landmark.adapter.service/.AdapterApiService:@248fce4 flags=0x1}
+      ConnectionRecord{46bdf1c u0 CR com.landmark.adapter.service/.AdapterApiService:@411608f flags=0x1}
+      ConnectionRecord{e40fa6a u0 CR com.landmark.adapter.service/.AdapterApiService:@493c055 flags=0x1}
+      ConnectionRecord{fafc639 u0 CR com.landmark.adapter.service/.AdapterApiService:@4f82e00 flags=0x1}
+      ConnectionRecord{ca88dd u0 CR com.landmark.adapter.service/.AdapterApiService:@5b784b4 flags=0x1}
+      ConnectionRecord{ed2d029 u0 CR com.landmark.adapter.service/.AdapterApiService:@65a69b0 flags=0x1}
+      ConnectionRecord{ab29c18 u0 CR com.landmark.adapter.service/.AdapterApiService:@79143fb flags=0x1}
+      ConnectionRecord{ea30fc9 u0 CR com.landmark.adapter.service/.AdapterApiService:@88b63d0 flags=0x1}
+      ConnectionRecord{10003da u0 CR com.landmark.adapter.service/.AdapterApiService:@98c4985 flags=0x1}
+      ConnectionRecord{f0f243d u0 CR com.landmark.adapter.service/.AdapterApiService:@9c9f194 flags=0x1}
+      ConnectionRecord{c42767e u0 CR com.landmark.adapter.service/.AdapterApiService:@a841039 flags=0x1}
+      ConnectionRecord{3c84460 u0 CR com.landmark.adapter.service/.AdapterApiService:@a9ec063 flags=0x1}
+      ConnectionRecord{549c700 u0 CR com.landmark.adapter.service/.AdapterApiService:@b402983 flags=0x1}
+      ConnectionRecord{79735ab u0 CR com.landmark.adapter.service/.AdapterApiService:@bf6cbfa flags=0x1}
+      ConnectionRecord{c2ff9f6 u0 CR com.landmark.adapter.service/.AdapterApiService:@ca01691 flags=0x1}
+      ConnectionRecord{2ec680e u0 CR com.landmark.adapter.service/.AdapterApiService:@d5f8e09 flags=0x1}
+      ConnectionRecord{715c2d9 u0 CR com.landmark.adapter.service/.AdapterApiService:@ebbb920 flags=0x1}
+      ConnectionRecord{22e175e u0 CR com.landmark.adapter.service/.AdapterApiService:@f082899 flags=0x1}
+      ConnectionRecord{166aa5a u0 CR com.landmark.adapter.service/.AdapterApiService:@f637a05 flags=0x1}
+      ConnectionRecord{9c12469 u0 CR com.landmark.adapter.service/.AdapterApiService:@ff866f0 flags=0x1}
+
+  Connection bindings to services:
+  * ConnectionRecord{233e2ec u0 CR com.landmark.adapter.service/.AdapterApiService:@cad19f flags=0x1}
+    binding=AppBindRecord{905b46d com.landmark.adapter.service/.AdapterApiService:com.fce.eol.cloud}
+    conn=android.os.BinderProxy@cad19f flags=0x1
+  * ConnectionRecord{279554d u0 CR com.landmark.adapter.service/.AdapterApiService:@248fce4 flags=0x1}
+    binding=AppBindRecord{fb3c3b5 com.landmark.adapter.service/.AdapterApiService:com.fce.devicecontrolservice}
+    conn=android.os.BinderProxy@248fce4 flags=0x1
+  * ConnectionRecord{46bdf1c u0 CR com.landmark.adapter.service/.AdapterApiService:@411608f flags=0x1}
+    binding=AppBindRecord{ba9e631 com.landmark.adapter.service/.AdapterApiService:com.landmark.timeupdateservice}
+    conn=android.os.BinderProxy@411608f flags=0x1
+  * ConnectionRecord{e40fa6a u0 CR com.landmark.adapter.service/.AdapterApiService:@493c055 flags=0x1}
+    binding=AppBindRecord{43772d8 com.landmark.adapter.service/.AdapterApiService:com.chery.hvac:remote}
+    conn=android.os.BinderProxy@493c055 flags=0x1
+  * ConnectionRecord{fafc639 u0 CR com.landmark.adapter.service/.AdapterApiService:@4f82e00 flags=0x1}
+    binding=AppBindRecord{8d6d69f com.landmark.adapter.service/.AdapterApiService:com.android.car}
+    conn=android.os.BinderProxy@4f82e00 flags=0x1
+  * ConnectionRecord{ca88dd u0 CR com.landmark.adapter.service/.AdapterApiService:@5b784b4 flags=0x1}
+    binding=AppBindRecord{11ce484 com.landmark.adapter.service/.AdapterApiService:com.autoai.vrservice}
+    conn=android.os.BinderProxy@5b784b4 flags=0x1
+  * ConnectionRecord{ed2d029 u0 CR com.landmark.adapter.service/.AdapterApiService:@65a69b0 flags=0x1}
+    binding=AppBindRecord{cb6a933 com.landmark.adapter.service/.AdapterApiService:com.mach.avmservice}
+    conn=android.os.BinderProxy@65a69b0 flags=0x1
+  * ConnectionRecord{ab29c18 u0 CR com.landmark.adapter.service/.AdapterApiService:@79143fb flags=0x1}
+    binding=AppBindRecord{db538a2 com.landmark.adapter.service/.AdapterApiService:com.qirui.adas.v23Object}
+    conn=android.os.BinderProxy@79143fb flags=0x1
+  * ConnectionRecord{ea30fc9 u0 CR com.landmark.adapter.service/.AdapterApiService:@88b63d0 flags=0x1}
+    binding=AppBindRecord{6d803ec com.landmark.adapter.service/.AdapterApiService:com.landmark.instrumentcluster}
+    conn=android.os.BinderProxy@88b63d0 flags=0x1
+  * ConnectionRecord{10003da u0 CR com.landmark.adapter.service/.AdapterApiService:@98c4985 flags=0x1}
+    binding=AppBindRecord{b25483e com.landmark.adapter.service/.AdapterApiService:com.chery.hvac}
+    conn=android.os.BinderProxy@98c4985 flags=0x1
+  * ConnectionRecord{f0f243d u0 CR com.landmark.adapter.service/.AdapterApiService:@9c9f194 flags=0x1}
+    binding=AppBindRecord{6602116 com.landmark.adapter.service/.AdapterApiService:com.landmark.otaservice}
+    conn=android.os.BinderProxy@9c9f194 flags=0x1
+  * ConnectionRecord{c42767e u0 CR com.landmark.adapter.service/.AdapterApiService:@a841039 flags=0x1}
+    binding=AppBindRecord{4d62a69 com.landmark.adapter.service/.AdapterApiService:com.landmark.hardkeyservice}
+    conn=android.os.BinderProxy@a841039 flags=0x1
+  * ConnectionRecord{3c84460 u0 CR com.landmark.adapter.service/.AdapterApiService:@a9ec063 flags=0x1}
+    binding=AppBindRecord{3ffebc0 com.landmark.adapter.service/.AdapterApiService:com.landmark.systemui.plugin}
+    conn=android.os.BinderProxy@a9ec063 flags=0x1
+  * ConnectionRecord{549c700 u0 CR com.landmark.adapter.service/.AdapterApiService:@b402983 flags=0x1}
+    binding=AppBindRecord{44c10f9 com.landmark.adapter.service/.AdapterApiService:com.mychery.multimedia:mediaCenter}
+    conn=android.os.BinderProxy@b402983 flags=0x1
+  * ConnectionRecord{79735ab u0 CR com.landmark.adapter.service/.AdapterApiService:@bf6cbfa flags=0x1}
+    binding=AppBindRecord{e06fa97 com.landmark.adapter.service/.AdapterApiService:com.mychery.dvr}
+    conn=android.os.BinderProxy@bf6cbfa flags=0x1
+  * ConnectionRecord{c2ff9f6 u0 CR com.landmark.adapter.service/.AdapterApiService:@ca01691 flags=0x1}
+    binding=AppBindRecord{eda401c com.landmark.adapter.service/.AdapterApiService:com.landmark.adapter.service}
+    conn=android.os.BinderProxy@ca01691 flags=0x1
+  * ConnectionRecord{2ec680e u0 CR com.landmark.adapter.service/.AdapterApiService:@d5f8e09 flags=0x1}
+    binding=AppBindRecord{da8a58f com.landmark.adapter.service/.AdapterApiService:com.landmark.icarlauncher}
+    conn=android.os.BinderProxy@d5f8e09 flags=0x1
+  * ConnectionRecord{715c2d9 u0 CR com.landmark.adapter.service/.AdapterApiService:@ebbb920 flags=0x1}
+    binding=AppBindRecord{1c5c4f0 com.landmark.adapter.service/.AdapterApiService:com.android.systemui}
+    conn=android.os.BinderProxy@ebbb920 flags=0x1
+  * ConnectionRecord{22e175e u0 CR com.landmark.adapter.service/.AdapterApiService:@f082899 flags=0x1}
+    binding=AppBindRecord{829aa4a com.landmark.adapter.service/.AdapterApiService:com.mychery.travel}
+    conn=android.os.BinderProxy@f082899 flags=0x1
+  * ConnectionRecord{166aa5a u0 CR com.landmark.adapter.service/.AdapterApiService:@f637a05 flags=0x1}
+    binding=AppBindRecord{adc3dbb com.landmark.adapter.service/.AdapterApiService:com.mychery.carsettings}
+    conn=android.os.BinderProxy@f637a05 flags=0x1
+  * ConnectionRecord{9c12469 u0 CR com.landmark.adapter.service/.AdapterApiService:@ff866f0 flags=0x1}
+    binding=AppBindRecord{6523cee com.landmark.adapter.service/.AdapterApiService:com.mychery.scene}
+    conn=android.os.BinderProxy@ff866f0 flags=0x1

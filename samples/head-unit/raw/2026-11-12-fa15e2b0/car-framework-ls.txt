@@ -1,0 +1,7 @@
+-rw-r--r-- 1 root root  110169 2009-01-01 04:00 /system/framework/android.car.builtin.jar
+-rw-r--r-- 1 root root 1437413 2009-01-01 04:00 /system/framework/android.car.jar
+-rw-r--r-- 1 root root    1756 2009-01-01 04:00 /system/framework/boot-android.car.builtin.vdex
+-rw-r--r-- 1 root root   25640 2009-01-01 04:00 /system/framework/boot-android.car.vdex
+-rw-r--r-- 1 root root   43854 2009-01-01 04:00 /system/framework/car-frameworks-service-module.jar
+-rw-r--r-- 1 root root  335290 2009-01-01 04:00 /system/framework/car-frameworks-service.jar
+-rw-r--r-- 1 root root   28568 2009-01-01 04:00 /system_ext/framework/androidx.window.sidecar.jar

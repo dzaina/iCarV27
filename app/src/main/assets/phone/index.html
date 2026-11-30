@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<title>iCAR V27</title>
+<style>
+:root {
+  --bg: #0b0f14;
+  --card: #141c24;
+  --elev: #1b2530;
+  --line: #263342;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --dim: #64748b;
+  --green: #2ee59d;
+  --orange: #f59e0b;
+  --blue: #3b82f6;
+  --danger: #ef4444;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+header {
+  padding: 16px 16px 10px;
+  border-bottom: 1px solid var(--line);
+  position: sticky; top: 0; background: rgba(11,15,20,.94); backdrop-filter: blur(8px); z-index: 2;
+}
+h1 { margin: 0; font-size: 20px; letter-spacing: .02em; }
+h1 span { color: var(--green); }
+.sub { color: var(--muted); font-size: 12px; margin-top: 4px; }
+nav {
+  display: flex; gap: 6px; padding: 10px 16px; position: sticky; top: 62px;
+  background: var(--bg); z-index: 2; border-bottom: 1px solid var(--line);
+}
+nav button {
+  flex: 1; border: 0; border-radius: 999px; padding: 10px 8px;
+  background: var(--elev); color: var(--muted); font-weight: 600; font-size: 13px;
+}
+nav button.on { background: var(--green); color: #0b0f14; }
+main { padding: 14px 16px 40px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 14px; margin-bottom: 10px;
+}
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.label { color: var(--muted); font-size: 11px; }
+.value { font-size: 22px; font-weight: 700; margin-top: 2px; }
+.value.sm { font-size: 16px; }
+.green { color: var(--green); }
+.orange { color: var(--orange); }
+.row { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+.muted { color: var(--muted); font-size: 12px; }
+.dim { color: var(--dim); font-size: 11px; }
+.err { color: var(--danger); padding: 20px; text-align: center; }
+.btn {
+  border: 0; border-radius: 10px; padding: 10px 12px; font-weight: 650; font-size: 13px;
+  background: var(--elev); color: var(--text);
+}
+.btn.primary { background: var(--green); color: #0b0f14; }
+.btn.danger { background: rgba(239,68,68,.18); color: #fca5a5; }
+.btn:disabled { opacity: .45; }
+textarea, input[type=file] {
+  width: 100%; background: var(--elev); color: var(--text); border: 1px solid var(--line);
+  border-radius: 10px; padding: 10px; font-size: 13px;
+}
+textarea { min-height: 120px; resize: vertical; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.list-item { margin-bottom: 8px; }
+.list-item h3 { margin: 0 0 4px; font-size: 15px; }
+.pill {
+  display: inline-block; padding: 3px 8px; border-radius: 999px;
+  background: var(--elev); color: var(--muted); font-size: 11px; margin-right: 4px;
+}
+.hidden { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <h1><span>iCAR</span> V27</h1>
+  <div class="sub" id="conn">Подключение…</div>
+</header>
+<nav>
+  <button class="on" data-tab="live">Авто</button>
+  <button data-tab="trips">Поездки</button>
+  <button data-tab="plans">Планы</button>
+</nav>
+<main>
+  <section id="tab-live">
+    <div class="grid" id="live-grid"></div>
+    <div class="card" style="margin-top:10px">
+      <div class="label">Сейчас</div>
+      <div class="muted" id="live-note">—</div>
+    </div>
+  </section>
+  <section id="tab-trips" class="hidden">
+    <div id="trips-list"></div>
+  </section>
+  <section id="tab-plans" class="hidden">
+    <div class="card">
+      <div class="row" style="margin-bottom:8px">
+        <div>
+          <div style="font-weight:700">Отправить маршрут</div>
+          <div class="dim">JSON с полями name и points[] · сохранится на этой машине</div>
+        </div>
+      </div>
+      <input type="file" id="plan-file" accept="application/json,.json,text/plain"/>
+      <textarea id="plan-json" placeholder='{"name":"Самара — Курск","points":[{"name":"Старт","type":"check","at":"2026-12-01T05:30:00+04:00","lat":53.2,"lon":50.1}]}' style="margin-top:8px"></textarea>
+      <div class="row" style="margin-top:8px">
+        <button class="btn primary" id="plan-send">Отправить на голову</button>
+        <span class="muted" id="plan-status"></span>
+      </div>
+    </div>
+    <div id="plans-list"></div>
+  </section>
+</main>
+<script>
+const key = new URLSearchParams(location.search).get("k") || "";
+const hdr = () => ({ "X-Icar-Key": key, "Accept": "application/json" });
+const api = (path, opt = {}) => fetch(path + (path.includes("?") ? "&" : "?") + "k=" + encodeURIComponent(key), {
+  ...opt,
+  headers: { ...hdr(), ...(opt.headers || {}) },
+}).then(async r => {
+  const text = await r.text();
+  let data = null;
+  try { data = text ? JSON.parse(text) : null; } catch (_) { data = { raw: text }; }
+  if (!r.ok) throw new Error((data && data.error) || ("Ошибка " + r.status));
+  return data;
+});
+
+function fmt(n, d = 0) {
+  if (n == null || Number.isNaN(n)) return "—";
+  return Number(n).toLocaleString("ru-RU", { maximumFractionDigits: d, minimumFractionDigits: d });
+}
+function dur(ms) {
+  if (!ms) return "—";
+  const m = Math.round(ms / 60000);
+  if (m < 60) return m + " мин";
+  return Math.floor(m / 60) + " ч " + (m % 60) + " мин";
+}
+function when(ms) {
+  if (!ms) return "";
+  return new Date(ms).toLocaleString("ru-RU", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+}
+
+document.querySelectorAll("nav button").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b === btn));
+    ["live","trips","plans"].forEach(t => {
+      document.getElementById("tab-" + t).classList.toggle("hidden", t !== btn.dataset.tab);
+    });
+    if (btn.dataset.tab === "trips") loadTrips();
+    if (btn.dataset.tab === "plans") loadPlans();
+  };
+});
+
+function card(label, value, cls) {
+  return `<div class="card"><div class="label">${label}</div><div class="value ${cls || ""}">${value}</div></div>`;
+}
+
+async function loadLive() {
+  try {
+    const s = await api("/v1/live");
+    document.getElementById("conn").textContent =
+      (s.ssid ? ("Wi‑Fi · " + s.ssid) : "На связи с головой") +
+      (s.gear ? (" · " + s.gear) : "");
+    document.getElementById("live-grid").innerHTML =
+      card("Батарея", fmt(s.soc, 0) + "%", "green") +
+      card("Бензин", s.fuelL != null ? (fmt(s.fuelL, 1) + " л") : "—", "orange") +
+      card("Запас всего", s.rangeKm != null ? (fmt(s.rangeKm, 0) + " км") : "—") +
+      card("Запас батареи", s.batteryRangeKm != null ? (fmt(s.batteryRangeKm, 0) + " км") : "—", "green") +
+      card("Запас бензина", s.fuelRangeKm != null ? (fmt(s.fuelRangeKm, 0) + " км") : "—", "orange") +
+      card("Скорость", s.speedKmh != null ? (fmt(s.speedKmh, 0) + " км/ч") : "—") +
+      card("Одометр", s.odoKm != null ? (fmt(s.odoKm, 1) + " км") : "—", "sm") +
+      card("Зарядка", s.chargeKw != null ? (fmt(s.chargeKw, 1) + " кВт") : "—", "sm");
+    const bits = [];
+    if (s.measuring) bits.push("идёт замер поездки");
+    if (s.outdoorC != null) bits.push("за бортом " + fmt(s.outdoorC, 0) + " °C");
+    if (s.tripAKm != null) bits.push("поездка A " + fmt(s.tripAKm, 1) + " км");
+    document.getElementById("live-note").textContent = bits.join(" · ") || "Телеметрия с головы";
+  } catch (e) {
+    document.getElementById("conn").textContent = e.message || "Нет связи";
+    document.getElementById("live-grid").innerHTML = `<div class="err">${e.message || "Нет связи с головой"}</div>`;
+  }
+}
+
+async function loadTrips() {
+  const box = document.getElementById("trips-list");
+  box.innerHTML = `<div class="muted">Загружаю…</div>`;
+  try {
+    const data = await api("/v1/trips");
+    const trips = data.trips || [];
+    if (!trips.length) {
+      box.innerHTML = `<div class="card muted">Сохранённых поездок нет</div>`;
+      return;
+    }
+    const totalKm = trips.reduce((a, t) => a + (t.km || 0), 0);
+    box.innerHTML =
+      `<div class="card"><div class="label">Сводка</div><div class="value sm">${trips.length} поездок · ${fmt(totalKm, 1)} км</div></div>` +
+      trips.map(t => `
+        <div class="card list-item">
+          <h3>${escapeHtml(t.name || "Поездка")}</h3>
+          <div class="muted">${when(t.endedAt || t.startedAt)} · ${fmt(t.km, 1)} км · в пути ${dur(t.driveMs)}</div>
+          <div class="dim" style="margin-top:4px">
+            батарея ${t.socStart != null ? fmt(t.socStart,0)+"→"+fmt(t.socNow,0)+"%" : "—"}
+            · бензин ${t.fuelL != null ? fmt(t.fuelL,1)+" л" : "—"}
+            · ${t.batteryKwh != null ? fmt(t.batteryKwh,1)+" кВт·ч" : "—"}
+          </div>
+        </div>`).join("");
+  } catch (e) {
+    box.innerHTML = `<div class="err">${escapeHtml(e.message)}</div>`;
+  }
+}
+
+async function loadPlans() {
+  const box = document.getElementById("plans-list");
+  box.innerHTML = `<div class="muted">Загружаю…</div>`;
+  try {
+    const data = await api("/v1/routes");
+    const routes = data.routes || [];
+    if (!routes.length) {
+      box.innerHTML = `<div class="card muted">Планов на этой машине пока нет</div>`;
+      return;
+    }
+    box.innerHTML = routes.map(r => {
+      const stops = r.stops || [];
+      const preview = stops.slice(0, 4).map(s =>
+        `<span class="pill">${escapeHtml((s.kind || s.type || "точка") + " · " + (s.name || ""))}</span>`
+      ).join("");
+      return `<div class="card list-item">
+        <div class="row">
+          <div style="flex:1;min-width:0">
+            <h3>${escapeHtml(r.name || "Маршрут")}</h3>
+            <div class="muted">${stops.length} точек · принят ${when(r.receivedAt)}</div>
+            <div style="margin-top:6px">${preview}</div>
+            <div class="dim" style="margin-top:6px">Отправка в навигатор — следующим шагом</div>
+          </div>
+          <button class="btn danger" data-del="${escapeAttr(r.id)}">Удалить</button>
+        </div>
+      </div>`;
+    }).join("");
+    box.querySelectorAll("[data-del]").forEach(btn => {
+      btn.onclick = async () => {
+        if (!confirm("Удалить план «" + btn.closest(".card").querySelector("h3").textContent + "»?")) return;
+        btn.disabled = true;
+        try {
+          await api("/v1/routes/" + encodeURIComponent(btn.dataset.del), { method: "DELETE" });
+          loadPlans();
+        } catch (e) {
+          alert(e.message);
+          btn.disabled = false;
+        }
+      };
+    });
+  } catch (e) {
+    box.innerHTML = `<div class="err">${escapeHtml(e.message)}</div>`;
+  }
+}
+
+document.getElementById("plan-file").onchange = async (ev) => {
+  const file = ev.target.files && ev.target.files[0];
+  if (!file) return;
+  document.getElementById("plan-json").value = await file.text();
+};
+
+document.getElementById("plan-send").onclick = async () => {
+  const status = document.getElementById("plan-status");
+  const raw = document.getElementById("plan-json").value.trim();
+  if (!raw) { status.textContent = "Вставьте JSON"; return; }
+  status.textContent = "Отправляю…";
+  try {
+    JSON.parse(raw);
+    const res = await api("/v1/route", {
+      method: "PUT",
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+      body: raw,
+    });
+    status.textContent = res.note || "Принято";
+    loadPlans();
+  } catch (e) {
+    status.textContent = e.message || "Ошибка";
+  }
+};
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;" }[c]));
+}
+function escapeAttr(s) { return escapeHtml(s).replace(/`/g, ""); }
+
+if (!key) {
+  document.getElementById("conn").textContent = "Нужен ключ из QR на голове";
+  document.getElementById("live-grid").innerHTML = `<div class="err">Откройте ссылку из QR в Настройках головы</div>`;
+} else {
+  loadLive();
+  setInterval(loadLive, 4000);
+}
+</script>
+</body>
+</html>

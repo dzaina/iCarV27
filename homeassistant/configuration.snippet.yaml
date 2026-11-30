@@ -1,0 +1,24 @@
+# --- Вставьте в /config/configuration.yaml (или объедините с существующим) ---
+
+homeassistant:
+  packages: !include_dir_named packages
+  # lat/lon/timezone оставьте как у вас
+
+frontend:
+  themes: !include_dir_merge_named themes
+
+lovelace:
+  mode: storage
+  dashboards:
+    icar-home:
+      mode: yaml
+      title: Дом
+      icon: mdi:home-variant
+      show_in_sidebar: true
+      filename: lovelace/dashboards/home.yaml
+    icar-car:
+      mode: yaml
+      title: iCAR V27
+      icon: mdi:car-sports
+      show_in_sidebar: true
+      filename: lovelace/dashboards/car.yaml

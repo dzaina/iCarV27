@@ -1,0 +1,4195 @@
+[
+  {
+    "id": "0x11100100",
+    "name": "INFO_VIN",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x11100101",
+    "name": "INFO_MAKE",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11100102",
+    "name": "INFO_MODEL",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11100f21",
+    "name": "POWER_POLICY_REQ",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11100f22",
+    "name": "POWER_POLICY_GROUP_REQ",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11100f23",
+    "name": "CURRENT_POWER_POLICY",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200308",
+    "name": "FUEL_DOOR_OPEN",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1120030a",
+    "name": "EV_CHARGE_PORT_OPEN",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1120030b",
+    "name": "EV_CHARGE_PORT_CONNECTED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200320",
+    "name": "ENGINE_IDLE_AUTO_STOP_ENABLED",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200402",
+    "name": "PARKING_BRAKE_ON",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x11200403",
+    "name": "PARKING_BRAKE_AUTO_APPLY",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200405",
+    "name": "FUEL_LEVEL_LOW",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1120040b",
+    "name": "TRACTION_CONTROL_ACTIVE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200604",
+    "name": "FUEL_CONSUMPTION_UNITS_DISTANCE_OVER_VOLUME",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200be4",
+    "name": "STEERING_WHEEL_THEFT_LOCK_ENABLED",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200be5",
+    "name": "STEERING_WHEEL_LOCKED",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200be6",
+    "name": "STEERING_WHEEL_EASY_ACCESS_ENABLED",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11200f42",
+    "name": "EV_CHARGE_SWITCH",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400103",
+    "name": "INFO_MODEL_YEAR",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400108",
+    "name": "INFO_FUEL_DOOR_LOCATION",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400109",
+    "name": "INFO_EV_PORT_LOCATION",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400303",
+    "name": "ENGINE_OIL_LEVEL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400400",
+    "name": "GEAR_SELECTION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "4, 1, 2, 8, 16, 32, 64, 128, 256",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x11400401",
+    "name": "CURRENT_GEAR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "4, 1, 2, 8, 16, 32, 64, 128, 256",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x11400409",
+    "name": "IGNITION_STATE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1140040c",
+    "name": "EV_BRAKE_REGENERATION_LEVEL",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1140040d",
+    "name": "EV_STOPPING_MODE",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1140050d",
+    "name": "HVAC_STEERING_WHEEL_HEAT",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1140050e",
+    "name": "HVAC_TEMPERATURE_DISPLAY_UNITS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "49, 48",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400600",
+    "name": "DISTANCE_DISPLAY_UNITS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "35, 36",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400601",
+    "name": "FUEL_VOLUME_DISPLAY_UNITS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "65, 66",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400602",
+    "name": "TIRE_PRESSURE_DISPLAY_UNITS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "112, 113, 114",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400603",
+    "name": "EV_BATTERY_DISPLAY_UNITS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "96, 100, 101",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400be0",
+    "name": "STEERING_WHEEL_DEPTH_POS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400be1",
+    "name": "STEERING_WHEEL_DEPTH_MOVE",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400be2",
+    "name": "STEERING_WHEEL_HEIGHT_POS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400be3",
+    "name": "STEERING_WHEEL_HEIGHT_MOVE",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400f0c",
+    "name": "STEERING_WHEEL_LIGHTS_STATE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400f0d",
+    "name": "STEERING_WHEEL_LIGHTS_SWITCH",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400f41",
+    "name": "EV_CHARGE_STATE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400f43",
+    "name": "EV_CHARGE_TIME_REMAINING",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11400f44",
+    "name": "EV_REGENERATIVE_BRAKING_STATE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11400f46",
+    "name": "VEHICLE_CURB_WEIGHT",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "2948",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11401015",
+    "name": "ADAPTIVE_CRUISE_CONTROL_LEAD_VEHICLE_MEASURED_DISTANCE",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11410105",
+    "name": "INFO_FUEL_TYPE",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11410107",
+    "name": "INFO_EV_CONNECTOR_TYPE",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1141010b",
+    "name": "INFO_EXTERIOR_DIMENSIONS",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1141010c",
+    "name": "INFO_MULTI_EV_PORT_LOCATIONS",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11410a00",
+    "name": "AP_POWER_STATE_REQ",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "3",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11410a01",
+    "name": "AP_POWER_STATE_REPORT",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11510306",
+    "name": "WHEEL_TICK",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "15, 50000, 50000, 50000, 50000",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11600104",
+    "name": "INFO_FUEL_CAPACITY",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11600106",
+    "name": "INFO_EV_BATTERY_CAPACITY",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11600204",
+    "name": "PERF_ODOMETER",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11600207",
+    "name": "PERF_VEHICLE_SPEED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 10
+  },
+  {
+    "id": "0x11600208",
+    "name": "PERF_VEHICLE_SPEED_DISPLAY",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11600301",
+    "name": "ENGINE_COOLANT_TEMP",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11600304",
+    "name": "ENGINE_OIL_TEMP",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "0,100000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11600305",
+    "name": "ENGINE_RPM",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x11600307",
+    "name": "FUEL_LEVEL",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "100,000000"
+  },
+  {
+    "id": "0x11600308",
+    "name": "RANGE_REMAINING",
+    "access": "0x3",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "2,000000"
+  },
+  {
+    "id": "0x11600309",
+    "name": "EV_BATTERY_LEVEL",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "100,000000"
+  },
+  {
+    "id": "0x1160030c",
+    "name": "EV_BATTERY_INSTANTANEOUS_CHARGE_RATE",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "10,000000"
+  },
+  {
+    "id": "0x1160030d",
+    "name": "EV_CURRENT_BATTERY_CAPACITY",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11600703",
+    "name": "ENV_OUTSIDE_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "2,000000"
+  },
+  {
+    "id": "0x11600f3f",
+    "name": "EV_CHARGE_CURRENT_DRAW_LIMIT",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "20",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11600f40",
+    "name": "EV_CHARGE_PERCENT_LIMIT",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "20, 40, 60, 80, 100",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11601013",
+    "name": "CRUISE_CONTROL_TARGET_SPEED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11610515",
+    "name": "HVAC_TEMPERATURE_VALUE_SUGGESTION",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11e00c00",
+    "name": "VEHICLE_MAP_SERVICE",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x11e00f0b",
+    "name": "USER_IDENTIFICATION_ASSOCIATION",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x13200504",
+    "name": "HVAC_DEFROSTER",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x13200514",
+    "name": "HVAC_ELECTRIC_DEFROSTER_ON",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1440050c",
+    "name": "HVAC_SIDE_MIRROR_HEAT",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15200505",
+    "name": "HVAC_AC_ON",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15200506",
+    "name": "HVAC_MAX_AC_ON",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15200507",
+    "name": "HVAC_MAX_DEFROST_ON",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15200508",
+    "name": "HVAC_RECIRC_ON",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15200509",
+    "name": "HVAC_DUAL_ON",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1520050a",
+    "name": "HVAC_AUTO_ON",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15200510",
+    "name": "HVAC_POWER_ON",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "356517120, 356517121",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15200512",
+    "name": "HVAC_AUTO_RECIRC_ON",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1540010a",
+    "name": "INFO_DRIVER_SEAT",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15400500",
+    "name": "HVAC_FAN_SPEED",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15400501",
+    "name": "HVAC_FAN_DIRECTION",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1540050b",
+    "name": "HVAC_SEAT_TEMPERATURE",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x1540050f",
+    "name": "HVAC_ACTUAL_FAN_SPEED_RPM",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15400513",
+    "name": "HVAC_SEAT_VENTILATION",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15400bf0",
+    "name": "GLOVE_BOX_DOOR_POS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15410511",
+    "name": "HVAC_FAN_DIRECTION_AVAILABLE",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15600502",
+    "name": "HVAC_TEMPERATURE_CURRENT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x15600503",
+    "name": "HVAC_TEMPERATURE_SET",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "160, 280, 5, 600, 840, 10",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x16200b02",
+    "name": "DOOR_LOCK",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x16200b03",
+    "name": "DOOR_CHILD_LOCK_ENABLED",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x16400b00",
+    "name": "DOOR_POS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x16400b01",
+    "name": "DOOR_MOVE",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x17600309",
+    "name": "TIRE_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x2",
+    "config": "",
+    "fs_min": "1,000000",
+    "fs_max": "2,000000"
+  },
+  {
+    "id": "0x1760030a",
+    "name": "CRITICALLY_LOW_TIRE_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x0",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400002",
+    "name": "ICM_OVERSPEEDLOCKCAR_REQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400028",
+    "name": "ZCUL_OVERSPEEDLOCKCAR_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140005b",
+    "name": "ICM_ECC_COOLANTFILLERMOD",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400072",
+    "name": "AQS_AIRQUALITYLEVEL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400073",
+    "name": "ECC_ICM_COOLANTFILLERMODST",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140007e",
+    "name": "ICM_CHG_SOC_LIMITPOINTSET",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140007f",
+    "name": "ICM_CHARGECURRENTSW_REQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400082",
+    "name": "ICM_VCU_N_V2XSOCLIMITSETTING",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400084",
+    "name": "ICM_CHARGESTOPREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400089",
+    "name": "WCM_OVERTEMPWARNING",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140008f",
+    "name": "VCU_CHG_SOC_LIMITSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400090",
+    "name": "VCU2_ICM_ST_V2XSOCLIMITSTATUS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140009a",
+    "name": "VCU_DRVRANGEBSCLTC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140009b",
+    "name": "VCU_ICM_N_DRIVINGRANGE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140009c",
+    "name": "VCU_ENERGYFLOWSHOW",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214000a0",
+    "name": "ICM_LOWSOC_LAMPSTS",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000aa",
+    "name": "ICM_DRIVERDISTRACTIONSTS",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000b3",
+    "name": "ICM_VCU_ST_TRACTIONREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000b7",
+    "name": "ICM_VCCM_ENERGYCONSUMPTIONARESET",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000b8",
+    "name": "ICM_DRVRANGEBSCLTC",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000b9",
+    "name": "ICM_AVERAGESPEED_SINCESTART",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214000ba",
+    "name": "ICM_ACCHRGABSOCLIMIT",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000bb",
+    "name": "ICM_ODOMETER_BAK_VALID",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000c6",
+    "name": "ICM_TRUNKMOTORUNLOCK_REQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000c7",
+    "name": "ICM_TRUNKMOTORUNLOCK_VIOCE",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000c8",
+    "name": "ICM_SENTINELCLOSESTS_LOWSOC",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000ce",
+    "name": "ICM_POWEROFF_VALID",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000d6",
+    "name": "ICM_ENERGYMODEREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214000d9",
+    "name": "ICM_OTAHV_REQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140010a",
+    "name": "ICM_POWEROFF_REQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140010c",
+    "name": "ICM_DOORHANDLELAMPSW_REQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140010e",
+    "name": "ICM_STEERINGWHEELHEATREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140011d",
+    "name": "ICM_BMS_N_CHARGESOCSETTINGREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400122",
+    "name": "ICM_REMAINOIL",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 3
+  },
+  {
+    "id": "0x21400123",
+    "name": "ICM_REFUELREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400124",
+    "name": "ICM_ENERGYMODE",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400127",
+    "name": "ICM_ALMDOORENABLESTS",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400132",
+    "name": "ICM_ALMCOLORSET_DOOR",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140014c",
+    "name": "ICM_VOLUMELOWEROPENDOORSET",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140014d",
+    "name": "ICM_VOLUMECOMPENSATIONSET_SPEED",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140016e",
+    "name": "AMP_VOLUMELOWEROPENDOORSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140016f",
+    "name": "AMP_VOLUMECOMPENSATIONSTS_SPEED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001a0",
+    "name": "EMS5_OILPRESSUREWARNINGLAMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001af",
+    "name": "TCP_V2XSOCLOLIMITSET",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001b3",
+    "name": "AQS_NOX_QUALITYLEVEL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001b4",
+    "name": "AQS_CO_QUALITYLEVEL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001b5",
+    "name": "AQS_NH3_QUALITYLEVEL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001ba",
+    "name": "ECC_TORQUEBOOSTREQ_1",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001bd",
+    "name": "ECC_TORQUEBOOSTREQ_2",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001bf",
+    "name": "AGS1_ACTTORQUEBOOST",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001c9",
+    "name": "AGS1_STA_OVERTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001cc",
+    "name": "AGS2_ACTTORQUEBOOST",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001d6",
+    "name": "AGS2_STA_OVERTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001e1",
+    "name": "BMS1_ST_BATTERYMODE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001e4",
+    "name": "BMS2_N_CHARGESOCSETTING",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001e5",
+    "name": "BMS2_F_BATTLOWTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001e6",
+    "name": "BMS2_F_BATTOVERTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001e7",
+    "name": "BMS3_ST_ACCHARGE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001e8",
+    "name": "BMS3_ST_DCCHARGE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001e9",
+    "name": "BMS3_ST_DCCHARGEPLUGIN",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001ea",
+    "name": "BMS3_POWERBATTDISCONNECTDISP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001eb",
+    "name": "BMS3_POWERBATTMAINTAINTREQDISP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001ed",
+    "name": "BMS5_N_ACCHRGABSOCLIMIT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214001f0",
+    "name": "FMCU2_F_BDERNMOTTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001f1",
+    "name": "FMCU2_F_BDERNTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001f2",
+    "name": "RMCU2_F_BDERNTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001f3",
+    "name": "RMCU2_F_BDERNMOTTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001f5",
+    "name": "HCU_REMAINMILEAGE_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001f8",
+    "name": "VCU1_ST_BPEDAL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001fa",
+    "name": "VCU1_N_DISPLAYGEAR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 8
+  },
+  {
+    "id": "0x214001fd",
+    "name": "VCU1_F_BPEDAL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001fe",
+    "name": "VCU1_ST_ACTIVEDISCHARGEREQUEST",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214001ff",
+    "name": "VCU1_F_ACCPEDALERROR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400204",
+    "name": "VCU1_F_ACTUALGEAR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400207",
+    "name": "VCU1_N_TARGETGEAR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400208",
+    "name": "VCU1_F_TARGETGEAR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400209",
+    "name": "VCU1_LONGRANGE_ACTIVESTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140020d",
+    "name": "VCU_GEARSHIFT_INHIBITSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400212",
+    "name": "VCU_DOOROPENPARKINHIBITSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400213",
+    "name": "VCU_POWEROFFAUTOPARKINHIBITSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400214",
+    "name": "VCU_MANUALTOGEARP_INHIBITSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400216",
+    "name": "VCU_ENGINEENERGYFLOWSHOW",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140021a",
+    "name": "VCU_ICM_W_LOWSOC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140021b",
+    "name": "VCU_ENERGYMODESTFED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140021e",
+    "name": "VCU_ENGINESTATUS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140021f",
+    "name": "VCU_N_CHARGERATE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400220",
+    "name": "VCU_ICM_W_BATTERYFAULT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400224",
+    "name": "VCU_ICM_ST_HVONDOOROPEN",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400226",
+    "name": "VCU_ICM_W_MOTORFAULT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140022c",
+    "name": "VCU_GEARSTATEDISP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140022d",
+    "name": "VCU_ICM_ST_CHARGE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140022e",
+    "name": "VCU_ICM_ST_TRACTIONNOTIFICATION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140022f",
+    "name": "VCU_ICM_W_PARKLOCKFAIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400237",
+    "name": "VCU_ICM_W_POWERTRAINLAMPREQ",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140024e",
+    "name": "VCU_PRECHARGETIMEEND_ACHIEVE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400251",
+    "name": "VCU_PCT_TMMPOWERCONSUMPTION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400252",
+    "name": "VCU_PCT_MCUPOWERCONSUMPTION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400253",
+    "name": "VCU_PCT_ELECTRICPOWERCONSUMPTION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400254",
+    "name": "VCU_PCT_EXTDISCHARGEPOWERCONSUMPTION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140025a",
+    "name": "OBC1_ST_CHARGERCONNECTION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140025b",
+    "name": "OBC1_ST_APCHARGEMODE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140025d",
+    "name": "OBC1_ST_DISCHARGERCONNECTION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400271",
+    "name": "ESC_VEHICLSPEEDINVALID",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400277",
+    "name": "ESC_FLWHEELSPEEDPULSEINVALID",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400278",
+    "name": "ESC_FLWHEELSPEEDPULSE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400279",
+    "name": "ESC_FRWHEELSPEEDPULSEINVALID",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140027a",
+    "name": "ESC_FRWHEELSPEEDPULSE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400286",
+    "name": "ESC_RLWHEELSPEEDPULSEINVALID",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400287",
+    "name": "ESC_RLWHEELSPEEDPULSE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400288",
+    "name": "ESC_RRWHEELSPEEDPULSEINVALID",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400289",
+    "name": "ESC_RRWHEELSPEEDPULSE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400291",
+    "name": "EPB_WARNINGDISP_DOORBELT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400292",
+    "name": "EPB_PARKLAMPSTATUS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140029e",
+    "name": "PASSOCCUPSENSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214002ac",
+    "name": "ZCUL_TPMS_FL_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002ad",
+    "name": "ZCUL_TPMS_FR_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002ae",
+    "name": "ZCUL_TPMS_RL_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002af",
+    "name": "ZCUL_TPMS_RR_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002b0",
+    "name": "ZCUL_TPMS_FL_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002b1",
+    "name": "ZCUL_TPMS_FR_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002b2",
+    "name": "ZCUL_TPMS_RL_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002b3",
+    "name": "ZCUL_TPMS_RR_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002ba",
+    "name": "ZCUL_TPMS_FLWARNTEMPHIGH",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002c0",
+    "name": "ZCUL_TPMS_FRWARNTEMPHIGH",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002c6",
+    "name": "ZCUL_TPMS_RLWARNTEMPHIGH",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002cc",
+    "name": "ZCUL_TPMS_RRWARNTEMPHIGH",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002cf",
+    "name": "EBS_SOC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002d1",
+    "name": "ZCUL_SYSTEMPOWERMODE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214002d2",
+    "name": "ZCUL_ABNORMALPOWERVOLTAGE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214002d3",
+    "name": "ZCUL_SYSTEMPOWERMODEVALID",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214002d5",
+    "name": "ZCUL_DOORHANDLELAMP_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002dc",
+    "name": "ZCUL_FL_RL_DOORHANDLELAMP_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214002dd",
+    "name": "ZCUL_RL_DOORSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 3
+  },
+  {
+    "id": "0x214002de",
+    "name": "ZCUL_FL_DOORSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 3
+  },
+  {
+    "id": "0x214002ee",
+    "name": "ZCUL_DRVDOORLOCKSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400300",
+    "name": "ZCUL_STEERINGWHEELHEATREQSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400327",
+    "name": "VCU_ICM_ENERGYCONSUMPTIONARESETFB",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400335",
+    "name": "VCCM_TRUNKDOORSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400336",
+    "name": "VCCM_FR_DOORSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 3
+  },
+  {
+    "id": "0x21400337",
+    "name": "VCCM_RR_DOORSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 3
+  },
+  {
+    "id": "0x21400338",
+    "name": "VCCM_BACKUPSYSTEMPOWERMODE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400339",
+    "name": "VCCM_BACKUPSYSTEMPOWERMODEVALID",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140033a",
+    "name": "VCCM_ABNORMALPOWERVOLTAGE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400340",
+    "name": "VCCM_FR_RR_DOORHANDLELAMP_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400341",
+    "name": "SWS_LEFTWHEELBUTTONSTS_SCROLLUP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400342",
+    "name": "SWS_LEFTWHEELBUTTONSTS_SCROLLDOWN",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400343",
+    "name": "SWS_LEFTWHEELBUTTONSTS_TOGGLELEFT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400344",
+    "name": "SWS_LEFTWHEELBUTTONSTS_TOGGLERIGHT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400345",
+    "name": "SWS_LEFTWHEELBUTTONSTS_PRESS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400346",
+    "name": "SWS_RIGHTWHEELBUTTONSTS_SCROLLUP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400347",
+    "name": "SWS_RIGHTWHEELBUTTONSTS_SCROLLDOWN",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400348",
+    "name": "SWS_RIGHTWHEELBUTTONSTS_TOGGLELEFT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400349",
+    "name": "SWS_RIGHTWHEELBUTTONSTS_TOGGLERIGHT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140034a",
+    "name": "SWS_RIGHTWHEELBUTTONSTS_PRESS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140039a",
+    "name": "IDM_CAMHIGHTEMP_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x2140039b",
+    "name": "IDM_ISLISPEEDLIMITUNIT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140039c",
+    "name": "IDM_ISLIOVERSPEEDWARN",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x214003c3",
+    "name": "ICM_FUELSHORTGROUND",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214003c4",
+    "name": "ICM_FUELSHORTPOWER",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214003c5",
+    "name": "ICM_FUELVALIDDATA",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214003cb",
+    "name": "PEPS_TPMS_FL_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003cc",
+    "name": "PEPS_TPMS_FR_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003cd",
+    "name": "PEPS_TPMS_RL_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003ce",
+    "name": "PEPS_TPMS_RR_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003d5",
+    "name": "PEPS_TPMS_FLWARNTEMPHIGH",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003db",
+    "name": "PEPS_TPMS_FRWARNTEMPHIGH",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003e1",
+    "name": "PEPS_TPMS_RLWARNTEMPHIGH",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003e7",
+    "name": "PEPS_TPMS_RRWARNTEMPHIGH",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003ed",
+    "name": "ZCUL_FUELCAP_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003f0",
+    "name": "ALM_ICM_DOORENABLESTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214003f5",
+    "name": "ALM_ICM_COLORSET_DOOR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400415",
+    "name": "ICM_CHARGEPREHEATINGREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400416",
+    "name": "ICM_CHARGERESET",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400417",
+    "name": "ICM_OILRESET",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140041d",
+    "name": "HCU_N_DRVRANGEBSCLTC_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140041e",
+    "name": "HCU_N_DRVRANGEBSCLTC_SUM",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140041f",
+    "name": "HCU_N_DRVRANGEBSCLTC_EV",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400420",
+    "name": "HCU_N_DRVRANGEBSWLTC_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400421",
+    "name": "HCU_N_DRVRANGEBSWLTC_SUM",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400422",
+    "name": "HCU_N_DRVRANGEBSWLTC_EV",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400423",
+    "name": "HCU_N_DRVRANGEBSNEDC_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400424",
+    "name": "HCU_N_DRVRANGEBSNEDC_SUM",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 3
+  },
+  {
+    "id": "0x21400425",
+    "name": "HCU_N_DRVRANGEBSNEDC_EV",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400435",
+    "name": "RLS_HUMID_TEMP_ERROR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400439",
+    "name": "ICM_IDLESPEEDREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140043b",
+    "name": "VCU_IDLESPEEDSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140043c",
+    "name": "VCU_REGENINTENSITYSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400442",
+    "name": "ICM_OFFVEHPOWERKEEPSWSTS",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400448",
+    "name": "ICM_LOGUPLOADHV_REQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400456",
+    "name": "ICM_FUEL_CHARGEREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140046b",
+    "name": "TCP_OFFVEHPOWERKEEPSWRQE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140046f",
+    "name": "BMS3_CHARGEPREHEATINGSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400470",
+    "name": "BMS3_CHARGEPREHEATINGWORKSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400473",
+    "name": "VCU_F_CHARGESWSTSBYOIL4A2L",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400477",
+    "name": "HCU_ENGINESELFMAINTAIN",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400499",
+    "name": "VCU_POWERCONSUMPTIONSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214004a1",
+    "name": "ESC_TAB_HIGHTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004a7",
+    "name": "LBMS_SOC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004c0",
+    "name": "IDM_PARKINSTARTAVAILABLESTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214004c1",
+    "name": "IDM_PARKOUTSTARTAVAILABLESTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214004da",
+    "name": "ICM_LEARNPARKINGROUTE_STARTSWTREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214004e2",
+    "name": "BMS2_N_CMATEMPMAX",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214004e4",
+    "name": "BMS3_CHARGEPREHEATINGEXITWORKSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004e8",
+    "name": "VCU_F_CHARGESWSTSBYOIL4V2L",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004eb",
+    "name": "VCU_F_IDLECHRGSWSTS4PARKING",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004ec",
+    "name": "VCU_F_IDLECHRGSPEED4PARKING",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004ed",
+    "name": "VCU_N_IDLECHRGSOCLIMITSETTING",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004f3",
+    "name": "DMSW_WHEELBUTTONSTS_SCROLLUP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004f4",
+    "name": "DMSW_WHEELBUTTONSTS_SCROLLDOWN",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004f5",
+    "name": "DMSW_WHEELBUTTONSTS_PRESS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214004fa",
+    "name": "ISP_ACTEMPADJUSTBUTTSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400513",
+    "name": "IDM_ICM_LEARNPARKINGROUTE_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400528",
+    "name": "ICM_IDLECHRGSOCLIMITSETTINGREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400529",
+    "name": "ICM_IDLECHRGPARKINGREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140052a",
+    "name": "ICM_F_IDLECHRGPOWERSETTINGREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140052b",
+    "name": "ICM_PARKVENTILATIONREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140052d",
+    "name": "ICM_MAPNAVTOCHARGESTATION",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140052f",
+    "name": "ICM_MAPNAVTOCHARGE_REMAINTIME",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400551",
+    "name": "EMS5_ENGINESPEED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400552",
+    "name": "EMS5_ENGINESPEEDVALIDDATA",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140055a",
+    "name": "TCP_OFFVEHPOWERKEEPSWREQ",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140055c",
+    "name": "TCP_MEMORIED_TOTAL_DISTANCE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140055d",
+    "name": "ECC_ICM_PARKVENTILATIONST",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140055f",
+    "name": "BMS5_F_DCCHARGERERROR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400561",
+    "name": "VCU_CHGSOCPRIORSTS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400562",
+    "name": "VCU_GUNDRAWOUTCHARGE_REMIND",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400564",
+    "name": "IEBM_BRAKEPEDALST",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400565",
+    "name": "IEBM_BRAKEPEDALVAL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21400576",
+    "name": "ESC_ISA_HIGHTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400588",
+    "name": "ICM_HIGHSPEEDEQUREQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400594",
+    "name": "ESC_ISA_ACCELPEDALMEET_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400596",
+    "name": "PEPS_KEYBATTERYSTATUS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214005a7",
+    "name": "VCU_ENGSTARTINHIBIT_OUTOFFUEL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x214005ae",
+    "name": "ECC_TORQUEBOOSTREQ_3",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214005b1",
+    "name": "AGS3_ACTTORQUEBOOST",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214005bb",
+    "name": "AGS3_STA_OVERTEMP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214005d9",
+    "name": "ISP_ACTEMPPOSREQ",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214005da",
+    "name": "ISP_ACTEMPADJUSTDIRREQ",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214005ec",
+    "name": "RMCU1_N_ACTUALSPEED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x214005ed",
+    "name": "BRAKEPEDALDISINVALID",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400605",
+    "name": "VCU_W_TIPSFOROILDILUTION",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400606",
+    "name": "VCU_POWERCONSUMPTIONSTS_TRIP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400607",
+    "name": "VCU_POWERCONSUMPTIONSTS_AFTSUPEGY",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140060b",
+    "name": "VCCM_TRUNKDOORCONTROLDBL_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140060f",
+    "name": "VCCM_TRUNKDOORDBL_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400617",
+    "name": "ICM_TRUNKDOORDBL_REQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140061e",
+    "name": "CPD1_2NDROWLEFTSEATISOCC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400620",
+    "name": "CPD1_2NDROWMIDSEATISOCC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400622",
+    "name": "CPD1_2NDROWRIGSEATISOCC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21400624",
+    "name": "CPD1_2NDROWFOOTAREALISOCC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21404007",
+    "name": "SC_PARKINGDIRECTIONSELECTION",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21408000",
+    "name": "FCE_HMI_VCU_DRVRANGE_MODE",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21408006",
+    "name": "FCE_SPEED_ALARM_SWITCH_SET",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21408007",
+    "name": "FCE_SPEED_ALARM_SPEED_SET",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2140800a",
+    "name": "FCE_SPEED_ALARM_SWITCH_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140800b",
+    "name": "FCE_SPEED_ALARM_SPEED_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140800f",
+    "name": "FCE_HMI_AVERAGESPEED_CHG",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21408011",
+    "name": "FCE_HMI_AVERAGESPEED_TRIPA",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21408026",
+    "name": "FCE_HMI_OIL_DRIVINGTIME_CURR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21408027",
+    "name": "FCE_HMI_SIGMILEAGETIME_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140802a",
+    "name": "FCE_HMI_OIL_DRIVINGTIME_TRIPA",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2140802f",
+    "name": "FCE_DRVRANGEBS_PCT_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21408030",
+    "name": "FCE_DRVRANGEBS_PCT_EV",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21408031",
+    "name": "FCE_DRVRANGEBS_PCT_SUM",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21408033",
+    "name": "FCE_VEHICLE_TURN_SIGNAL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21418020",
+    "name": "FCE_WHEELSPEED_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2141802c",
+    "name": "FCE_HMI_WARNINFO_STS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21600053",
+    "name": "ICM_ECC_TEMPSETRQ",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21600054",
+    "name": "ICM_ECC_TEMPSETRQ_PSNGR",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2160006b",
+    "name": "ECC_ICM_TEMPSETST",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160006c",
+    "name": "ECC_TEMPSETSTS_PSNGR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600094",
+    "name": "BMS2_N_SOC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 6
+  },
+  {
+    "id": "0x21600095",
+    "name": "BMS12_N_BATTERYVOLTAGE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600096",
+    "name": "BMS12_N_BATTERYCURRENT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x216000a6",
+    "name": "ICM_SUBTOTALODOMETER_RESET",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x216000a7",
+    "name": "ICM_SUBTOTALODOMETER_CHG",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x216000a8",
+    "name": "ICM_SUBTOTALODOMETER_INTRADAY",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x216000bc",
+    "name": "ICM_ODOMETER_BAK",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2160019d",
+    "name": "EMS5_ENGINECOOLANTTEMPERTURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600200",
+    "name": "VCU1_N_ACCPEDALPOS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160020f",
+    "name": "VCU_TOTALPOWERDISP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600210",
+    "name": "VCU_INSTPOWERDISP",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600242",
+    "name": "VCU_CNSENERGYAFTSTRT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21600245",
+    "name": "VCU_V2LDCHAENERGY",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600246",
+    "name": "VCU_V2VDCHAENERGY",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600248",
+    "name": "VCU_ICM_POWERINSCONSUMED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600249",
+    "name": "VCU_ICM_POWERAVGCONSUMED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600273",
+    "name": "ESC_VEHICLESCSPEED",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 3
+  },
+  {
+    "id": "0x216003c2",
+    "name": "ICM_REMAINOIL_L",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x216003c7",
+    "name": "PEPS_TPMS_FL_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x216003c8",
+    "name": "PEPS_TPMS_FR_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x216003c9",
+    "name": "PEPS_TPMS_RL_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x216003ca",
+    "name": "PEPS_TPMS_RR_PRESSURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600404",
+    "name": "ICM_SINCESTARTODOMETER_ELEC",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600405",
+    "name": "ICM_SINCESTARTODOMETER_OIL",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600406",
+    "name": "ICM_SINCECHARGEODOMETER_ELEC",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600407",
+    "name": "ICM_SINCEREFUELODOMETER_OIL",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600408",
+    "name": "ICM_TRIPAODOMETER_ELEC",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600409",
+    "name": "ICM_TRIPAODOMETER_OIL",
+    "access": "0x3",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600426",
+    "name": "HCU_N_SOCSTD",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21600433",
+    "name": "RLS_TEMPERATURE",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21600434",
+    "name": "RLS_TEMPDEWPOINT",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21600479",
+    "name": "VCU_ENGYCONSUPER100M_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160047b",
+    "name": "VCU_PWRCNSAVGAFTSTRT_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160047d",
+    "name": "VCU_PWRCNSAVGAFTSUPEGY_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160047f",
+    "name": "VCU_PWRCNSAVGTRIP_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600480",
+    "name": "VCU_PCT_TMMPOWERCONSUMPTIONAFTSTRT_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600481",
+    "name": "VCU_PCT_MCUPOWERCONSUMPTIONAFTSTRT_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600482",
+    "name": "VCU_PCT_ELECTRICPOWERCONSUMPTIONAFTSTRT_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600483",
+    "name": "VCU_PCT_EXTDISCHARGEPOWERCONSUMPTIONAFTSTRT_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600484",
+    "name": "VCU_PCT_TMMPOWERCONSUMPTIONAFTSTRT_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600485",
+    "name": "VCU_PCT_MCUPOWERCONSUMPTIONAFTSTRT_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600486",
+    "name": "VCU_PCT_ELECTRICPOWERCONSUMPTIONAFTSTRT_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600487",
+    "name": "VCU_PCT_EXTDISCHARGEPOWERCONSUMPTIONAFTSTRT_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600488",
+    "name": "VCU_PCT_TMMPOWERCONSUMPTIONAFTSUPEGY_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600489",
+    "name": "VCU_PCT_MCUPOWERCONSUMPTIONAFTSUPEGY_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160048a",
+    "name": "VCU_PCT_ELECTRICPOWERCONSUMPTIONAFTSUPEGY_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160048b",
+    "name": "VCU_PCT_EXTDISCHARGEPOWERCONSUMPTIONAFTSUPEGY_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160048c",
+    "name": "VCU_PCT_TMMPOWERCONSUMPTIONAFTSUPEGY_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160048d",
+    "name": "VCU_PCT_MCUPOWERCONSUMPTIONAFTSUPEGY_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160048e",
+    "name": "VCU_PCT_ELECTRICPOWERCONSUMPTIONAFTSUPEGY_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160048f",
+    "name": "VCU_PCT_EXTDISCHARGEPOWERCONSUMPTIONAFTSUPEGY_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600490",
+    "name": "VCU_PCT_TMMPOWERCONSUMPTIONTRIP_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600491",
+    "name": "VCU_PCT_MCUPOWERCONSUMPTIONTRIP_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600492",
+    "name": "VCU_PCT_ELECTRICPOWERCONSUMPTIONTRIP_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600493",
+    "name": "VCU_PCT_EXTDISCHARGEPOWERCONSUMPTIONTRIP_ELEC",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600494",
+    "name": "VCU_PCT_TMMPOWERCONSUMPTIONTRIP_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600495",
+    "name": "VCU_PCT_MCUPOWERCONSUMPTIONTRIP_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600496",
+    "name": "VCU_PCT_ELECTRICPOWERCONSUMPTIONTRIP_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600497",
+    "name": "VCU_PCT_EXTDISCHARGEPOWERCONSUMPTIONTRIP_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x21600498",
+    "name": "VCU_PWRCNSAVGLONGTRIP_OIL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x216004dd",
+    "name": "EMS5_FUELROLLINGCOUNTER",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x216004e7",
+    "name": "VCU_N_FUELSAVINGS4TRIPA",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x216004ea",
+    "name": "VCU_N_FUELTOTALSAVINGS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x216004ee",
+    "name": "ESC_WHEELSPEEDFL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x216004ef",
+    "name": "ESC_WHEELSPEEDFR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x216004f0",
+    "name": "ESC_WHEELSPEEDRL",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x216004f1",
+    "name": "ESC_WHEELSPEEDRR",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x2160052e",
+    "name": "ICM_MAPNAVTOCHARGE_DST",
+    "access": "0x2",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x216005ee",
+    "name": "BRAKEPEDALDIS",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000"
+  },
+  {
+    "id": "0x21608012",
+    "name": "FCE_HMI_POWER_CONSUMPTION_TRIPA",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2160801f",
+    "name": "FCE_HMI_POWER_CONSUMPTION_CHG",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 2
+  },
+  {
+    "id": "0x2170422f",
+    "name": "APA_HMI_PARKINGTRAJ_01",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x21704230",
+    "name": "APA_HMI_PARKINGTRAJ_02",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  },
+  {
+    "id": "0x21704231",
+    "name": "APA_HMI_PARKINGTRAJ_03",
+    "access": "0x1",
+    "changeMode": "0x1",
+    "config": "",
+    "fs_min": "0,000000",
+    "fs_max": "0,000000",
+    "registered_clients": 1
+  }
+]

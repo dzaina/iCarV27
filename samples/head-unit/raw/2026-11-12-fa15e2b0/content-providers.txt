@@ -1,0 +1,1149 @@
+Registered ContentProviders:
+  com.android.statementservice/androidx.startup.InitializationProvider:
+    Provider{9ce43b7 com.android.statementservice/androidx.startup.InitializationProvider}
+  com.autoai.project.mqtt/androidx.startup.InitializationProvider:
+    Provider{bfec724 com.autoai.project.mqtt/androidx.startup.InitializationProvider}
+  com.android.car.developeroptions/com.android.settings.fuelgauge.batteryusage.bugreport.BugReportContentProvider:
+    Provider{5fff28d com.android.car.developeroptions/com.android.settings.fuelgauge.batteryusage.bugreport.BugReportContentProvider}
+  com.android.webview/org.chromium.android_webview.services.DeveloperModeContentProvider:
+    Provider{fef6c42 com.android.webview/org.chromium.android_webview.services.DeveloperModeContentProvider}
+  com.mychery.multimedia/com.mychery.mediacenter.core.MediaImageProvider:
+    Provider{8f96453 com.mychery.multimedia/com.mychery.mediacenter.core.MediaImageProvider}
+  com.mychery.electronicmanual/androidx.startup.InitializationProvider:
+    Provider{9f33190 com.mychery.electronicmanual/androidx.startup.InitializationProvider}
+  com.mychery.multimedia/.LocalMediaImageProvider:
+    Provider{b062a89 com.mychery.multimedia/.LocalMediaImageProvider}
+  com.anghami/com.google.firebase.provider.FirebaseInitProvider:
+    Provider{18c0a8e com.anghami/com.google.firebase.provider.FirebaseInitProvider}
+  com.android.settings.intelligence/androidx.startup.InitializationProvider:
+    Provider{babf2af com.android.settings.intelligence/androidx.startup.InitializationProvider}
+  com.android.traceur/androidx.core.content.FileProvider:
+    Provider{e81d6bc com.android.traceur/androidx.core.content.FileProvider}
+  com.android.adservices.api/com.android.adservices.service.measurement.registration.AsyncRegistrationContentProvider:
+    Provider{e1de645 com.android.adservices.api/com.android.adservices.service.measurement.registration.AsyncRegistrationContentProvider}
+  com.android.systemui.accessibility.accessibilitymenu/androidx.startup.InitializationProvider:
+    Provider{d42419a com.android.systemui.accessibility.accessibilitymenu/androidx.startup.InitializationProvider}
+  com.android.car.settings/androidx.startup.InitializationProvider:
+    Provider{c4f0acb com.android.car.settings/androidx.startup.InitializationProvider}
+  com.anghami/com.facebook.internal.FacebookInitProvider:
+    Provider{6f3a2a8 com.anghami/com.facebook.internal.FacebookInitProvider}
+  com.android.systemui/.people.PeopleProvider:
+    Provider{73ba1c1 com.android.systemui/.people.PeopleProvider}
+  com.android.car.systemupdater/com.android.car.ui.core.SearchResultsProvider:
+    Provider{bf2dd66 com.android.car.systemupdater/com.android.car.ui.core.SearchResultsProvider}
+  com.android.captiveportallogin/androidx.core.content.FileProvider:
+    Provider{8c188a7 com.android.captiveportallogin/androidx.core.content.FileProvider}
+  com.uma.musicvk/com.huawei.hms.analytics.provider.AnalyticsInitializeProvider:
+    Provider{a344154 com.uma.musicvk/com.huawei.hms.analytics.provider.AnalyticsInitializeProvider}
+  com.android.systemui/.keyguard.KeyguardSliceProvider:
+    Provider{f1f98fd com.android.systemui/.keyguard.KeyguardSliceProvider}
+  com.mychery.radio/androidx.startup.InitializationProvider:
+    Provider{1bf69f2 com.mychery.radio/androidx.startup.InitializationProvider}
+  com.mychery.scene/androidx.startup.InitializationProvider:
+    Provider{3f40843 com.mychery.scene/androidx.startup.InitializationProvider}
+  com.mychery.carsettings/androidx.startup.InitializationProvider:
+    Provider{3e1ec0 com.mychery.carsettings/androidx.startup.InitializationProvider}
+  com.anghami/.automotive.provider.CoverArtContentProvider:
+    Provider{51c7f9 com.anghami/.automotive.provider.CoverArtContentProvider}
+  com.android.rkpdapp/androidx.startup.InitializationProvider:
+    Provider{156333e com.android.rkpdapp/androidx.startup.InitializationProvider}
+  com.android.externalstorage/.TestDocumentsProvider:
+    Provider{dbaf00a com.android.externalstorage/.TestDocumentsProvider}
+  com.android.car.activityresolver/com.android.car.ui.core.CarUiInstaller:
+    Provider{544e59f com.android.car.activityresolver/com.android.car.ui.core.CarUiInstaller}
+  com.sinovoice.hcicloudinputvehicle/androidx.startup.InitializationProvider:
+    Provider{44666ec com.sinovoice.hcicloudinputvehicle/androidx.startup.InitializationProvider}
+  com.landmark.otaservice/androidx.startup.InitializationProvider:
+    Provider{bddeab5 com.landmark.otaservice/androidx.startup.InitializationProvider}
+  com.landmark.hardkeyservice/androidx.startup.InitializationProvider:
+    Provider{7fe454a com.landmark.hardkeyservice/androidx.startup.InitializationProvider}
+  com.liontech.appstore/androidx.lifecycle.ProcessLifecycleOwnerInitializer:
+    Provider{19c3cbb com.liontech.appstore/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+  com.iflytek.cutefly.speechclient.hmi/com.iflytek.autofly.ttsprovider.TtsTextProvider:
+    Provider{da905d8 com.iflytek.cutefly.speechclient.hmi/com.iflytek.autofly.ttsprovider.TtsTextProvider}
+  com.android.car.developeroptions/com.android.car.ui.core.SearchResultsProvider:
+    Provider{dcf7d31 com.android.car.developeroptions/com.android.car.ui.core.SearchResultsProvider}
+  com.qirui.adas.v23Object/androidx.startup.InitializationProvider:
+    Provider{e636c16 com.qirui.adas.v23Object/androidx.startup.InitializationProvider}
+  com.android.settings.intelligence/com.android.car.ui.core.SearchResultsProvider:
+    Provider{a47e997 com.android.settings.intelligence/com.android.car.ui.core.SearchResultsProvider}
+  com.landmark.adapter.service/androidx.startup.InitializationProvider:
+    Provider{3b86bd2 com.landmark.adapter.service/androidx.startup.InitializationProvider}
+  com.android.providers.contacts/.debug.DumpFileProvider:
+    Provider{b94a784 com.android.providers.contacts/.debug.DumpFileProvider}
+  com.landmark.weatherservice/androidx.startup.InitializationProvider:
+    Provider{d6dbb6d com.landmark.weatherservice/androidx.startup.InitializationProvider}
+  com.android.car.settings/com.android.car.ui.core.SearchResultsProvider:
+    Provider{a2233a2 com.android.car.settings/com.android.car.ui.core.SearchResultsProvider}
+  com.android.ext.adservices.api/com.android.adservices.service.measurement.attribution.TriggerContentProvider:
+    Provider{d978833 com.android.ext.adservices.api/com.android.adservices.service.measurement.attribution.TriggerContentProvider}
+  com.uma.musicvk/com.huawei.agconnect.core.provider.AGConnectInitializeProvider:
+    Provider{f76b7f0 com.uma.musicvk/com.huawei.agconnect.core.provider.AGConnectInitializeProvider}
+  com.android.server.telecom/androidx.startup.InitializationProvider:
+    Provider{537a169 com.android.server.telecom/androidx.startup.InitializationProvider}
+  com.liontech.autonavipt/com.huawei.hms.mlsdk.common.provider.MLInitializerProvider:
+    Provider{c13e7ee com.liontech.autonavipt/com.huawei.hms.mlsdk.common.provider.MLInitializerProvider}
+  com.liontech.autonavi/androidx.lifecycle.ProcessLifecycleOwnerInitializer:
+    Provider{538748f com.liontech.autonavi/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+  com.android.traceur/.SearchProvider:
+    Provider{c55e43a com.android.traceur/.SearchProvider}
+  com.android.keychain/androidx.startup.InitializationProvider:
+    Provider{227631c com.android.keychain/androidx.startup.InitializationProvider}
+  com.vk.vkvideo/com.vk.superapp.provider.SakFileProvider:
+    Provider{e9feb25 com.vk.vkvideo/com.vk.superapp.provider.SakFileProvider}
+  com.iflytek.cutefly.speechclient.hmi/com.iflytek.auto.speechclient.sdk.voicesetting.setting.SettingsContentProvider:
+    Provider{75a94fa com.iflytek.cutefly.speechclient.hmi/com.iflytek.auto.speechclient.sdk.voicesetting.setting.SettingsContentProvider}
+  com.android.providers.contacts/.ContactsProvider2:
+    Provider{e51caab com.android.providers.contacts/.ContactsProvider2}
+  com.android.printservice.recommendation/androidx.startup.InitializationProvider:
+    Provider{fd59508 com.android.printservice.recommendation/androidx.startup.InitializationProvider}
+  com.android.systemui/.keyguard.CustomizationProvider:
+    Provider{d8914a1 com.android.systemui/.keyguard.CustomizationProvider}
+  com.liontech.appstore/androidx.core.content.FileProvider:
+    Provider{d2d06c6 com.liontech.appstore/androidx.core.content.FileProvider}
+  com.uma.musicvk/ru.mail.libverify.utils.VerifyInitProvider:
+    Provider{7606687 com.uma.musicvk/ru.mail.libverify.utils.VerifyInitProvider}
+  com.uma.musicvk/com.my.target.common.MyTargetContentProvider:
+    Provider{6b2f9b4 com.uma.musicvk/com.my.target.common.MyTargetContentProvider}
+  com.mychery.mediascanner/.db.MediaContentProvider:
+    Provider{78159dd com.mychery.mediascanner/.db.MediaContentProvider}
+  com.android.adservices.api/com.android.adservices.service.measurement.attribution.TriggerContentProvider:
+    Provider{962c952 com.android.adservices.api/com.android.adservices.service.measurement.attribution.TriggerContentProvider}
+  com.android.packageinstaller/androidx.startup.InitializationProvider:
+    Provider{fd2e423 com.android.packageinstaller/androidx.startup.InitializationProvider}
+  com.anghami/androidx.startup.InitializationProvider:
+    Provider{45ffd20 com.anghami/androidx.startup.InitializationProvider}
+  com.android.car.media.localmediaplayer/androidx.startup.InitializationProvider:
+    Provider{2beb6d9 com.android.car.media.localmediaplayer/androidx.startup.InitializationProvider}
+  com.android.credentialmanager/androidx.startup.InitializationProvider:
+    Provider{bc0289e com.android.credentialmanager/androidx.startup.InitializationProvider}
+  com.android.providers.contacts/.CallComposerLocationProvider:
+    Provider{5659f7f com.android.providers.contacts/.CallComposerLocationProvider}
+  com.android.intentresolver/androidx.startup.InitializationProvider:
+    Provider{e17cb4c com.android.intentresolver/androidx.startup.InitializationProvider}
+  com.android.nearby.halfsheet/androidx.startup.InitializationProvider:
+    Provider{8dae795 com.android.nearby.halfsheet/androidx.startup.InitializationProvider}
+  com.uma.musicvk/ru.mail.moosic.auto.MoosicPhotoProvider:
+    Provider{a0230aa com.uma.musicvk/ru.mail.moosic.auto.MoosicPhotoProvider}
+  com.android.providers.telephony/.MmsSmsProvider:
+    Provider{b3eb49b com.android.providers.telephony/.MmsSmsProvider}
+  com.android.providers.telephony/.HbpcdLookupProvider:
+    Provider{f9c5038 com.android.providers.telephony/.HbpcdLookupProvider}
+  com.android.car.systemupdater/com.android.car.ui.core.CarUiInstaller:
+    Provider{94f6811 com.android.car.systemupdater/com.android.car.ui.core.CarUiInstaller}
+  com.liontech.autonavi/androidx.core.content.FileProvider:
+    Provider{6aaad76 com.liontech.autonavi/androidx.core.content.FileProvider}
+  com.android.managedprovisioning/androidx.startup.InitializationProvider:
+    Provider{6c9ff77 com.android.managedprovisioning/androidx.startup.InitializationProvider}
+  com.android.providers.telephony/.MmsProvider:
+    Provider{ce237e4 com.android.providers.telephony/.MmsProvider}
+  com.mychery.dvr/androidx.core.content.FileProvider:
+    Provider{7b1744d com.mychery.dvr/androidx.core.content.FileProvider}
+  com.mychery.drivemode/androidx.startup.InitializationProvider:
+    Provider{88c2b02 com.mychery.drivemode/androidx.startup.InitializationProvider}
+  com.android.permissioncontroller/.permission.service.PermissionSearchIndexablesProvider:
+    Provider{691945a com.android.permissioncontroller/.permission.service.PermissionSearchIndexablesProvider}
+  com.vk.vkvideo/androidx.startup.InitializationProvider:
+    Provider{e551c13 com.vk.vkvideo/androidx.startup.InitializationProvider}
+  com.huawei.hmsforcar.carvideoui/androidx.startup.InitializationProvider:
+    Provider{27cee50 com.huawei.hmsforcar.carvideoui/androidx.startup.InitializationProvider}
+  com.landmark.systemui.plugin/androidx.startup.InitializationProvider:
+    Provider{1ae0849 com.landmark.systemui.plugin/androidx.startup.InitializationProvider}
+  com.android.healthconnect.controller/.searchindexables.HealthConnectSearchIndexablesProvider:
+    Provider{c7a9a3d com.android.healthconnect.controller/.searchindexables.HealthConnectSearchIndexablesProvider}
+  com.iflytek.autofly.sceneengine/com.iflytek.autofly.datacenter.provider.StateContentProvider:
+    Provider{f15f54e com.iflytek.autofly.sceneengine/com.iflytek.autofly.datacenter.provider.StateContentProvider}
+  com.autoai.vrservice/androidx.startup.InitializationProvider:
+    Provider{56b666f com.autoai.vrservice/androidx.startup.InitializationProvider}
+  com.android.car.developeroptions/com.android.car.ui.core.CarUiInstaller:
+    Provider{ca9f7c com.android.car.developeroptions/com.android.car.ui.core.CarUiInstaller}
+  com.mach.avmservice/androidx.startup.InitializationProvider:
+    Provider{8c5e005 com.mach.avmservice/androidx.startup.InitializationProvider}
+  com.android.webview/org.chromium.android_webview.services.SafeModeContentProvider:
+    Provider{f60185a com.android.webview/org.chromium.android_webview.services.SafeModeContentProvider}
+  com.uma.musicvk/com.vk.id.captcha.init.SdkInitContentProvider:
+    Provider{2f1fa8b com.uma.musicvk/com.vk.id.captcha.init.SdkInitContentProvider}
+  com.android.settings.intelligence/com.android.car.ui.core.CarUiInstaller:
+    Provider{de03768 com.android.settings.intelligence/com.android.car.ui.core.CarUiInstaller}
+  com.chery.auto.tsp.service/com.blankj.utilcode.util.UtilsFileProvider:
+    Provider{bc97781 com.chery.auto.tsp.service/com.blankj.utilcode.util.UtilsFileProvider}
+  com.android.providers.telephony/.TelephonyProvider:
+    Provider{5f76026 com.android.providers.telephony/.TelephonyProvider}
+  com.android.car.settings/com.android.car.ui.core.CarUiInstaller:
+    Provider{d03b467 com.android.car.settings/com.android.car.ui.core.CarUiInstaller}
+  com.android.providers.telephony/.SatelliteProvider:
+    Provider{a356214 com.android.providers.telephony/.SatelliteProvider}
+  com.liontech.anghami/androidx.core.content.FileProvider:
+    Provider{c150abd com.liontech.anghami/androidx.core.content.FileProvider}
+  com.cherylion.ota.master/com.abupdate.common.CommonContextProvider:
+    Provider{96958b2 com.cherylion.ota.master/com.abupdate.common.CommonContextProvider}
+  com.liontech.radio/androidx.core.content.FileProvider:
+    Provider{68d3003 com.liontech.radio/androidx.core.content.FileProvider}
+  com.android.providers.contacts/.ShadowCallLogProvider:
+    Provider{4108b80 com.android.providers.contacts/.ShadowCallLogProvider}
+  com.cherylion.ota.hmi/com.abupdate.common.CommonContextProvider:
+    Provider{a8c95b9 com.cherylion.ota.hmi/com.abupdate.common.CommonContextProvider}
+  com.android.storagemanager/androidx.startup.InitializationProvider:
+    Provider{9904dfe com.android.storagemanager/androidx.startup.InitializationProvider}
+  com.android.managedprovisioning/com.android.car.ui.core.SearchResultsProvider:
+    Provider{aa8c95f com.android.managedprovisioning/com.android.car.ui.core.SearchResultsProvider}
+  com.android.providers.telephony/.SmsChangesProvider:
+    Provider{5b2dfac com.android.providers.telephony/.SmsChangesProvider}
+  com.android.providers.media.module/com.android.providers.media.photopicker.PhotoPickerProvider:
+    Provider{857d475 com.android.providers.media.module/com.android.providers.media.photopicker.PhotoPickerProvider}
+  com.huawei.hmsforcar.carmediaui/androidx.startup.InitializationProvider:
+    Provider{79f4c0a com.huawei.hmsforcar.carmediaui/androidx.startup.InitializationProvider}
+  com.android.contacts/androidx.core.content.FileProvider:
+    Provider{1ba9c7b com.android.contacts/androidx.core.content.FileProvider}
+  com.mychery.trafficstatistics/androidx.startup.InitializationProvider:
+    Provider{a444a98 com.mychery.trafficstatistics/androidx.startup.InitializationProvider}
+  com.android.webview/org.chromium.android_webview.nonembedded.LicenseContentProvider:
+    Provider{75e42f1 com.android.webview/org.chromium.android_webview.nonembedded.LicenseContentProvider}
+  com.liontech.autonavipt/androidx.startup.InitializationProvider:
+    Provider{2ee1ed6 com.liontech.autonavipt/androidx.startup.InitializationProvider}
+  com.iflytek.autofly.sceneengine/androidx.startup.InitializationProvider:
+    Provider{c4c8557 com.iflytek.autofly.sceneengine/androidx.startup.InitializationProvider}
+  com.android.phone/com.android.ims.rcs.uce.eab.EabProvider:
+    Provider{57f7844 com.android.phone/com.android.ims.rcs.uce.eab.EabProvider}
+  com.mychery.provision/androidx.startup.InitializationProvider:
+    Provider{6831d2d com.mychery.provision/androidx.startup.InitializationProvider}
+  com.android.car.developeroptions/androidx.core.content.FileProvider:
+    Provider{6855262 com.android.car.developeroptions/androidx.core.content.FileProvider}
+  com.mychery.btphone/androidx.startup.InitializationProvider:
+    Provider{faa1ff3 com.mychery.btphone/androidx.startup.InitializationProvider}
+  com.android.providers.media.module/com.android.providers.media.MediaDocumentsProvider:
+    Provider{ff731a5 com.android.providers.media.module/com.android.providers.media.MediaDocumentsProvider}
+  com.android.providers.calendar/.CalendarProvider2:
+    Provider{a1dd4b0 com.android.providers.calendar/.CalendarProvider2}
+  com.mychery.electronicmanual/androidx.core.content.FileProvider:
+    Provider{5a15f29 com.mychery.electronicmanual/androidx.core.content.FileProvider}
+  com.android.phone/androidx.startup.InitializationProvider:
+    Provider{36a32ae com.android.phone/androidx.startup.InitializationProvider}
+  com.android.shell/androidx.startup.InitializationProvider:
+    Provider{3cc84f com.android.shell/androidx.startup.InitializationProvider}
+  com.android.providers.media.module/androidx.startup.InitializationProvider:
+    Provider{b038bdc com.android.providers.media.module/androidx.startup.InitializationProvider}
+  com.fce.radioplayer/androidx.startup.InitializationProvider:
+    Provider{d47c4e5 com.fce.radioplayer/androidx.startup.InitializationProvider}
+  com.android.car.settings/androidx.core.content.FileProvider:
+    Provider{3aacbba com.android.car.settings/androidx.core.content.FileProvider}
+  android/com.android.server.textclassifier.IconsContentProvider:
+    Provider{5a79a6b android/com.android.server.textclassifier.IconsContentProvider}
+  com.android.hotspot2.osulogin/androidx.startup.InitializationProvider:
+    Provider{32b89c8 com.android.hotspot2.osulogin/androidx.startup.InitializationProvider}
+  com.uma.musicvk/com.vk.superapp.logs.LogsFileProvider:
+    Provider{634ca61 com.uma.musicvk/com.vk.superapp.logs.LogsFileProvider}
+  com.android.externalstorage/.ExternalStorageProvider:
+    Provider{994e3ac com.android.externalstorage/.ExternalStorageProvider}
+  com.android.systemui/androidx.startup.InitializationProvider:
+    Provider{229e986 com.android.systemui/androidx.startup.InitializationProvider}
+  com.liontech.membercenter/androidx.lifecycle.ProcessLifecycleOwnerInitializer:
+    Provider{4a37247 com.liontech.membercenter/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+  com.android.permissioncontroller/androidx.startup.InitializationProvider:
+    Provider{537a74 com.android.permissioncontroller/androidx.startup.InitializationProvider}
+  com.mychery.scene/androidx.core.content.FileProvider:
+    Provider{c92ab9d com.mychery.scene/androidx.core.content.FileProvider}
+  com.xiaoji.carbox/com.liontech.gameactivesdk.ApplicationProvider:
+    Provider{32b1812 com.xiaoji.carbox/com.liontech.gameactivesdk.ApplicationProvider}
+  com.chery.auto.activate/com.blankj.utilcode.util.UtilsFileProvider:
+    Provider{a9aebe3 com.chery.auto.activate/com.blankj.utilcode.util.UtilsFileProvider}
+  com.android.traceur/androidx.startup.InitializationProvider:
+    Provider{c67c9e0 com.android.traceur/androidx.startup.InitializationProvider}
+  com.liontech.appstore/com.liulishuo.okdownload.OkDownloadProvider:
+    Provider{af36499 com.liontech.appstore/com.liulishuo.okdownload.OkDownloadProvider}
+  com.iflytek.autofly.sceneengine/com.iflytek.autofly.lib_sceneengine.provider.SceneContentProvider:
+    Provider{99ea35e com.iflytek.autofly.sceneengine/com.iflytek.autofly.lib_sceneengine.provider.SceneContentProvider}
+  com.mychery.scene.pilgrimage/androidx.startup.InitializationProvider:
+    Provider{706633f com.mychery.scene.pilgrimage/androidx.startup.InitializationProvider}
+  com.android.ondevicepersonalization.services/androidx.startup.InitializationProvider:
+    Provider{1afa40c com.android.ondevicepersonalization.services/androidx.startup.InitializationProvider}
+  com.android.bluetooth/androidx.startup.InitializationProvider:
+    Provider{90cb155 com.android.bluetooth/androidx.startup.InitializationProvider}
+  com.android.providers.media/.LegacyMediaProvider:
+    Provider{52d976a com.android.providers.media/.LegacyMediaProvider}
+  com.android.managedprovisioning/com.android.car.ui.core.CarUiInstaller:
+    Provider{e87f45b com.android.managedprovisioning/com.android.car.ui.core.CarUiInstaller}
+  com.android.captiveportallogin/androidx.startup.InitializationProvider:
+    Provider{5b8f4f8 com.android.captiveportallogin/androidx.startup.InitializationProvider}
+  com.android.permissioncontroller/.safetycenter.service.SafetyCenterSearchIndexablesProvider:
+    Provider{4c49c26 com.android.permissioncontroller/.safetycenter.service.SafetyCenterSearchIndexablesProvider}
+  com.mychery.mediascanner/androidx.startup.InitializationProvider:
+    Provider{a340dd1 com.mychery.mediascanner/androidx.startup.InitializationProvider}
+  com.uma.musicvk/ru.mail.utils.photomanager.PhotoContentProvider:
+    Provider{505c036 com.uma.musicvk/ru.mail.utils.photomanager.PhotoContentProvider}
+  com.landmark.icarlauncher/androidx.startup.InitializationProvider:
+    Provider{3c77b37 com.landmark.icarlauncher/androidx.startup.InitializationProvider}
+  com.android.ext.adservices.api/androidx.startup.InitializationProvider:
+    Provider{70468a4 com.android.ext.adservices.api/androidx.startup.InitializationProvider}
+  com.android.providers.media.module/com.android.providers.media.MediaProvider:
+    Provider{79ab60d com.android.providers.media.module/com.android.providers.media.MediaProvider}
+  com.android.phone/.SimPhonebookProvider:
+    Provider{b65a9c2 com.android.phone/.SimPhonebookProvider}
+  com.vk.vkvideo/com.vk.id.captcha.init.SdkInitContentProvider:
+    Provider{20e93d3 com.vk.vkvideo/com.vk.id.captcha.init.SdkInitContentProvider}
+  com.liontech.membercenter/androidx.core.content.FileProvider:
+    Provider{9716b10 com.liontech.membercenter/androidx.core.content.FileProvider}
+  com.android.providers.contacts/.CallLogProvider:
+    Provider{249a609 com.android.providers.contacts/.CallLogProvider}
+  com.fce.engineeringmode/androidx.startup.InitializationProvider:
+    Provider{de8a00e com.fce.engineeringmode/androidx.startup.InitializationProvider}
+  com.huawei.hmsforcar.carmediaui/com.template.car.media.thirdapp.TopPkgProvider:
+    Provider{5a49a2f com.huawei.hmsforcar.carmediaui/com.template.car.media.thirdapp.TopPkgProvider}
+  com.liontech.autonavipt/com.huawei.agconnect.core.provider.AGConnectInitializeProvider:
+    Provider{d6a283c com.liontech.autonavipt/com.huawei.agconnect.core.provider.AGConnectInitializeProvider}
+  com.android.adservices.api/androidx.startup.InitializationProvider:
+    Provider{8dd99c5 com.android.adservices.api/androidx.startup.InitializationProvider}
+  com.android.permissioncontroller/com.android.car.ui.core.SearchResultsProvider:
+    Provider{e92af1a com.android.permissioncontroller/com.android.car.ui.core.SearchResultsProvider}
+  android.car.cluster/androidx.startup.InitializationProvider:
+    Provider{deaaa4b android.car.cluster/androidx.startup.InitializationProvider}
+  com.android.healthconnect.controller/androidx.startup.InitializationProvider:
+    Provider{dcf8c28 com.android.healthconnect.controller/androidx.startup.InitializationProvider}
+  com.uma.musicvk/com.huawei.hms.support.api.push.PushProvider:
+    Provider{d030d41 com.uma.musicvk/com.huawei.hms.support.api.push.PushProvider}
+  com.uma.musicvk/ru.mail.libnotify.utils.NotifyInitProvider:
+    Provider{99ca2e6 com.uma.musicvk/ru.mail.libnotify.utils.NotifyInitProvider}
+  com.android.packageinstaller/.wear.WearPackageIconProvider:
+    Provider{537a027 com.android.packageinstaller/.wear.WearPackageIconProvider}
+  com.android.bookmarkprovider/.BookmarkProvider:
+    Provider{a542d4 com.android.bookmarkprovider/.BookmarkProvider}
+  com.autoai.notificationservice/androidx.startup.InitializationProvider:
+    Provider{4b23c7d com.autoai.notificationservice/androidx.startup.InitializationProvider}
+  com.anghami/com.google.android.gms.ads.MobileAdsInitProvider:
+    Provider{4000772 com.anghami/com.google.android.gms.ads.MobileAdsInitProvider}
+  com.android.bluetooth/.opp.BluetoothOppProvider:
+    Provider{a7417c3 com.android.bluetooth/.opp.BluetoothOppProvider}
+  com.liontech.membercenter/.DB.AccountInfoProvider:
+    Provider{67db840 com.liontech.membercenter/.DB.AccountInfoProvider}
+  com.xiaoji.carbox/com.xiaoji.providers.downloads.DownloadProvider:
+    Provider{32b2379 com.xiaoji.carbox/com.xiaoji.providers.downloads.DownloadProvider}
+  com.android.providers.downloads/.DownloadStorageProvider:
+    Provider{7f17662 com.android.providers.downloads/.DownloadStorageProvider}
+  com.android.providers.media.module/com.android.providers.media.photopicker.RemoteVideoPreviewProvider:
+    Provider{6c328be com.android.providers.media.module/com.android.providers.media.photopicker.RemoteVideoPreviewProvider}
+  com.iflytek.cutefly.speechclient.hmi/.external.AppBContentProvider:
+    Provider{8766d1f com.iflytek.cutefly.speechclient.hmi/.external.AppBContentProvider}
+  com.android.providers.telephony/.CarrierIdProvider:
+    Provider{4a6186c com.android.providers.telephony/.CarrierIdProvider}
+  com.android.car.settings/.qc.SettingsQCProvider:
+    Provider{5b17e35 com.android.car.settings/.qc.SettingsQCProvider}
+  com.android.car.developeroptions/com.android.settings.fuelgauge.batteryusage.BatteryUsageContentProvider:
+    Provider{30512ca com.android.car.developeroptions/com.android.settings.fuelgauge.batteryusage.BatteryUsageContentProvider}
+  com.android.providers.telephony/.SmsProvider:
+    Provider{71ebc3b com.android.providers.telephony/.SmsProvider}
+  com.mychery.multimedia/androidx.startup.InitializationProvider:
+    Provider{6124f58 com.mychery.multimedia/androidx.startup.InitializationProvider}
+  com.iflytek.cutefly.speechclient.hmi/com.iflytek.autofly.guard.common.provider.ContextProvider:
+    Provider{8c8b1 com.iflytek.cutefly.speechclient.hmi/com.iflytek.autofly.guard.common.provider.ContextProvider}
+  com.android.providers.telephony/.CarrierProvider:
+    Provider{ac99196 com.android.providers.telephony/.CarrierProvider}
+  com.uma.musicvk/com.huawei.hms.aaid.InitProvider:
+    Provider{232e117 com.uma.musicvk/com.huawei.hms.aaid.InitProvider}
+  com.fce.inertialnavigationservice/androidx.startup.InitializationProvider:
+    Provider{f090904 com.fce.inertialnavigationservice/androidx.startup.InitializationProvider}
+  com.chery.auto.activate/androidx.lifecycle.ProcessLifecycleOwnerInitializer:
+    Provider{4b03eed com.chery.auto.activate/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+  com.liontech.weather/androidx.lifecycle.ProcessLifecycleOwnerInitializer:
+    Provider{a853122 com.liontech.weather/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+  com.android.providers.downloads/.DownloadProvider:
+    Provider{1fa77b3 com.android.providers.downloads/.DownloadProvider}
+  com.android.bluetooth/.map.MmsFileProvider:
+    Provider{f8fb170 com.android.bluetooth/.map.MmsFileProvider}
+  com.android.companiondevicemanager/androidx.startup.InitializationProvider:
+    Provider{4dedce9 com.android.companiondevicemanager/androidx.startup.InitializationProvider}
+  com.android.car.activityresolver/androidx.startup.InitializationProvider:
+    Provider{f693d6e com.android.car.activityresolver/androidx.startup.InitializationProvider}
+  com.uma.musicvk/com.google.firebase.provider.FirebaseInitProvider:
+    Provider{19adc0f com.uma.musicvk/com.google.firebase.provider.FirebaseInitProvider}
+  com.vk.vkvideo/ru.ok.tracer.startup.InitializationProvider:
+    Provider{96749c com.vk.vkvideo/ru.ok.tracer.startup.InitializationProvider}
+  android.car.cluster/com.android.car.ui.core.SearchResultsProvider:
+    Provider{43f5ea5 android.car.cluster/com.android.car.ui.core.SearchResultsProvider}
+  com.liontech.autonavi/androidx.startup.InitializationProvider:
+    Provider{66fc27a com.liontech.autonavi/androidx.startup.InitializationProvider}
+  com.fce.eol.cloud/androidx.startup.InitializationProvider:
+    Provider{f332a2b com.fce.eol.cloud/androidx.startup.InitializationProvider}
+  com.mychery.dab/androidx.startup.InitializationProvider:
+    Provider{7e43e88 com.mychery.dab/androidx.startup.InitializationProvider}
+  com.mychery.dvr/androidx.startup.InitializationProvider:
+    Provider{c6c4021 com.mychery.dvr/androidx.startup.InitializationProvider}
+  com.vk.vkvideo/com.vk.superapp.logs.LogsFileProvider:
+    Provider{278c46 com.vk.vkvideo/com.vk.superapp.logs.LogsFileProvider}
+  com.liontech.autonavipt/androidx.lifecycle.ProcessLifecycleOwnerInitializer:
+    Provider{1b83e07 com.liontech.autonavipt/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+  com.fce.carplay/androidx.startup.InitializationProvider:
+    Provider{ec2bb34 com.fce.carplay/androidx.startup.InitializationProvider}
+  com.android.phone/.IccProvider:
+    Provider{c2bbd5d com.android.phone/.IccProvider}
+  com.android.car.settings/.search.CarSettingsSearchIndexablesProvider:
+    Provider{fad64df com.android.car.settings/.search.CarSettingsSearchIndexablesProvider}
+  com.liontech.weather/androidx.core.content.FileProvider:
+    Provider{54026d2 com.liontech.weather/androidx.core.content.FileProvider}
+  com.android.webview/org.chromium.android_webview.services.SafeModeVariationsSeedContentProvider:
+    Provider{90b3a3 com.android.webview/org.chromium.android_webview.services.SafeModeVariationsSeedContentProvider}
+  com.android.permissioncontroller/com.android.car.ui.core.CarUiInstaller:
+    Provider{76a56a0 com.android.permissioncontroller/com.android.car.ui.core.CarUiInstaller}
+  com.android.bluetooth/.avrcpcontroller.AvrcpCoverArtProvider:
+    Provider{e6bd259 com.android.bluetooth/.avrcpcontroller.AvrcpCoverArtProvider}
+  com.android.phone/.ServiceStateProvider:
+    Provider{7d5de1e com.android.phone/.ServiceStateProvider}
+  com.uma.musicvk/com.vk.superapp.provider.SakFileProvider:
+    Provider{8f0e6ff com.uma.musicvk/com.vk.superapp.provider.SakFileProvider}
+  com.android.shell/.HeapDumpProvider:
+    Provider{d2e3ccc com.android.shell/.HeapDumpProvider}
+  com.iflytek.cutefly.speechclient.hmi/androidx.startup.InitializationProvider:
+    Provider{4fe3b15 com.iflytek.cutefly.speechclient.hmi/androidx.startup.InitializationProvider}
+  com.android.car.activityresolver/com.android.car.ui.core.SearchResultsProvider:
+    Provider{d7dbe2a com.android.car.activityresolver/com.android.car.ui.core.SearchResultsProvider}
+  com.liontech.anghami/androidx.startup.InitializationProvider:
+    Provider{cf6f41b com.liontech.anghami/androidx.startup.InitializationProvider}
+  com.iflytek.cutefly.speechclient.hmi/io.sentry.android.core.SentryPerformanceProvider:
+    Provider{b6859b8 com.iflytek.cutefly.speechclient.hmi/io.sentry.android.core.SentryPerformanceProvider}
+  com.mychery.screencasting/androidx.startup.InitializationProvider:
+    Provider{3147391 com.mychery.screencasting/androidx.startup.InitializationProvider}
+  com.landmark.timeupdateservice/androidx.startup.InitializationProvider:
+    Provider{e1192f6 com.landmark.timeupdateservice/androidx.startup.InitializationProvider}
+  com.liontech.radio/androidx.startup.InitializationProvider:
+    Provider{886b6f7 com.liontech.radio/androidx.startup.InitializationProvider}
+  com.android.wifi.dialog/androidx.startup.InitializationProvider:
+    Provider{7255964 com.android.wifi.dialog/androidx.startup.InitializationProvider}
+  com.liontech.autonavipt/androidx.core.content.FileProvider:
+    Provider{37bb7cd com.liontech.autonavipt/androidx.core.content.FileProvider}
+  com.xiaoji.carbox/androidx.core.content.FileProvider:
+    Provider{33be882 com.xiaoji.carbox/androidx.core.content.FileProvider}
+  com.huawei.hmsforcar.carappinit/com.huawei.via.extension.provider.ServiceExtensionProvider:
+    Provider{7e5cb93 com.huawei.hmsforcar.carappinit/com.huawei.via.extension.provider.ServiceExtensionProvider}
+  com.android.mtp/.MtpDocumentsProvider:
+    Provider{d39007c com.android.mtp/.MtpDocumentsProvider}
+  com.android.contacts/androidx.startup.InitializationProvider:
+    Provider{790a7d0 com.android.contacts/androidx.startup.InitializationProvider}
+  com.android.car.systemupdater/androidx.startup.InitializationProvider:
+    Provider{69903c9 com.android.car.systemupdater/androidx.startup.InitializationProvider}
+  com.android.providers.contacts/.VoicemailContentProvider:
+    Provider{4c40ace com.android.providers.contacts/.VoicemailContentProvider}
+  com.landmark.instrumentcluster/androidx.startup.InitializationProvider:
+    Provider{c178def com.landmark.instrumentcluster/androidx.startup.InitializationProvider}
+  com.android.shell/androidx.core.content.FileProvider:
+    Provider{92070fc com.android.shell/androidx.core.content.FileProvider}
+  com.android.providers.blockednumber/.BlockedNumberProvider:
+    Provider{4251385 com.android.providers.blockednumber/.BlockedNumberProvider}
+  com.android.providers.userdictionary/.UserDictionaryProvider:
+    Provider{d9a05da com.android.providers.userdictionary/.UserDictionaryProvider}
+  com.android.permissioncontroller/.role.service.RoleSearchIndexablesProvider:
+    Provider{dc41368 com.android.permissioncontroller/.role.service.RoleSearchIndexablesProvider}
+  com.android.shell/.BugreportStorageProvider:
+    Provider{c425b1 com.android.shell/.BugreportStorageProvider}
+  com.android.mtp/androidx.startup.InitializationProvider:
+    Provider{8f91a0b com.android.mtp/androidx.startup.InitializationProvider}
+  com.iflytek.cutefly.speechclient.hmi/com.iflytek.autofly.guard.exception.provider.GuardExceptionInitProvider:
+    Provider{781a0e8 com.iflytek.cutefly.speechclient.hmi/com.iflytek.autofly.guard.exception.provider.GuardExceptionInitProvider}
+  com.iflytek.cutefly.speechclient.hmi/io.sentry.android.core.SentryInitProvider:
+    Provider{ca86301 com.iflytek.cutefly.speechclient.hmi/io.sentry.android.core.SentryInitProvider}
+  com.fce.devicecontrolservice/androidx.startup.InitializationProvider:
+    Provider{5a2a5a6 com.fce.devicecontrolservice/androidx.startup.InitializationProvider}
+  com.android.traceur/.StorageProvider:
+    Provider{f4dd05c com.android.traceur/.StorageProvider}
+  com.chery.hvac/androidx.startup.InitializationProvider:
+    Provider{91d4be7 com.chery.hvac/androidx.startup.InitializationProvider}
+  com.android.ext.adservices.api/com.android.adservices.service.measurement.registration.AsyncRegistrationContentProvider:
+    Provider{a43e394 com.android.ext.adservices.api/com.android.adservices.service.measurement.registration.AsyncRegistrationContentProvider}
+  android.car.cluster/com.android.car.ui.core.CarUiInstaller:
+    Provider{6b72e3d android.car.cluster/com.android.car.ui.core.CarUiInstaller}
+  com.android.providers.settings/.SettingsProvider:
+    Provider{c437632 com.android.providers.settings/.SettingsProvider}
+  com.android.systemui/androidx.core.content.FileProvider:
+    Provider{368bf83 com.android.systemui/androidx.core.content.FileProvider}
+  com.huawei.hmsforcar.carappinit/androidx.startup.InitializationProvider:
+    Provider{45a500 com.huawei.hmsforcar.carappinit/androidx.startup.InitializationProvider}
+
+ContentProvider Authorities:
+  [com.android.permissioncontroller.CarUiInstaller]:
+    Provider{76a56a0 com.android.permissioncontroller/com.android.car.ui.core.CarUiInstaller}
+      applicationInfo=ApplicationInfo{3ed7139 com.android.permissioncontroller}
+  [com.autofly.TtsTextProvider]:
+    Provider{da905d8 com.iflytek.cutefly.speechclient.hmi/com.iflytek.autofly.ttsprovider.TtsTextProvider}
+      applicationInfo=ApplicationInfo{faec37e com.iflytek.cutefly.speechclient.hmi}
+  [com.mychery.scene.fileprovider]:
+    Provider{c92ab9d com.mychery.scene/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{e6dd0df com.mychery.scene}
+  [com.android.companiondevicemanager.androidx-startup]:
+    Provider{4dedce9 com.android.companiondevicemanager/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{5e0112c com.android.companiondevicemanager}
+  [com.anghami.firebaseinitprovider]:
+    Provider{18c0a8e com.anghami/com.google.firebase.provider.FirebaseInitProvider}
+      applicationInfo=ApplicationInfo{9aae7f5 com.anghami}
+  [com.android.healthconnect.controller]:
+    Provider{c7a9a3d com.android.healthconnect.controller/.searchindexables.HealthConnectSearchIndexablesProvider}
+      applicationInfo=ApplicationInfo{cef998a com.android.healthconnect.controller}
+  [com.liontech.autonavi.fileprovider]:
+    Provider{6aaad76 com.liontech.autonavi/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{d889bfb com.liontech.autonavi}
+  [com.chery.auto.activate.utilcode.fileprovider]:
+    Provider{a9aebe3 com.chery.auto.activate/com.blankj.utilcode.util.UtilsFileProvider}
+      applicationInfo=ApplicationInfo{1d31418 com.chery.auto.activate}
+  [com.vk.vkvideo.androidx-startup]:
+    Provider{e551c13 com.vk.vkvideo/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{98f0e71 com.vk.vkvideo}
+  [com.uma.musicvk.photo]:
+    Provider{505c036 com.uma.musicvk/ru.mail.utils.photomanager.PhotoContentProvider}
+      applicationInfo=ApplicationInfo{4b5c456 com.uma.musicvk}
+  [com.huawei.hmsforcar.carappinit.androidx-startup]:
+    Provider{45a500 com.huawei.hmsforcar.carappinit/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{3bafcd7 com.huawei.hmsforcar.carappinit}
+  [com.anghami.mobileadsinitprovider]:
+    Provider{4000772 com.anghami/com.google.android.gms.ads.MobileAdsInitProvider}
+      applicationInfo=ApplicationInfo{4f159c4 com.anghami}
+  [com.android.permissioncontroller.safetycenter]:
+    Provider{4c49c26 com.android.permissioncontroller/.safetycenter.service.SafetyCenterSearchIndexablesProvider}
+      applicationInfo=ApplicationInfo{5b520ad com.android.permissioncontroller}
+  [com.iflytek.cutefly.speechclient.hmi.provider.GuardExceptionInitProvider]:
+    Provider{781a0e8 com.iflytek.cutefly.speechclient.hmi/com.iflytek.autofly.guard.exception.provider.GuardExceptionInitProvider}
+      applicationInfo=ApplicationInfo{e1cfe2 com.iflytek.cutefly.speechclient.hmi}
+  [com.uma.musicvk.verifyinitprovider]:
+    Provider{7606687 com.uma.musicvk/ru.mail.libverify.utils.VerifyInitProvider}
+      applicationInfo=ApplicationInfo{8488f73 com.uma.musicvk}
+  [com.mychery.multimedia.androidx-startup]:
+    Provider{6124f58 com.mychery.multimedia/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{88c4e30 com.mychery.multimedia}
+  [com.iflytek.cutefly.speechclient.hmi.androidx-startup]:
+    Provider{4fe3b15 com.iflytek.cutefly.speechclient.hmi/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{cb01aa9 com.iflytek.cutefly.speechclient.hmi}
+  [com.iflytek.autofly.sceneengine.androidx-startup]:
+    Provider{c4c8557 com.iflytek.autofly.sceneengine/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{6d1082e com.iflytek.autofly.sceneengine}
+  [android.car.cluster.androidx-startup]:
+    Provider{deaaa4b android.car.cluster/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{912afcf android.car.cluster}
+  [com.android.credentialmanager.androidx-startup]:
+    Provider{bc0289e com.android.credentialmanager/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{7a01d5c com.android.credentialmanager}
+  [com.fce.inertialnavigationservice.androidx-startup]:
+    Provider{f090904 com.fce.inertialnavigationservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{946b865 com.fce.inertialnavigationservice}
+  [com.anghami.automotive]:
+    Provider{51c7f9 com.anghami/.automotive.provider.CoverArtContentProvider}
+      applicationInfo=ApplicationInfo{269793a com.anghami}
+  [com.android.adservices.provider.asyncregistration]:
+    Provider{e1de645 com.android.adservices.api/com.android.adservices.service.measurement.registration.AsyncRegistrationContentProvider}
+      applicationInfo=ApplicationInfo{6b479eb com.android.adservices.api}
+  [com.android.storagemanager.androidx-startup]:
+    Provider{9904dfe com.android.storagemanager/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{ebfb348 com.android.storagemanager}
+  [com.android.packageinstaller.androidx-startup]:
+    Provider{fd2e423 com.android.packageinstaller/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{1ef75e1 com.android.packageinstaller}
+  [com.android.captiveportallogin.fileprovider]:
+    Provider{8c188a7 com.android.captiveportallogin/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{5e5ef06 com.android.captiveportallogin}
+  [com.android.textclassifier.icons]:
+    Provider{5a79a6b android/com.android.server.textclassifier.IconsContentProvider}
+      applicationInfo=ApplicationInfo{65ec9c7 android}
+  [com.mychery.dab.androidx-startup]:
+    Provider{7e43e88 com.mychery.dab/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{ec0bbf4 com.mychery.dab}
+  [satellite]:
+    Provider{a356214 com.android.providers.telephony/.SatelliteProvider}
+      applicationInfo=ApplicationInfo{40c8f1d com.android.providers.telephony}
+  [com.android.managedprovisioning.androidx-startup]:
+    Provider{6c9ff77 com.android.managedprovisioning/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{a61f592 com.android.managedprovisioning}
+  [com.android.ondevicepersonalization.services.androidx-startup]:
+    Provider{1afa40c com.android.ondevicepersonalization.services/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{5743b63 com.android.ondevicepersonalization.services}
+  [com.android.systemui.accessibility.accessibilitymenu.androidx-startup]:
+    Provider{d42419a com.android.systemui.accessibility.accessibilitymenu/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{e27a360 com.android.systemui.accessibility.accessibilitymenu}
+  [com.anghami.FacebookInitProvider]:
+    Provider{6f3a2a8 com.anghami/com.facebook.internal.FacebookInitProvider}
+      applicationInfo=ApplicationInfo{6e80019 com.anghami}
+  [com.mychery.drivemode.androidx-startup]:
+    Provider{88c2b02 com.mychery.drivemode/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{d25d8de com.mychery.drivemode}
+  [com.android.car.systemupdater.CarUiInstaller]:
+    Provider{94f6811 com.android.car.systemupdater/com.android.car.ui.core.CarUiInstaller}
+      applicationInfo=ApplicationInfo{ae52abf com.android.car.systemupdater}
+  [com.android.adservices.provider.trigger]:
+    Provider{962c952 com.android.adservices.api/com.android.adservices.service.measurement.attribution.TriggerContentProvider}
+      applicationInfo=ApplicationInfo{553958c com.android.adservices.api}
+  [com.android.settings.intelligence.androidx-startup]:
+    Provider{babf2af com.android.settings.intelligence/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{26f84d5 com.android.settings.intelligence}
+  [com.iflytek.cutefly.speechclient.hmi.SentryPerformanceProvider]:
+    Provider{b6859b8 com.iflytek.cutefly.speechclient.hmi/io.sentry.android.core.SentryPerformanceProvider}
+      applicationInfo=ApplicationInfo{5b2a4ea com.iflytek.cutefly.speechclient.hmi}
+  [com.xiaoji.carbox.fileProvider]:
+    Provider{33be882 com.xiaoji.carbox/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{24bb3db com.xiaoji.carbox}
+  [com.fce.radioplayer.androidx-startup]:
+    Provider{d47c4e5 com.fce.radioplayer/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{16a7e78 com.fce.radioplayer}
+  [com.android.browser]:
+    Provider{a542d4 com.android.bookmarkprovider/.BookmarkProvider}
+      applicationInfo=ApplicationInfo{5b09951 com.android.bookmarkprovider}
+  [com.mach.avmservice.androidx-startup]:
+    Provider{8c5e005 com.mach.avmservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{8e25b6 com.mach.avmservice}
+  [com.liontech.radio.fileprovider]:
+    Provider{68d3003 com.liontech.radio/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{cc7b2b7 com.liontech.radio}
+  [com.android.car.systemupdater.SearchResultsProvider]:
+    Provider{bf2dd66 com.android.car.systemupdater/com.android.car.ui.core.SearchResultsProvider}
+      applicationInfo=ApplicationInfo{a050a24 com.android.car.systemupdater}
+  [com.liontech.autonavi.lifecycle-process]:
+    Provider{538748f com.liontech.autonavi/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+      applicationInfo=ApplicationInfo{914798d com.liontech.autonavi}
+  [com.ifltyek.autofly.appstate]:
+    Provider{f15f54e com.iflytek.autofly.sceneengine/com.iflytek.autofly.datacenter.provider.StateContentProvider}
+      applicationInfo=ApplicationInfo{acee742 com.iflytek.autofly.sceneengine}
+  [com.fce.carplay.androidx-startup]:
+    Provider{ec2bb34 com.fce.carplay/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{39ac353 com.fce.carplay}
+  [com.android.rkpdapp.androidx-startup]:
+    Provider{156333e com.android.rkpdapp/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{59aa490 com.android.rkpdapp}
+  [com.android.traceur.files]:
+    Provider{e81d6bc com.android.traceur/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{85c2189 com.android.traceur}
+  [com.android.shell.documents]:
+    Provider{c425b1 com.android.shell/.BugreportStorageProvider}
+      applicationInfo=ApplicationInfo{a68358e com.android.shell}
+  [com.android.voicemail]:
+    Provider{4c40ace com.android.providers.contacts/.VoicemailContentProvider}
+      applicationInfo=ApplicationInfo{88441af com.android.providers.contacts}
+  [com.chery.hvac.androidx-startup]:
+    Provider{91d4be7 com.chery.hvac/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{8ad79bc com.chery.hvac}
+  [com.chery.auto.activate.lifecycle-process]:
+    Provider{4b03eed com.chery.auto.activate/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+      applicationInfo=ApplicationInfo{5c4d45 com.chery.auto.activate}
+  [com.mychery.dvr.androidx-startup]:
+    Provider{c6c4021 com.mychery.dvr/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{f361c9a com.mychery.dvr}
+  [com.android.systemui.customization]:
+    Provider{d8914a1 com.android.systemui/.keyguard.CustomizationProvider}
+      applicationInfo=ApplicationInfo{fdd49cb com.android.systemui}
+  [com.mychery.multimedia.imageprovider]:
+    Provider{b062a89 com.mychery.multimedia/.LocalMediaImageProvider}
+      applicationInfo=ApplicationInfo{bb675a8 com.mychery.multimedia}
+  [com.mychery.screencasting.androidx-startup]:
+    Provider{3147391 com.mychery.screencasting/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{c7978c1 com.mychery.screencasting}
+  [com.autoai.project.mqtt.androidx-startup]:
+    Provider{bfec724 com.autoai.project.mqtt/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{8c96866 com.autoai.project.mqtt}
+  [com.huawei.hmsforcar.carvideoui.androidx-startup]:
+    Provider{27cee50 com.huawei.hmsforcar.carvideoui/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{74b7a7 com.huawei.hmsforcar.carvideoui}
+  [com.android.mtp.documents]:
+    Provider{d39007c com.android.mtp/.MtpDocumentsProvider}
+      applicationInfo=ApplicationInfo{3d14454 com.android.mtp}
+  [android.car.cluster.CarUiInstaller]:
+    Provider{6b72e3d android.car.cluster/com.android.car.ui.core.CarUiInstaller}
+      applicationInfo=ApplicationInfo{fe3dffd android.car.cluster}
+  [com.android.contacts]:
+    Provider{e51caab com.android.providers.contacts/.ContactsProvider2}
+      applicationInfo=ApplicationInfo{cf3a4f2 com.android.providers.contacts}
+  [com.uma.musicvk.aaidinitprovider]:
+    Provider{232e117 com.uma.musicvk/com.huawei.hms.aaid.InitProvider}
+      applicationInfo=ApplicationInfo{52b2743 com.uma.musicvk}
+  [com.chery.auto.tsp.service.utilcode.provider]:
+    Provider{bc97781 com.chery.auto.tsp.service/com.blankj.utilcode.util.UtilsFileProvider}
+      applicationInfo=ApplicationInfo{a2851c0 com.chery.auto.tsp.service}
+  [com.mychery.scene.pilgrimage.androidx-startup]:
+    Provider{706633f com.mychery.scene.pilgrimage/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{6937ef9 com.mychery.scene.pilgrimage}
+  [com.mychery.media.contentprovider]:
+    Provider{78159dd com.mychery.mediascanner/.db.MediaContentProvider}
+      applicationInfo=ApplicationInfo{b131e3e com.mychery.mediascanner}
+  [com.android.bluetooth.map.MmsFileProvider]:
+    Provider{f8fb170 com.android.bluetooth/.map.MmsFileProvider}
+      applicationInfo=ApplicationInfo{c4ef49f com.android.bluetooth}
+  [com.android.car.settings.CarUiInstaller]:
+    Provider{d03b467 com.android.car.settings/com.android.car.ui.core.CarUiInstaller}
+      applicationInfo=ApplicationInfo{e20c9ec com.android.car.settings}
+  [com.android.phone.androidx-startup]:
+    Provider{36a32ae com.android.phone/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{a0411b5 com.android.phone}
+  [com.iflytek.auto.speechclient.sdk.voicesetting.settingsprovider.SettingsContentProvider]:
+    Provider{75a94fa com.iflytek.cutefly.speechclient.hmi/com.iflytek.auto.speechclient.sdk.voicesetting.setting.SettingsContentProvider}
+      applicationInfo=ApplicationInfo{81ee04a com.iflytek.cutefly.speechclient.hmi}
+  [com.mychery.btphone.androidx-startup]:
+    Provider{faa1ff3 com.mychery.btphone/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{b83bbb com.mychery.btphone}
+  [com.uma.musicvk.huawei.push.provider]:
+    Provider{d030d41 com.uma.musicvk/com.huawei.hms.support.api.push.PushProvider}
+      applicationInfo=ApplicationInfo{e4698d8 com.uma.musicvk}
+  [com.mychery.dvr.fileProvider]:
+    Provider{7b1744d com.mychery.dvr/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{5b11431 com.mychery.dvr}
+  [com.android.car.developeroptions.battery.usage.bugreport]:
+    Provider{5fff28d com.android.car.developeroptions/com.android.settings.fuelgauge.batteryusage.bugreport.BugReportContentProvider}
+      applicationInfo=ApplicationInfo{f72b716 com.android.car.developeroptions}
+  [com.android.car.developeroptions.CarUiInstaller]:
+    Provider{ca9f7c com.android.car.developeroptions/com.android.car.ui.core.CarUiInstaller}
+      applicationInfo=ApplicationInfo{8a4d897 com.android.car.developeroptions}
+  [contacts]:
+    Provider{e51caab com.android.providers.contacts/.ContactsProvider2}
+      applicationInfo=ApplicationInfo{3f86a84 com.android.providers.contacts}
+  [com.android.car.developeroptions]:
+    Provider{6855262 com.android.car.developeroptions/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{751c26d com.android.car.developeroptions}
+  [com.android.webview.LicenseContentProvider]:
+    Provider{75e42f1 com.android.webview/org.chromium.android_webview.nonembedded.LicenseContentProvider}
+      applicationInfo=ApplicationInfo{45b2ea2 com.android.webview}
+  [carrier_information]:
+    Provider{ac99196 com.android.providers.telephony/.CarrierProvider}
+      applicationInfo=ApplicationInfo{6546733 com.android.providers.telephony}
+  [com.android.calendar]:
+    Provider{a1dd4b0 com.android.providers.calendar/.CalendarProvider2}
+      applicationInfo=ApplicationInfo{dd3aaf0 com.android.providers.calendar}
+  [com.uma.musicvk.auto.photo]:
+    Provider{a0230aa com.uma.musicvk/ru.mail.moosic.auto.MoosicPhotoProvider}
+      applicationInfo=ApplicationInfo{6d51869 com.uma.musicvk}
+  [com.liontech.membercenter.lifecycle-process]:
+    Provider{4a37247 com.liontech.membercenter/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+      applicationInfo=ApplicationInfo{6192ee com.liontech.membercenter}
+  [com.liontech.autonavi.androidx-startup]:
+    Provider{66fc27a com.liontech.autonavi/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{664438f com.liontech.autonavi}
+  [com.android.providers.media.remote_video_preview]:
+    Provider{6c328be com.android.providers.media.module/com.android.providers.media.photopicker.RemoteVideoPreviewProvider}
+      applicationInfo=ApplicationInfo{4e0861c com.android.providers.media.module}
+  [com.fce.eol.cloud.androidx-startup]:
+    Provider{f332a2b com.fce.eol.cloud/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{21dd225 com.fce.eol.cloud}
+  [com.android.car.settings]:
+    Provider{fad64df com.android.car.settings/.search.CarSettingsSearchIndexablesProvider}
+      applicationInfo=ApplicationInfo{a57effa com.android.car.settings}
+  [com.iflytek.autofly.sceneengine.SceneContentProvider]:
+    Provider{99ea35e com.iflytek.autofly.sceneengine/com.iflytek.autofly.lib_sceneengine.provider.SceneContentProvider}
+      applicationInfo=ApplicationInfo{7eb89ab com.iflytek.autofly.sceneengine}
+  [com.android.car.media.localmediaplayer.androidx-startup]:
+    Provider{2beb6d9 com.android.car.media.localmediaplayer/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{87de808 com.android.car.media.localmediaplayer}
+  [com.android.bluetooth.avrcpcontroller.AvrcpCoverArtProvider]:
+    Provider{e6bd259 com.android.bluetooth/.avrcpcontroller.AvrcpCoverArtProvider}
+      applicationInfo=ApplicationInfo{87e6ba1 com.android.bluetooth}
+  [com.liontech.weather.lifecycle-process]:
+    Provider{a853122 com.liontech.weather/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+      applicationInfo=ApplicationInfo{22511c6 com.liontech.weather}
+  [com.iflytek.cutefly.speechclient.hmi.SentryInitProvider]:
+    Provider{ca86301 com.iflytek.cutefly.speechclient.hmi/io.sentry.android.core.SentryInitProvider}
+      applicationInfo=ApplicationInfo{a571587 com.iflytek.cutefly.speechclient.hmi}
+  [com.mychery.mediascanner.androidx-startup]:
+    Provider{a340dd1 com.mychery.mediascanner/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{d0d7cb4 com.mychery.mediascanner}
+  [sms-changes]:
+    Provider{5b2dfac com.android.providers.telephony/.SmsChangesProvider}
+      applicationInfo=ApplicationInfo{1f520dd com.android.providers.telephony}
+  [com.xiaoji.carbox.contextprovider]:
+    Provider{32b1812 com.xiaoji.carbox/com.liontech.gameactivesdk.ApplicationProvider}
+      applicationInfo=ApplicationInfo{d508452 com.xiaoji.carbox}
+  [com.android.traceur.documents]:
+    Provider{f4dd05c com.android.traceur/.StorageProvider}
+      applicationInfo=ApplicationInfo{d058323 com.android.traceur}
+  [com.google.android.packageinstaller.wear.provider]:
+    Provider{537a027 com.android.packageinstaller/.wear.WearPackageIconProvider}
+      applicationInfo=ApplicationInfo{95fb020 com.android.packageinstaller}
+  [com.mychery.trafficstatistics.androidx-startup]:
+    Provider{a444a98 com.mychery.trafficstatistics/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{e27edd9 com.mychery.trafficstatistics}
+  [com.vk.vkvideo.tracer-startup]:
+    Provider{96749c com.vk.vkvideo/ru.ok.tracer.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{4e939e com.vk.vkvideo}
+  [com.mychery.electronicmanual.fileprovider]:
+    Provider{5a15f29 com.mychery.electronicmanual/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{ca32e7f com.mychery.electronicmanual}
+  [com.liontech.autonavipt.fileprovider]:
+    Provider{37bb7cd com.liontech.autonavipt/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{edfae4c com.liontech.autonavipt}
+  [call_log]:
+    Provider{249a609 com.android.providers.contacts/.CallLogProvider}
+      applicationInfo=ApplicationInfo{7208e95 com.android.providers.contacts}
+  [com.uma.musicvk.AnalyticsKitInitializeProvider]:
+    Provider{a344154 com.uma.musicvk/com.huawei.hms.analytics.provider.AnalyticsInitializeProvider}
+      applicationInfo=ApplicationInfo{8c4baa com.uma.musicvk}
+  [com.android.car.settings.SearchResultsProvider]:
+    Provider{a2233a2 com.android.car.settings/com.android.car.ui.core.SearchResultsProvider}
+      applicationInfo=ApplicationInfo{a46339b com.android.car.settings}
+  [com.fce.devicecontrolservice.androidx-startup]:
+    Provider{5a2a5a6 com.fce.devicecontrolservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{87f6338 com.fce.devicecontrolservice}
+  [android.car.cluster.SearchResultsProvider]:
+    Provider{43f5ea5 android.car.cluster/com.android.car.ui.core.SearchResultsProvider}
+      applicationInfo=ApplicationInfo{3c87f11 android.car.cluster}
+  [com.android.traceur.androidx-startup]:
+    Provider{c67c9e0 com.android.traceur/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{b3b7876 com.android.traceur}
+  [com.mychery.scene.androidx-startup]:
+    Provider{3f40843 com.mychery.scene/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{84a6e77 com.mychery.scene}
+  [media_legacy]:
+    Provider{52d976a com.android.providers.media/.LegacyMediaProvider}
+      applicationInfo=ApplicationInfo{c637ae4 com.android.providers.media}
+  [com.android.settings.files]:
+    Provider{3aacbba com.android.car.settings/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{624fb4d com.android.car.settings}
+  [eab]:
+    Provider{57f7844 com.android.phone/com.android.ims.rcs.uce.eab.EabProvider}
+      applicationInfo=ApplicationInfo{cdea602 com.android.phone}
+  [icc]:
+    Provider{c2bbd5d com.android.phone/.IccProvider}
+      applicationInfo=ApplicationInfo{8ed7b13 com.android.phone}
+  [mms]:
+    Provider{ce237e4 com.android.providers.telephony/.MmsProvider}
+      applicationInfo=ApplicationInfo{c4f6150 com.android.providers.telephony}
+  [sms]:
+    Provider{71ebc3b com.android.providers.telephony/.SmsProvider}
+      applicationInfo=ApplicationInfo{152ff49 com.android.providers.telephony}
+  [com.android.webview.SafeModeContentProvider]:
+    Provider{f60185a com.android.webview/org.chromium.android_webview.services.SafeModeContentProvider}
+      applicationInfo=ApplicationInfo{595204e com.android.webview}
+  [com.android.systemui.androidx-startup]:
+    Provider{229e986 com.android.systemui/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{aaab56f com.android.systemui}
+  [call_log_shadow]:
+    Provider{4108b80 com.android.providers.contacts/.ShadowCallLogProvider}
+      applicationInfo=ApplicationInfo{d1427c com.android.providers.contacts}
+  [media]:
+    Provider{79ab60d com.android.providers.media.module/com.android.providers.media.MediaProvider}
+      applicationInfo=ApplicationInfo{3434705 com.android.providers.media.module}
+  [com.huawei.voice.service.ServiceExtensionProvider]:
+    Provider{7e5cb93 com.huawei.hmsforcar.carappinit/com.huawei.via.extension.provider.ServiceExtensionProvider}
+      applicationInfo=ApplicationInfo{626f35a com.huawei.hmsforcar.carappinit}
+  [com.uma.musicvk.vk.superappkit.file_provider]:
+    Provider{8f0e6ff com.uma.musicvk/com.vk.superapp.provider.SakFileProvider}
+      applicationInfo=ApplicationInfo{e57398b com.uma.musicvk}
+  [browser]:
+    Provider{a542d4 com.android.bookmarkprovider/.BookmarkProvider}
+      applicationInfo=ApplicationInfo{b2e0a68 com.android.bookmarkprovider}
+  [com.android.intentresolver.androidx-startup]:
+    Provider{e17cb4c com.android.intentresolver/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{e364e81 com.android.intentresolver}
+  [com.android.ext.adservices.provider.asyncregistration]:
+    Provider{a43e394 com.android.ext.adservices.api/com.android.adservices.service.measurement.registration.AsyncRegistrationContentProvider}
+      applicationInfo=ApplicationInfo{1d0eb26 com.android.ext.adservices.api}
+  [com.android.wifi.dialog.androidx-startup]:
+    Provider{7255964 com.android.wifi.dialog/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{2fde367 com.android.wifi.dialog}
+  [com.android.hotspot2.osulogin.androidx-startup]:
+    Provider{32b89c8 com.android.hotspot2.osulogin/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{a0d6514 com.android.hotspot2.osulogin}
+  [com.android.simphonebook]:
+    Provider{b65a9c2 com.android.phone/.SimPhonebookProvider}
+      applicationInfo=ApplicationInfo{df851bd com.android.phone}
+  [com.android.providers.downloads.documents]:
+    Provider{7f17662 com.android.providers.downloads/.DownloadStorageProvider}
+      applicationInfo=ApplicationInfo{d093b2 com.android.providers.downloads}
+  [com.uma.musicvk.vk.superappkit.provider]:
+    Provider{634ca61 com.uma.musicvk/com.vk.superapp.logs.LogsFileProvider}
+      applicationInfo=ApplicationInfo{37b4f03 com.uma.musicvk}
+  [com.android.providers.media.module.androidx-startup]:
+    Provider{b038bdc com.android.providers.media.module/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{ce5be80 com.android.providers.media.module}
+  [com.android.managedprovisioning.CarUiInstaller]:
+    Provider{e87f45b com.android.managedprovisioning/com.android.car.ui.core.CarUiInstaller}
+      applicationInfo=ApplicationInfo{4dd4cb9 com.android.managedprovisioning}
+  [com.android.contacts.androidx-startup]:
+    Provider{790a7d0 com.android.contacts/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{fb038fe com.android.contacts}
+  [com.mychery.mediacenter.imageprovider]:
+    Provider{8f96453 com.mychery.multimedia/com.mychery.mediacenter.core.MediaImageProvider}
+      applicationInfo=ApplicationInfo{1d9d85f com.mychery.multimedia}
+  [com.android.car.settings.androidx-startup]:
+    Provider{c4f0acb com.android.car.settings/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{22842ac com.android.car.settings}
+  [com.android.healthconnect.controller.androidx-startup]:
+    Provider{dcf8c28 com.android.healthconnect.controller/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{c7cfb75 com.android.healthconnect.controller}
+  [com.android.captiveportallogin.androidx-startup]:
+    Provider{5b8f4f8 com.android.captiveportallogin/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{752e70a com.android.captiveportallogin}
+  [com.landmark.timeupdateservice.androidx-startup]:
+    Provider{e1192f6 com.landmark.timeupdateservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{c6d9b7b com.landmark.timeupdateservice}
+  [com.mychery.radio.androidx-startup]:
+    Provider{1bf69f2 com.mychery.radio/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{c2cdd98 com.mychery.radio}
+  [com.android.shell.androidx-startup]:
+    Provider{3cc84f com.android.shell/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{62ed9f1 com.android.shell}
+  [com.vk.vkvideo.vk.auth.captcha.init.provider]:
+    Provider{20e93d3 com.vk.vkvideo/com.vk.id.captcha.init.SdkInitContentProvider}
+      applicationInfo=ApplicationInfo{9c069d6 com.vk.vkvideo}
+  [com.android.externalstorage.documents]:
+    Provider{994e3ac com.android.externalstorage/.ExternalStorageProvider}
+      applicationInfo=ApplicationInfo{8b07457 com.android.externalstorage}
+  [com.uma.musicvk.mytargetcontentprovider]:
+    Provider{6b2f9b4 com.uma.musicvk/com.my.target.common.MyTargetContentProvider}
+      applicationInfo=ApplicationInfo{8de3b44 com.uma.musicvk}
+  [com.android.settings.intelligence.CarUiInstaller]:
+    Provider{de03768 com.android.settings.intelligence/com.android.car.ui.core.CarUiInstaller}
+      applicationInfo=ApplicationInfo{746242d com.android.settings.intelligence}
+  [com.android.ext.adservices.api.androidx-startup]:
+    Provider{70468a4 com.android.ext.adservices.api/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{fb14d62 com.android.ext.adservices.api}
+  [com.liontech.membercenter.fileprovider]:
+    Provider{9716b10 com.liontech.membercenter/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{fddfef3 com.liontech.membercenter}
+  [com.android.server.telecom.androidx-startup]:
+    Provider{537a169 com.android.server.telecom/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{825c7b0 com.android.server.telecom}
+  [call_composer_locations]:
+    Provider{5659f7f com.android.providers.contacts/.CallComposerLocationProvider}
+      applicationInfo=ApplicationInfo{d0dd629 com.android.providers.contacts}
+  [com.android.systemui.people.PeopleProvider]:
+    Provider{73ba1c1 com.android.systemui/.people.PeopleProvider}
+      applicationInfo=ApplicationInfo{2daddae com.android.systemui}
+  [com.android.contacts.dumpfile]:
+    Provider{b94a784 com.android.providers.contacts/.debug.DumpFileProvider}
+      applicationInfo=ApplicationInfo{94f974f com.android.providers.contacts}
+  [com.liontech.appstore.fileprovider]:
+    Provider{d2d06c6 com.liontech.appstore/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{d17aedc com.liontech.appstore}
+  [com.android.nearby.halfsheet.androidx-startup]:
+    Provider{8dae795 com.android.nearby.halfsheet/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{484abe5 com.android.nearby.halfsheet}
+  [com.huawei.ohos.carmediaui.thirdapp.TopPkgProvider]:
+    Provider{5a49a2f com.huawei.hmsforcar.carmediaui/com.template.car.media.thirdapp.TopPkgProvider}
+      applicationInfo=ApplicationInfo{fb26ba com.huawei.hmsforcar.carmediaui}
+  [telephony]:
+    Provider{5f76026 com.android.providers.telephony/.TelephonyProvider}
+      applicationInfo=ApplicationInfo{e98596b com.android.providers.telephony}
+  [com.uma.musicvk.firebaseinitprovider]:
+    Provider{19adc0f com.uma.musicvk/com.google.firebase.provider.FirebaseInitProvider}
+      applicationInfo=ApplicationInfo{5dedcc8 com.uma.musicvk}
+  [com.uma.musicvk.cxhubprovider]:
+    Provider{99ca2e6 com.uma.musicvk/ru.mail.libnotify.utils.NotifyInitProvider}
+      applicationInfo=ApplicationInfo{1d92161 com.uma.musicvk}
+  [com.uma.musicvk.AGCInitializeProvider]:
+    Provider{f76b7f0 com.uma.musicvk/com.huawei.agconnect.core.provider.AGConnectInitializeProvider}
+      applicationInfo=ApplicationInfo{3a4f486 com.uma.musicvk}
+  [carrier_id]:
+    Provider{4a6186c com.android.providers.telephony/.CarrierIdProvider}
+      applicationInfo=ApplicationInfo{5612147 com.android.providers.telephony}
+  [com.android.car.activityresolver.androidx-startup]:
+    Provider{f693d6e com.android.car.activityresolver/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{668fd74 com.android.car.activityresolver}
+  [com.landmark.hardkeyservice.androidx-startup]:
+    Provider{7fe454a com.landmark.hardkeyservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{3a5729d com.landmark.hardkeyservice}
+  [com.sinovoice.hcicloudinputvehicle.androidx-startup]:
+    Provider{44666ec com.sinovoice.hcicloudinputvehicle/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{8cbd312 com.sinovoice.hcicloudinputvehicle}
+  [com.liontech.anghami.fileprovider]:
+    Provider{c150abd com.liontech.anghami/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{b048ae3 com.liontech.anghami}
+  [com.liontech.autonavipt.AGCInitializeProvider]:
+    Provider{d6a283c com.liontech.autonavipt/com.huawei.agconnect.core.provider.AGConnectInitializeProvider}
+      applicationInfo=ApplicationInfo{1d27ce0 com.liontech.autonavipt}
+  [com.landmark.adapter.service.androidx-startup]:
+    Provider{3b86bd2 com.landmark.adapter.service/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{deb9b99 com.landmark.adapter.service}
+  [com.android.car.developeroptions.SearchResultsProvider]:
+    Provider{dcf7d31 com.android.car.developeroptions/com.android.car.ui.core.SearchResultsProvider}
+      applicationInfo=ApplicationInfo{8100e5e com.android.car.developeroptions}
+  [com.liontech.anghami.androidx-startup]:
+    Provider{cf6f41b com.liontech.anghami/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{deaf23f com.liontech.anghami}
+  [com.vk.vkvideo.vk.superappkit.file_provider]:
+    Provider{e9feb25 com.vk.vkvideo/com.vk.superapp.provider.SakFileProvider}
+      applicationInfo=ApplicationInfo{e92870c com.vk.vkvideo}
+  [com.landmark.otaservice.androidx-startup]:
+    Provider{bddeab5 com.landmark.otaservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{8d15855 com.landmark.otaservice}
+  [com.liontech.membercenter.AccountInfoProvider]:
+    Provider{67db840 com.liontech.membercenter/.DB.AccountInfoProvider}
+      applicationInfo=ApplicationInfo{cab26a com.liontech.membercenter}
+  [com.android.managedprovisioning.SearchResultsProvider]:
+    Provider{aa8c95f com.android.managedprovisioning/com.android.car.ui.core.SearchResultsProvider}
+      applicationInfo=ApplicationInfo{a6735b com.android.managedprovisioning}
+  [com.android.webview.SafeModeVariationsSeedContentProvider]:
+    Provider{90b3a3 com.android.webview/org.chromium.android_webview.services.SafeModeVariationsSeedContentProvider}
+      applicationInfo=ApplicationInfo{16707f8 com.android.webview}
+  [com.android.statementservice.androidx-startup]:
+    Provider{9ce43b7 com.android.statementservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{f1c24d1 com.android.statementservice}
+  [com.anghami.androidx-startup]:
+    Provider{45ffd20 com.anghami/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{cd98b36 com.anghami}
+  [com.liontech.radio.androidx-startup]:
+    Provider{886b6f7 com.liontech.radio/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{2ceea37 com.liontech.radio}
+  [com.android.car.settings.qc]:
+    Provider{5b17e35 com.android.car.settings/.qc.SettingsQCProvider}
+      applicationInfo=ApplicationInfo{b00aba4 com.android.car.settings}
+  [service-state]:
+    Provider{7d5de1e com.android.phone/.ServiceStateProvider}
+      applicationInfo=ApplicationInfo{86d3d0d com.android.phone}
+  [com.liontech.autonavipt.lifecycle-process]:
+    Provider{1b83e07 com.liontech.autonavipt/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+      applicationInfo=ApplicationInfo{42b24c2 com.liontech.autonavipt}
+  [mms-sms]:
+    Provider{b3eb49b com.android.providers.telephony/.MmsSmsProvider}
+      applicationInfo=ApplicationInfo{b9df2d3 com.android.providers.telephony}
+  [com.liontech.autonavipt.MLInitializerProvider]:
+    Provider{c13e7ee com.liontech.autonavipt/com.huawei.hms.mlsdk.common.provider.MLInitializerProvider}
+      applicationInfo=ApplicationInfo{46ede10 com.liontech.autonavipt}
+  [com.landmark.icarlauncher.androidx-startup]:
+    Provider{3c77b37 com.landmark.icarlauncher/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{b3d9d09 com.landmark.icarlauncher}
+  [com.android.webview.DeveloperModeContentProvider]:
+    Provider{fef6c42 com.android.webview/org.chromium.android_webview.services.DeveloperModeContentProvider}
+      applicationInfo=ApplicationInfo{d0acb0e com.android.webview}
+  [com.android.printservice.recommendation.androidx-startup]:
+    Provider{fd59508 com.android.printservice.recommendation/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{24ae92f com.android.printservice.recommendation}
+  [com.android.contacts.files]:
+    Provider{1ba9c7b com.android.contacts/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{64bcb3c com.android.contacts}
+  [hbpcd_lookup]:
+    Provider{f9c5038 com.android.providers.telephony/.HbpcdLookupProvider}
+      applicationInfo=ApplicationInfo{29a00c5 com.android.providers.telephony}
+  [com.huawei.hmsforcar.carmediaui.androidx-startup]:
+    Provider{79f4c0a com.huawei.hmsforcar.carmediaui/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{52c8a1a com.huawei.hmsforcar.carmediaui}
+  [downloads]:
+    Provider{1fa77b3 com.android.providers.downloads/.DownloadProvider}
+      applicationInfo=ApplicationInfo{26e94b com.android.providers.downloads}
+  [settings]:
+    Provider{c437632 com.android.providers.settings/.SettingsProvider}
+      applicationInfo=ApplicationInfo{6a85f28 com.android.providers.settings}
+  [com.android.shell.heapdump]:
+    Provider{d2e3ccc com.android.shell/.HeapDumpProvider}
+      applicationInfo=ApplicationInfo{39ee441 com.android.shell}
+  [com.landmark.systemui.plugin.androidx-startup]:
+    Provider{1ae0849 com.landmark.systemui.plugin/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{f792de6 com.landmark.systemui.plugin}
+  [com.android.car.systemupdater.androidx-startup]:
+    Provider{69903c9 com.android.car.systemupdater/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{878cf27 com.android.car.systemupdater}
+  [com.autoai.notificationservice.androidx-startup]:
+    Provider{4b23c7d com.autoai.notificationservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{9b845d4 com.autoai.notificationservice}
+  [com.liontech.weather.fileprovider]:
+    Provider{54026d2 com.liontech.weather/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{eb4837d com.liontech.weather}
+  [com.iflytek.cutefly.speechclient.hmi.tts.provider]:
+    Provider{8766d1f com.iflytek.cutefly.speechclient.hmi/.external.AppBContentProvider}
+      applicationInfo=ApplicationInfo{29a4272 com.iflytek.cutefly.speechclient.hmi}
+  [com.android.ext.adservices.provider.trigger]:
+    Provider{d978833 com.android.ext.adservices.api/com.android.adservices.service.measurement.attribution.TriggerContentProvider}
+      applicationInfo=ApplicationInfo{21936c3 com.android.ext.adservices.api}
+  [com.android.settings.intelligence.SearchResultsProvider]:
+    Provider{a47e997 com.android.settings.intelligence/com.android.car.ui.core.SearchResultsProvider}
+      applicationInfo=ApplicationInfo{13deb40 com.android.settings.intelligence}
+  [com.autoai.vrservice.androidx-startup]:
+    Provider{56b666f com.autoai.vrservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{88ada79 com.autoai.vrservice}
+  [com.android.shell]:
+    Provider{92070fc com.android.shell/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{44613be com.android.shell}
+  [com.qirui.adas.v23Object.androidx-startup]:
+    Provider{e636c16 com.qirui.adas.v23Object/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{ece7c1f com.qirui.adas.v23Object}
+  [com.xiaoji.downloads_TV]:
+    Provider{32b2379 com.xiaoji.carbox/com.xiaoji.providers.downloads.DownloadProvider}
+      applicationInfo=ApplicationInfo{6b67b6c com.xiaoji.carbox}
+  [com.cherylion.ota.hmi.commoncontextprovider]:
+    Provider{a8c95b9 com.cherylion.ota.hmi/com.abupdate.common.CommonContextProvider}
+      applicationInfo=ApplicationInfo{6d5a535 com.cherylion.ota.hmi}
+  [com.mychery.provision.androidx-startup]:
+    Provider{6831d2d com.mychery.provision/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{d4badca com.mychery.provision}
+  [com.liontech.appstore.lifecycle-process]:
+    Provider{19c3cbb com.liontech.appstore/androidx.lifecycle.ProcessLifecycleOwnerInitializer}
+      applicationInfo=ApplicationInfo{c68bb3b com.liontech.appstore}
+  [com.android.car.activityresolver.SearchResultsProvider]:
+    Provider{d7dbe2a com.android.car.activityresolver/com.android.car.ui.core.SearchResultsProvider}
+      applicationInfo=ApplicationInfo{c45e258 com.android.car.activityresolver}
+  [com.android.mtp.androidx-startup]:
+    Provider{8f91a0b com.android.mtp/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{cc85fb1 com.android.mtp}
+  [com.android.providers.media.documents]:
+    Provider{ff731a5 com.android.providers.media.module/com.android.providers.media.MediaDocumentsProvider}
+      applicationInfo=ApplicationInfo{25edc96 com.android.providers.media.module}
+  [com.liontech.appstore.com.liulishuo.okdownload]:
+    Provider{af36499 com.liontech.appstore/com.liulishuo.okdownload.OkDownloadProvider}
+      applicationInfo=ApplicationInfo{b9dd017 com.liontech.appstore}
+  [com.android.systemui.fileprovider]:
+    Provider{368bf83 com.android.systemui/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{62cc04 com.android.systemui}
+  [com.uma.musicvk.vk.auth.captcha.init.provider]:
+    Provider{2f1fa8b com.uma.musicvk/com.vk.id.captcha.init.SdkInitContentProvider}
+      applicationInfo=ApplicationInfo{35245ed com.uma.musicvk}
+  [com.android.adservices.api.androidx-startup]:
+    Provider{8dd99c5 com.android.adservices.api/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{da42c22 com.android.adservices.api}
+  [com.android.permissioncontroller]:
+    Provider{691945a com.android.permissioncontroller/.permission.service.PermissionSearchIndexablesProvider}
+      applicationInfo=ApplicationInfo{8a556b3 com.android.permissioncontroller}
+  [user_dictionary]:
+    Provider{d9a05da com.android.providers.userdictionary/.UserDictionaryProvider}
+      applicationInfo=ApplicationInfo{42a470 com.android.providers.userdictionary}
+  [com.cherylion.ota.master.commoncontextprovider]:
+    Provider{96958b2 com.cherylion.ota.master/com.abupdate.common.CommonContextProvider}
+      applicationInfo=ApplicationInfo{91a53e9 com.cherylion.ota.master}
+  [com.example.documents]:
+    Provider{dbaf00a com.android.externalstorage/.TestDocumentsProvider}
+      applicationInfo=ApplicationInfo{4fce86e com.android.externalstorage}
+  [com.android.traceur]:
+    Provider{c55e43a com.android.traceur/.SearchProvider}
+      applicationInfo=ApplicationInfo{194ab0f com.android.traceur}
+  [com.mychery.carsettings.androidx-startup]:
+    Provider{3e1ec0 com.mychery.carsettings/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{505979c com.mychery.carsettings}
+  [com.android.car.developeroptions.battery.usage.provider]:
+    Provider{30512ca com.android.car.developeroptions/com.android.settings.fuelgauge.batteryusage.BatteryUsageContentProvider}
+      applicationInfo=ApplicationInfo{63b45a5 com.android.car.developeroptions}
+  [com.android.car.activityresolver.CarUiInstaller]:
+    Provider{544e59f com.android.car.activityresolver/com.android.car.ui.core.CarUiInstaller}
+      applicationInfo=ApplicationInfo{9131d7a com.android.car.activityresolver}
+  [com.android.providers.media.photopicker]:
+    Provider{857d475 com.android.providers.media.module/com.android.providers.media.photopicker.PhotoPickerProvider}
+      applicationInfo=ApplicationInfo{67ae92b com.android.providers.media.module}
+  [com.android.bluetooth.opp]:
+    Provider{a7417c3 com.android.bluetooth/.opp.BluetoothOppProvider}
+      applicationInfo=ApplicationInfo{7a29188 com.android.bluetooth}
+  [com.mychery.electronicmanual.androidx-startup]:
+    Provider{9f33190 com.mychery.electronicmanual/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{fbf9721 com.mychery.electronicmanual}
+  [com.vk.vkvideo.vk.superappkit.provider]:
+    Provider{278c46 com.vk.vkvideo/com.vk.superapp.logs.LogsFileProvider}
+      applicationInfo=ApplicationInfo{9259746 com.vk.vkvideo}
+  [com.landmark.weatherservice.androidx-startup]:
+    Provider{d6dbb6d com.landmark.weatherservice/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{f3ced07 com.landmark.weatherservice}
+  [com.android.permissioncontroller.role]:
+    Provider{dc41368 com.android.permissioncontroller/.role.service.RoleSearchIndexablesProvider}
+      applicationInfo=ApplicationInfo{7933e34 com.android.permissioncontroller}
+  [com.android.systemui.keyguard]:
+    Provider{f1f98fd com.android.systemui/.keyguard.KeyguardSliceProvider}
+      applicationInfo=ApplicationInfo{6dd845d com.android.systemui}
+  [com.android.blockednumber]:
+    Provider{4251385 com.android.providers.blockednumber/.BlockedNumberProvider}
+      applicationInfo=ApplicationInfo{793e1d2 com.android.providers.blockednumber}
+  [com.fce.engineeringmode.androidx-startup]:
+    Provider{de8a00e com.fce.engineeringmode/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{33152a3 com.fce.engineeringmode}
+  [com.android.permissioncontroller.androidx-startup]:
+    Provider{537a74 com.android.permissioncontroller/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{4009a0 com.android.permissioncontroller}
+  [com.android.bluetooth.androidx-startup]:
+    Provider{90cb155 com.android.bluetooth/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{ff30959 com.android.bluetooth}
+  [com.android.permissioncontroller.SearchResultsProvider]:
+    Provider{e92af1a com.android.permissioncontroller/com.android.car.ui.core.SearchResultsProvider}
+      applicationInfo=ApplicationInfo{b2a491e com.android.permissioncontroller}
+  [com.landmark.instrumentcluster.androidx-startup]:
+    Provider{c178def com.landmark.instrumentcluster/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{e7c75ff com.landmark.instrumentcluster}
+  [com.iflytek.cutefly.speechclient.hmi.ContextProvider]:
+    Provider{8c8b1 com.iflytek.cutefly.speechclient.hmi/com.iflytek.autofly.guard.common.provider.ContextProvider}
+      applicationInfo=ApplicationInfo{92c1fcc com.iflytek.cutefly.speechclient.hmi}
+  [com.android.keychain.androidx-startup]:
+    Provider{227631c com.android.keychain/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{d41e215 com.android.keychain}
+  [com.liontech.autonavipt.androidx-startup]:
+    Provider{2ee1ed6 com.liontech.autonavipt/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{92dd92a com.liontech.autonavipt}

@@ -1,0 +1,161 @@
+# Дашборд «iCAR V27» — телеметрия машины в Home Assistant
+title: iCAR V27
+views:
+  - title: Машина
+    path: car
+    type: sections
+    max_columns: 3
+    sections:
+      - type: grid
+        cards:
+          - type: markdown
+            content: |
+              ## iCAR V27
+              {% if is_state('binary_sensor.icar_channel_open', 'on') %}
+              🟢 Канал **online** · снимок с головы принимается
+              {% else %}
+              🔴 Канал **offline** · ждём домашнюю сеть или снимите паузу
+              {% endif %}
+          - type: gauge
+            entity: input_number.icar_battery_soc
+            name: Батарея
+            min: 0
+            max: 100
+            needle: true
+            severity:
+              green: 40
+              yellow: 20
+              red: 0
+          - type: gauge
+            entity: input_number.icar_fuel_liters
+            name: Бензин
+            min: 0
+            max: 55
+            needle: true
+            severity:
+              green: 20
+              yellow: 10
+              red: 0
+
+      - type: grid
+        title: Запас и пакет
+        cards:
+          - type: tile
+            entity: input_number.icar_range_ev
+            name: Запас EV
+            icon: mdi:ev-station
+            color: green
+            vertical: true
+          - type: tile
+            entity: input_number.icar_range_fuel
+            name: Запас бензин
+            icon: mdi:gas-station
+            color: amber
+            vertical: true
+          - type: tile
+            entity: input_number.icar_range_total
+            name: Запас всего
+            icon: mdi:map-marker-distance
+            color: blue
+            vertical: true
+          - type: tile
+            entity: sensor.icar_battery_kwh
+            name: Энергия пакета
+            icon: mdi:lightning-bolt
+            color: green
+            vertical: true
+          - type: tile
+            entity: input_number.icar_battery_temp
+            name: Температура пакета
+            icon: mdi:thermometer
+            color: amber
+            vertical: true
+          - type: tile
+            entity: sensor.icar_channel_status
+            name: Статус канала
+            icon: mdi:lan
+            color: green
+            vertical: true
+
+      - type: grid
+        title: Салон и статус
+        cards:
+          - type: tile
+            entity: input_text.icar_gear
+            name: Коробка
+            icon: mdi:car-shift-pattern
+            color: blue
+            vertical: true
+          - type: tile
+            entity: input_number.icar_cabin_temp
+            name: Салон
+            icon: mdi:car-seat
+            color: cyan
+            vertical: true
+          - type: tile
+            entity: input_text.icar_charge_status
+            name: Зарядка
+            icon: mdi:battery-charging
+            color: green
+            vertical: true
+          - type: tile
+            entity: input_boolean.icar_cabin_heat
+            name: Прогрев салона
+            icon: mdi:car-seat-heater
+            color: amber
+            features:
+              - type: toggle
+
+      - type: grid
+        title: Управление каналом
+        cards:
+          - type: tile
+            entity: input_boolean.icar_at_home
+            name: В домашней сети
+            icon: mdi:wifi
+            color: green
+            features:
+              - type: toggle
+          - type: tile
+            entity: input_boolean.icar_ha_publish
+            name: Отдавать снимок
+            icon: mdi:upload
+            color: blue
+            features:
+              - type: toggle
+          - type: entities
+            title: Ручная подстройка (макет / тест)
+            show_header_toggle: false
+            entities:
+              - entity: input_number.icar_battery_soc
+              - entity: input_number.icar_fuel_liters
+              - entity: input_number.icar_battery_temp
+              - entity: input_number.icar_range_total
+              - entity: input_number.icar_range_ev
+              - entity: input_number.icar_range_fuel
+              - entity: input_number.icar_cabin_temp
+              - entity: input_text.icar_gear
+              - entity: input_text.icar_charge_status
+              - entity: input_text.icar_home_ssid
+              - entity: input_boolean.icar_cabin_heat
+
+  - title: История
+    path: history
+    type: sections
+    max_columns: 1
+    sections:
+      - type: grid
+        cards:
+          - type: history-graph
+            title: Батарея и бензин
+            hours_to_show: 24
+            entities:
+              - entity: input_number.icar_battery_soc
+                name: SoC %
+              - entity: input_number.icar_fuel_liters
+                name: Бензин л
+          - type: history-graph
+            title: Температура пакета
+            hours_to_show: 24
+            entities:
+              - entity: input_number.icar_battery_temp

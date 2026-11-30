@@ -1,0 +1,12 @@
+services:
+  icar:
+    build: .
+    image: icar-update-server:local
+    ports:
+      - "8765:8765"
+    environment:
+      ICAR_PUBLIC_HOST: "192.168.68.108"
+    volumes:
+      - ./data:/opt/icar/tools/update-server/data
+      - ../../samples/head-unit:/opt/icar/samples/head-unit:ro
+    restart: unless-stopped

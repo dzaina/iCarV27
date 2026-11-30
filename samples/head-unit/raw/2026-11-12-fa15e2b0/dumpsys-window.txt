@@ -1,0 +1,385 @@
+WINDOW MANAGER DISPLAY CONTENTS (dumpsys window displays)
+  Display: mDisplayId=2 (organized)
+    init=1920x480 213dpi mMinSizeOfResizeableTaskDp=220 cur=1920x480 app=1920x480 rng=480x480-1920x1920
+    deferred=false mLayoutNeeded=false mTouchExcludeRegion=SkRegion()
+
+  overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir sw361dp w1442dp h361dp 213dpi nrml long hdr land ?uimode ?night -touch qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1920, 480) mAppBounds=Rect(0, 0 - 1920, 480) mMaxBounds=Rect(0, 0 - 1920, 480) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} ?fontWeightAdjustment}
+  mLayoutSeq=15
+  mCurrentFocus=null
+  mFocusedApp=null
+
+  mHoldScreenWindow=null
+  mObscuringWindow=null
+  mLastWakeLockHoldingWindow=null
+  mLastWakeLockObscuringWindow=null
+
+  displayId=2
+  mWallpaperTarget=null
+  mLastWallpaperX=-1.0 mLastWallpaperY=-1.0
+
+  Display areas in top down Z order:
+    * Leaf:36:36
+    * FullscreenMagnification:33:35
+      * Leaf:33:35
+    * Leaf:32:32
+    * WindowedMagnification:0:31
+      * FullscreenMagnification:29:31
+        * Leaf:29:31
+      * Leaf:28:28
+      * FullscreenMagnification:26:27
+        * Leaf:26:27
+      * Leaf:25:25
+      * FullscreenMagnification:15:24
+        * Leaf:15:24
+      * ImePlaceholder:13:14
+        * ImeContainer
+      * FullscreenMagnification:12:12
+        * Leaf:12:12
+      * Leaf:11:11
+      * FullscreenMagnification:0:10
+        * Leaf:3:10
+        * DefaultTaskDisplayArea (organized)
+        * Leaf:0:1
+
+  Task display areas in top down Z order:
+    TaskDisplayArea DefaultTaskDisplayArea
+      overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      Application tokens in top down Z order:
+
+  no ScreenRotationAnimation 
+
+
+  PinnedTaskController
+    mIsImeShowing=false
+    mImeHeight=0
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+
+  DisplayFrames w=1920 h=480 r=0
+
+  DisplayPolicy
+    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_ABSENT
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=false mWindowManagerDrawComplete=false
+    mHdmiPlugged=false
+    mShowingDream=false mDreamingLockscreen=false
+    isKeyguardShowing=false
+    mTopIsFullscreen=false
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+    mRemoteInsetsControllerControlsSystemBars=false
+    mDecorInsetsInfo:
+      ROTATION_0={nonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], nonDecorFrame=[0,0][1920,480], configFrame=[0,0][1920,480]}
+      ROTATION_90={nonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], nonDecorFrame=[0,0][480,1920], configFrame=[0,0][480,1920]}
+      ROTATION_180={nonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], nonDecorFrame=[0,0][1920,480], configFrame=[0,0][1920,480]}
+      ROTATION_270={nonDecorInsets=[0,0][0,0], configInsets=[0,0][0,0], nonDecorFrame=[0,0][480,1920], configFrame=[0,0][480,1920]}
+    SystemGestures:
+      mDisplayCutoutTouchableRegionSize=0
+      mSwipeStartThreshold=Rect(32, 32 - 32, 32)
+      mSwipeDistanceThreshold=32
+    Looper state:
+      Looper (android.ui, tid 21) {dd7339d}
+        (Total messages: 0, polling=true, quitting=false)
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+    mLastOrientation=-1
+    mRotation=0 mDeferredRotationPauseCount=0
+    mLandscapeRotation=ROTATION_0 mSeascapeRotation=ROTATION_180
+    mPortraitRotation=ROTATION_270 mUpsideDownRotation=ROTATION_90
+    mSupportAutoRotation=true
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_FREE mUserRotation=ROTATION_0 mCameraRotationMode=0 mAllowAllRotations=unknown
+    mDemoHdmiRotation=ROTATION_0 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=true
+
+
+  WindowInsetsStateController
+    InsetsState
+      mDisplayFrame=Rect(0, 0 - 1920, 480)
+      mDisplayCutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=0 displayHeight=0 physicalDisplayWidth=0 physicalDisplayHeight=0 density={0.0} cutoutSpec={} rotation={0} scale={0.0} physicalPixelDisplaySizeRatio={0.0}}}}
+      mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=0, center=Point(0, 0)}, RoundedCorner{position=TopRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomLeft, radius=0, center=Point(0, 0)}]}
+      mRoundedCornerFrame=Rect(0, 0 - 0, 0)
+      mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=null rotation=0}
+      mDisplayShape=DisplayShape{ spec=1124336495 displayWidth=1920 displayHeight=480 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
+        InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags=
+    Control map:
+      none    InsetsSourceProviders:
+      ImeInsetsSourceProvider
+        mSource=InsetsSource id=3 type=ime frame=[0,0][0,0] visible=false flags=
+        mSourceFrame=Rect(0, 0 - 0, 0)
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=0} stale
+        mIsLeashReadyForDispatching=false
+        mImeShowing=false
+  InsetsPolicy
+    status: WINDOW_STATE_SHOWING
+    nav: WINDOW_STATE_SHOWING
+
+  Display: mDisplayId=0 (organized)
+    init=2560x1600 160dpi mMinSizeOfResizeableTaskDp=220 cur=2560x1600 app=2560x1450 rng=1600x1340-2560x2300
+    deferred=false mLayoutNeeded=false mTouchExcludeRegion=SkRegion((0,0,2560,1600))
+
+  overrideConfig={1.0 ?mcc0mnc [ru] ldltr sw1600dp w2560dp h1340dp 160dpi xlrg long hdr land car night finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2560, 1600) mAppBounds=Rect(0, 0 - 2560, 1450) mMaxBounds=Rect(0, 0 - 2560, 1600) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.426 fontWeightAdjustment=0}
+  mLayoutSeq=3190
+  mCurrentFocus=Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+  mFocusedApp=ActivityRecord{25198a3 u0 com.android.car.developeroptions/.CarDevelopmentSettingsDashboardActivity t110}
+
+  mHoldScreenWindow=null
+  mObscuringWindow=Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+  mLastWakeLockHoldingWindow=null
+  mLastWakeLockObscuringWindow=null
+
+  displayId=0
+  mWallpaperTarget=null
+  mLastWallpaperX=-1.0 mLastWallpaperY=-1.0
+
+  mSystemGestureExclusion=SkRegion()
+
+  Display areas in top down Z order:
+    * Leaf:36:36
+    * HideDisplayCutout:32:35
+      * OneHanded:34:35
+        * FullscreenMagnification:34:35
+          * Leaf:34:35
+      * FullscreenMagnification:33:33
+        * Leaf:33:33
+      * OneHanded:32:32
+        * Leaf:32:32
+    * WindowedMagnification:0:31
+      * HideDisplayCutout:26:31
+        * OneHanded:26:31
+          * FullscreenMagnification:29:31
+            * Leaf:29:31
+          * Leaf:28:28
+          * FullscreenMagnification:26:27
+            * Leaf:26:27
+      * Leaf:25:25
+      * HideDisplayCutout:18:24
+        * OneHanded:18:24
+          * FullscreenMagnification:18:24
+            * Leaf:18:24
+      * OneHanded:16:17
+        * FullscreenMagnification:16:17
+          * Leaf:16:17
+      * HideDisplayCutout:12:15
+        * OneHanded:12:15
+          * FullscreenMagnification:15:15
+            * Leaf:15:15
+          * ImePlaceholder:13:14
+            * ImeContainer
+          * FullscreenMagnification:12:12
+            * Leaf:12:12
+      * Leaf:11:11
+      * HideDisplayCutout:0:10
+        * OneHanded:0:10
+          * FullscreenMagnification:0:10
+            * Leaf:3:10
+            * DefaultTaskDisplayArea (organized)
+            * Leaf:0:1
+
+  Task display areas in top down Z order:
+    TaskDisplayArea DefaultTaskDisplayArea
+      overrideConfig={0.0 ?mcc0mnc ?localeList ?layoutDir ?swdp ?wdp ?hdp ?density ?lsize ?long ?ldr ?wideColorGamut ?orien ?uimode ?night ?touch ?keyb/?/? ?nav/? winConfig={ mBounds=Rect(0, 0 - 0, 0) mAppBounds=null mMaxBounds=Rect(0, 0 - 0, 0) mDisplayRotation=undefined mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=undefined} ?fontWeightAdjustment}
+      mPreferredTopFocusableRootTask=Task{3db41e5 #110 type=standard A=1000:com.android.car.settings}
+      mLastFocusedRootTask=Task{3db41e5 #110 type=standard A=1000:com.android.car.settings}
+      Application tokens in top down Z order:
+      * Task{3db41e5 #110 type=standard A=1000:com.android.car.settings U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=2}
+        bounds=[0,0][2560,1600]
+        * ActivityRecord{25198a3 u0 com.android.car.developeroptions/.CarDevelopmentSettingsDashboardActivity t110}
+        * ActivityRecord{b57df6b u0 com.android.car.settings/.common.CarSettingActivities$HomepageActivity t110}
+      * Task{e53e51d #109 type=standard A=1000:com.fce.engineeringmode U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][2560,1600]
+        * ActivityRecord{2728163 u0 com.fce.engineeringmode/com.forvia.engineeringmode.ui.activity.MainActivity t109}
+      * Task{bb9fe38 #95 type=standard A=1000:com.mychery.carsettings U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][2560,1600]
+        * ActivityRecord{5830b76 u0 com.mychery.carsettings/.MainActivity t95}
+      * Task{735005a #1 type=home U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][2560,1600]
+        * Task{b50b912 #94 type=home I=com.landmark.icarlauncher/.ui.MainActivity U=0 rootTaskId=1 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+          bounds=[0,0][2560,1600]
+          * ActivityRecord{8b0d2e0 u0 com.landmark.icarlauncher/.ui.MainActivity t94}
+      * Task{ede792f #100 type=standard U=0 visible=false visibleRequested=false mode=multi-window translucent=true sz=0}
+        bounds=[0,0][840,1282]
+      * Task{a63794b #101 type=standard A=1000:com.qirui.adas.v23Object U=0 visible=false visibleRequested=false mode=fullscreen translucent=true sz=1}
+        bounds=[0,0][2560,1600]
+        * ActivityRecord{515f441 u0 com.qirui.adas.v23Object/.MainActivity t101}
+
+  no ScreenRotationAnimation 
+
+  rootHomeTask=Task=1
+
+  PinnedTaskController
+    mIsImeShowing=false
+    mImeHeight=0
+    mMinAspectRatio=0.41841003
+    mMaxAspectRatio=2.39
+
+  DisplayFrames w=2560 h=1600 r=0
+
+  DisplayPolicy
+    mCarDockEnablesAccelerometer=true mDeskDockEnablesAccelerometer=true
+    mDockMode=EXTRA_DOCK_STATE_UNDOCKED mLidState=LID_ABSENT
+    mAwake=true mScreenOnEarly=true mScreenOnFully=true
+    mKeyguardDrawComplete=true mWindowManagerDrawComplete=true
+    mHdmiPlugged=false
+    mLastBehavior=DEFAULT
+    mShowingDream=false mDreamingLockscreen=false
+    mStatusBar=Window{9a7110b u0 StatusBar}
+    mExpandedPanel=Window{1024dce u0 NotificationShade}
+    isKeyguardShowing=false
+    mNavigationBar=Window{af3b41f u0 NavigationBar0}
+    mNavBarOpacityMode=0
+    mNavigationBarCanMove=false
+    mNavigationBarPosition=4
+    mLeftGestureHost=Window{af3b41f u0 NavigationBar0}
+    mTopGestureHost=Window{9a7110b u0 StatusBar}
+    mRightGestureHost=Window{af3b41f u0 NavigationBar0}
+    mBottomGestureHost=Window{af3b41f u0 NavigationBar0}
+    mFocusedWindow=Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+    mTopFullscreenOpaqueWindowState=Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+    mSystemBarColorApps={ActivityRecord{25198a3 u0 com.android.car.developeroptions/.CarDevelopmentSettingsDashboardActivity t110}}
+    mNavBarColorWindowCandidate=Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+    mNavBarBackgroundWindowCandidate=Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+    mLastStatusBarAppearanceRegions=
+      AppearanceRegion{ bounds=[0,0][2560,1600]}
+    mLastLetterboxDetails=
+    mStatusBarBackgroundWindows=
+      Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+    mTopIsFullscreen=false
+    mForceShowNavigationBarEnabled=false mAllowLockscreenWhenOn=false
+    mRemoteInsetsControllerControlsSystemBars=false
+    mDecorInsetsInfo:
+      ROTATION_0={nonDecorInsets=[0,0][0,150], configInsets=[0,110][0,150], nonDecorFrame=[0,0][2560,1450], configFrame=[0,110][2560,1450]}
+      ROTATION_90={nonDecorInsets=[0,0][0,150], configInsets=[0,110][0,150], nonDecorFrame=[0,0][1600,2410], configFrame=[0,110][1600,2410]}
+      ROTATION_180={nonDecorInsets=[0,0][0,150], configInsets=[0,110][0,150], nonDecorFrame=[0,0][2560,1450], configFrame=[0,110][2560,1450]}
+      ROTATION_270={nonDecorInsets=[0,0][0,150], configInsets=[0,110][0,150], nonDecorFrame=[0,0][1600,2410], configFrame=[0,110][1600,2410]}
+    SystemGestures:
+      mDisplayCutoutTouchableRegionSize=0
+      mSwipeStartThreshold=Rect(24, 24 - 24, 24)
+      mSwipeDistanceThreshold=24
+    Looper state:
+      Looper (android.ui, tid 21) {dd7339d}
+        (Total messages: 0, polling=true, quitting=false)
+
+  DisplayRotation
+    mCurrentAppOrientation=SCREEN_ORIENTATION_UNSPECIFIED
+    mLastOrientation=-1
+    mRotation=0 mDeferredRotationPauseCount=0
+    mLandscapeRotation=ROTATION_0 mSeascapeRotation=ROTATION_180
+    mPortraitRotation=ROTATION_270 mUpsideDownRotation=ROTATION_90
+    mSupportAutoRotation=true
+    WindowOrientationListener
+      mEnabled=false
+      mCurrentRotation=ROTATION_0
+      mSensorType=null
+      mSensor={Sensor name="Invensense Accelerometer", vendor="Invensense", version=1, type=1, maxRange=39.2266, resolution=0.0011971008, power=0.5, minDelay=2000}
+      mRate=2
+      AccelSensorJudge
+        mProposedRotation=0
+        mPredictedRotation=0
+        mLastFilteredX=0.0
+        mLastFilteredY=0.0
+        mLastFilteredZ=0.0
+        mLastFilteredTimestampNanos=0 (2.2554688E8ms ago)
+        mTiltHistory={last: 0.0}
+        mFlat=false
+        mSwinging=false
+        mAccelerating=false
+        mOverhead=false
+        mTouched=false
+        mTiltToleranceConfig=[[-25, 70], [-25, 65], [-25, 60], [-25, 65]]
+
+    mCarDockRotation=-1 mDeskDockRotation=-1
+    mUserRotationMode=USER_ROTATION_LOCKED mUserRotation=ROTATION_0 mCameraRotationMode=0 mAllowAllRotations=unknown
+    mDemoHdmiRotation=ROTATION_0 mDemoHdmiRotationLock=false mUndockedHdmiRotation=-1
+    mLidOpenRotation=-1
+    mFixedToUserRotation=true
+
+
+  WindowInsetsStateController
+    InsetsState
+      mDisplayFrame=Rect(0, 0 - 2560, 1600)
+      mDisplayCutout=DisplayCutout{insets=Rect(0, 0 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=0 displayHeight=0 physicalDisplayWidth=0 physicalDisplayHeight=0 density={0.0} cutoutSpec={} rotation={0} scale={0.0} physicalPixelDisplaySizeRatio={0.0}}}}
+      mRoundedCorners=RoundedCorners{[RoundedCorner{position=TopLeft, radius=0, center=Point(0, 0)}, RoundedCorner{position=TopRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomRight, radius=0, center=Point(0, 0)}, RoundedCorner{position=BottomLeft, radius=0, center=Point(0, 0)}]}
+      mRoundedCornerFrame=Rect(0, 0 - 0, 0)
+      mPrivacyIndicatorBounds=PrivacyIndicatorBounds {static bounds=Rect(2464, 0 - 2546, 110) rotation=0}
+      mDisplayShape=DisplayShape{ spec=-972240677 displayWidth=2560 displayHeight=1600 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}
+        InsetsSource id=3 type=ime frame=[0,0][0,0] visibleFrame=[0,1450][2560,1600] visible=false flags=
+        InsetsSource id=f380000 type=statusBars frame=[0,0][2560,110] visible=true flags=
+        InsetsSource id=f380005 type=mandatorySystemGestures frame=[0,0][2560,110] visible=true flags=
+        InsetsSource id=f380006 type=tappableElement frame=[0,0][2560,110] visible=true flags=
+        InsetsSource id=1f530001 type=navigationBars frame=[0,1450][2560,1600] visible=true flags=
+        InsetsSource id=1f530004 type=systemGestures frame=[0,0][18,1600] visible=true flags=
+        InsetsSource id=1f530005 type=mandatorySystemGestures frame=[0,1450][2560,1600] visible=true flags=
+        InsetsSource id=1f530006 type=tappableElement frame=[0,1450][2560,1600] visible=true flags=
+        InsetsSource id=1f530024 type=systemGestures frame=[2542,0][2560,1600] visible=true flags=
+    Control map:
+      Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}:
+        InsetsSourceControl: {f380000 mType=statusBars initiallyVisible mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=110, right=0, bottom=0}}
+        InsetsSourceControl: {1f530001 mType=navigationBars initiallyVisible mSurfacePosition=Point(0, 1450) mInsetsHint=Insets{left=0, top=0, right=0, bottom=150}}
+        InsetsSourceControl: {3 mType=ime mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=0, right=0, bottom=150}}
+    InsetsSourceProviders:
+      InsetsSourceProvider
+        mSource=InsetsSource id=1f530024 type=systemGestures frame=[2542,0][2560,1600] visible=true flags=
+        mSourceFrame=Rect(2542, 0 - 2560, 1600)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{af3b41f u0 NavigationBar0}
+      InsetsSourceProvider
+        mSource=InsetsSource id=1f530006 type=tappableElement frame=[0,1450][2560,1600] visible=true flags=
+        mSourceFrame=Rect(0, 1450 - 2560, 1600)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{af3b41f u0 NavigationBar0}
+      InsetsSourceProvider
+        mSource=InsetsSource id=1f530005 type=mandatorySystemGestures frame=[0,1450][2560,1600] visible=true flags=
+        mSourceFrame=Rect(0, 1450 - 2560, 1600)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{af3b41f u0 NavigationBar0}
+      InsetsSourceProvider
+        mSource=InsetsSource id=1f530004 type=systemGestures frame=[0,0][18,1600] visible=true flags=
+        mSourceFrame=Rect(0, 0 - 18, 1600)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{af3b41f u0 NavigationBar0}
+      InsetsSourceProvider
+        mSource=InsetsSource id=1f530001 type=navigationBars frame=[0,1450][2560,1600] visible=true flags=
+        mSourceFrame=Rect(0, 1450 - 2560, 1600)
+        mControl=InsetsSourceControl mId=1f530001 mType=navigationBars mLeash=Surface(name=Surface(name=af3b41f NavigationBar0)/@0xbc45ca - animation-leash of insets_animation)/@0xda6b28c mInitiallyVisible=true mSurfacePosition=Point(0, 1450) mInsetsHint=Insets{left=0, top=0, right=0, bottom=150} mSkipAnimationOnce=false
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=150}
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{af3b41f u0 NavigationBar0}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=af3b41f NavigationBar0)/@0xbc45ca - animation-leash of insets_animation)/@0xda6b28c
+        mControlTarget=Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+      InsetsSourceProvider
+        mSource=InsetsSource id=f380006 type=tappableElement frame=[0,0][2560,110] visible=true flags=
+        mSourceFrame=Rect(0, 0 - 2560, 110)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{9a7110b u0 StatusBar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=f380005 type=mandatorySystemGestures frame=[0,0][2560,110] visible=true flags=
+        mSourceFrame=Rect(0, 0 - 2560, 110)
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{9a7110b u0 StatusBar}
+      InsetsSourceProvider
+        mSource=InsetsSource id=f380000 type=statusBars frame=[0,0][2560,110] visible=true flags=
+        mSourceFrame=Rect(0, 0 - 2560, 110)
+        mControl=InsetsSourceControl mId=f380000 mType=statusBars mLeash=Surface(name=Surface(name=9a7110b StatusBar)/@0x898b201 - animation-leash of insets_animation)/@0xea8ddd5 mInitiallyVisible=true mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=110, right=0, bottom=0} mSkipAnimationOnce=false
+        mInsetsHint=Insets{left=0, top=110, right=0, bottom=0}
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{9a7110b u0 StatusBar}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=9a7110b StatusBar)/@0x898b201 - animation-leash of insets_animation)/@0xea8ddd5
+        mControlTarget=Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+      ImeInsetsSourceProvider
+        mSource=InsetsSource id=3 type=ime frame=[0,0][0,0] visibleFrame=[0,1450][2560,1600] visible=false flags=
+        mSourceFrame=Rect(0, 1450 - 2560, 1600)
+        mControl=InsetsSourceControl mId=3 mType=ime mLeash=Surface(name=Surface(name=ce1ecd5 InputMethod)/@0xdc85bdb - animation-leash of insets_animation)/@0x93b89ea mInitiallyVisible=false mSurfacePosition=Point(0, 0) mInsetsHint=Insets{left=0, top=0, right=0, bottom=150} mSkipAnimationOnce=false
+        mInsetsHint=Insets{left=0, top=0, right=0, bottom=150}
+        mIsLeashReadyForDispatching=true
+        mWindowContainer=Window{ce1ecd5 u0 InputMethod}
+        mAdapter=ControlAdapter mCapturedLeash=Surface(name=Surface(name=ce1ecd5 InputMethod)/@0xdc85bdb - animation-leash of insets_animation)/@0x93b89ea
+        mControlTarget=Window{eab8f2 u0 com.android.car.developeroptions/com.android.car.developeroptions.CarDevelopmentSettingsDashboardActivity}
+        mImeShowing=false
+  InsetsPolicy
+    status: WINDOW_STATE_SHOWING
+    nav: WINDOW_STATE_SHOWING
+
